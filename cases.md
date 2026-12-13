@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-13（台北；第三十九輪）
+最後更新：2026-12-13（台北；第四十輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -45,6 +45,7 @@
 - 第三十七輪（2026-12-13）：未查表、未寫表；本輪 5 筆入表狀態皆為「未入表」。
 - 第三十八輪（2026-12-13）：未查表、未寫表；本輪 4 筆入表狀態皆為「未入表」。
 - 第三十九輪（2026-12-13）：未查表、未寫表；本輪 5 筆入表狀態皆為「未入表」。
+- 第四十輪（2026-12-13）：未查表、未寫表；本輪 2 筆入表狀態皆為「未入表」。
 
 ## 第一輪（2026-12-10）
 
@@ -650,6 +651,22 @@
 - 重複查到但未重收：碼上取（12-08 仍是 ¥73.73，xjpz）、aikeyboard（US$23,405 MRR，已收）、AI Baby Generator（已收）、RaisedHand（已收）、xingqiaosub（已收）、Artkit.cc／ScreenSage Pro／Linkerflow（非 AI）、AudioX（金流停在 2026-01-21）、Shotomatic（非 AI 截圖工具）、FileOctopus（非 AI 檔案管理器）、Next Level Builders（教練社群非產品）、HabitKit（非 AI）、RotateProduct（阿爾巴尼亞，非亞洲）、SoundBoost.ai（土耳其，已收）、ルートダイブ（已收）、五十嵐（已收）。
 - 未收／待核：濟南 10 人 AI 換臉（Starter Story 二手、10 人團隊）；AI 測身高 App（阿里雲 OPC 第 65 篇：月均 US$10 萬、累計 US$43.4 萬、最好月 US$14.8 萬，但產品未具名、二手拆解）；fuyelist「短影音工具小程序月收 5 萬人民幣」（原帖在付費牆、產品未具名）；小报童 AI 專欄（內容產品，且多數未公開營收）。
 
+## 第四十輪（2026-12-13）
+
+```tsv
+2026-12-13 23:30	ReadLens（readlens.live；Black Box Code LLC）	訂閱 App（拍頁 OCR→逐字朗讀；iOS／Android）	美國（TrustMRR 未列國別；Black Box Code LLC、App Store 美區；1 人）	拍課本／講義或從 PDF 挑頁→伺服器 OCR、必要時先翻譯→合成語音並逐字高亮跟讀；每週免費額度、可看廣告換次數；Premium 週 US$5.99／年 US$69.99（官網 FAQ 美區標準價；TrustMRR 自填年付 US$99.99）；播過的讀物可離線重聽	學生、家長、閱讀吃力者；買「把紙本課本變成可跟讀的有聲書」，不是買模型	TrustMRR 以 RevenueCat API 驗證：2026-11 月收 US$3,437；近 30 天 US$3,428（+38.1%）；MRR US$1,572（+22.9%）；214 有效訂閱；累計 US$9,933；App Store 4.4 星（31 則評分）	2026-05 創立～2026-12-13（資料同步 2026-12-13）	A：第三方以 RevenueCat API 驗證	近 30 天是 MRR 的 2.2 倍（年繳一次入帳），不能乘 12；每份訂閱攤月 MRR 僅約 US$7.3、方案占比未揭露；與 Speechify 同功能，11 月評論仍抱怨聲音選擇少；80% 利潤率未列成本口徑	挑「已經有紙本、又必須逐字跟」的窄場景（語言課本、技術手冊、菜單），免費額度用「一節課」而不是「一天」；年繳當主推、週繳當篩選器	https://trustmrr.com/startup/readlens	readlens|2026-12
+2026-12-13 23:36	ThreadMaster（threadmaster.ai；Austin Armstrong）	訂閱 SaaS（AI 執行緒產生器＋排程發佈）	美國（2025-08 創立；1 人）	給一個題目→產出「有評分模板」的社群長串文（threads），附爆款圖片庫；可直接排程發佈到 X、LinkedIn、Threads 並看數據；單一方案 US$9／月、無免費層，另有 US$99 終身促銷	創作者與行銷人員（X／LinkedIn／Threads 發文者）；買「今天該發什麼＋一鍵排出去」	TrustMRR 以 Stripe API 驗證（ODDIG 2026-12-06 同步）：近 30 天 US$3,928～4,148；MRR US$4,026；809～811 有效訂閱；實收 ARPU 約 US$4.97（標價 US$9）；累計 US$126,000；2026-01 峰值 US$9,019，9 月 US$8,237、10 月 US$4,653（10 月單月 −43%，公開資料未解釋）	2025-08～2026-12-06（Stripe 同步）	A：第三方以 Stripe API 驗證（TrustMRR／ODDIG）	實收只有標價一半（終身促銷＋折扣），811 訂閱攤不到 US$5；月收從 1 月腰斬、10 月斷崖原因未揭露；ChatGPT 免費可代做同件事，留存是難點	先賣「判斷＋發佈」而不是「多產幾條」；用 US$99 終身把現金拉前，但先算清這批人未來不再付月費；儀表板看 ARPU，不看標價	https://oddig.com/reports/threadmaster-revenue-teardown	threadmaster|2026-12
+```
+
+- 入表狀態：以上 2 筆皆「未入表」（本輪未查 Google Sheet；比對以本檔去重鍵為準）。
+- 台灣本輪 0 筆（連續第 9 輪）：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa）且已全收或排除；Portaly 案例分類頁 404、12 月只有發信 MCP 教學；signals.tw 12-04～12-12 全為工具與基建教學、無個人產品營收；MindThread 11-26 更新價格（NT$990／1,990／5,990）仍無營收；Tide 潮汐 12-08 讀者投稿仍無金額。
+- 大陸本輪 0 筆：掘金搜尋 API（12-01～12-13，「收入／付費／月入」三組）多為方法論；〈付費 Skill 怎麼上架〉〈拆開一個付費 Skill〉只有流程與內容、無成交金額；〈AI 一人公司最危險的錯覺〉是假設案例；阿里雲 OPC 047 截圖 API（月 US$32K、1,000+ 付費）非 AI；Heyron（10 個月 US$32.7 萬、531 訂閱）已收。
+- 其他亞洲 0 筆新增：TrustMRR JP（25）／KR（12）／TH（26）／VN（58）／IN（第 1 頁）全掃，金額 >US$5k 者皆已收或已判非 AI；Language Babe Trainer（KR，A 級）主體是課程內容、AI 未證實，列待核。
+- 歐美對照 2 筆：ReadLens（A，RevenueCat，月收連 6 個月上升）、ThreadMaster（A，Stripe，1 月 US$9,019 腰斬至 11 月 US$4,207）。
+- 本輪掃描：TrustMRR TW／CN／HK／JP／KR／TH／VN／IN／SG／ID／MY 國別頁與 recent；MakerGain 週報 005 與 12-09～12-13 報告（ReadLens、OrionEdits、TextWork、Wireflow、Wow Keywords）；WhyItEarns 12 月月報；The AI Receipts 12-13；ODDIG ThreadMaster；1k 12-09；掘金搜尋 API；V2EX 12-09；note 12 月月報（ゴリラポシェット、ポコヨ、ビリーブ、texiaApps、ぴよ）；CEO Economy 韓國單人 Steam 專題。
+- 重複查到但未重收：Slotbound（第十輪已收 slotbound|2026-11；本輪一週 20 萬份／US$1,332,409 與檔內 48 小時數字同期間）、PeptIQ（美國 Kris Chase，已列排除）、Kortex（已收）、ChatEasy／colorize.cc／Vsub／Comic Translator（第三輪已收）、PasteQuill（第十二輪已收，新文仍是累計 US$98、2 筆）、ClimbX（丹麥 Daniel Smidstrup，非亞洲）、Stencil AI（斯洛維尼亞）、碼上取（同金額）、五十嵐／ケセラセラ（已收）。
+- 未收：ReadLens 無 TrustMRR 國別欄，以 App Store 美區與 Black Box Code LLC 推定美國，已在限制欄註明；TextWork（美國，Stripe A：11 月 US$3,117、3 個有效訂閱、MRR US$3,018 與訂閱數對不上，93% 月收集中在 11-19 單日）口徑矛盾，暫不列。
+
 ## 待核（不入案例庫）
 - 一天一AI（台灣，《經理人》；2026-11-09 Portaly 官方案例）：把每日 AI 教學做成產品並串 Portaly Payment 收款，但全文無營收、付費人數與單價，只有收款事實。
 - 時蹤（大陸，阿泰，桌面 Agent 助手）：InfoQ 訪談自述 2025-03 上線、用戶破千、付費率約 10%、留存約 40%；無金額、無後台，且資料已超過 3 個月。
@@ -687,8 +704,15 @@
 - 大圆获客（大陸，張興軍，微信小程序；2026-12-13 第三十六輪新增）：不懂程式的運營用 AI 做「企業數智化資料庫」小程序，微信虛擬支付（1 金幣＝1 元）：資料 1 元、工具包 29／69 元、年度會員 365 元、終身 399 元；上線第二天收到首筆陌生人付款，10-13 單日 7 筆付費（含 1 筆 399 終身會員）；但無累計金額、無後台截圖，只有付款事件與標價，依規則待核。
 - waiting AI 課件店（大陸；2026-12-13 第三十六輪新增）：2026-09～11 主力店後台支付金額約 11.37 萬元（原帖口徑），一個人用 AI 分擔重複製作、仍親自判斷課件能否用於課堂；但賣的是內容商品（課件）非工具，且摘要未附截圖，待核。
 - みっぴー 的 AI 自製 App（日本，2026-12-13 第三十三輪新增）：2026-11-03 部落格稱第一款 App 賣不動、第二款累計賣出 300 本、最好單月約 ¥28 萬；但產品名、月份、單價與後台截圖皆未公開，文章主體在導向付費 note，只能當「先想購買理由再做」的方法樣本。
+- Language Babe Trainer（韓國，Jiwon Kwak；2026-12-13 第四十輪新增）：TrustMRR Stripe A 級，累計 US$37,305、近 30 天 US$14,154、MRR US$2,942、137 有效訂閱、2026-07 創立；賣韓語母語者的德／英／法／西語課程與發音練習，11 月 US$21,449 是「終身方案促銷到 11-30」造成、12 月前 13 天僅 US$417；AI 只用於練習回饋且未證實，主體是課程內容，不入庫。
+- 截圖 API 一人公司（阿里雲 OPC 047，2026-10-28；2026-12-13 第四十輪新增）：2022-05 起、MRR US$32K、1,000+ 付費、50–60% 收入來自 SEO、月流失 9%；產品是截圖 API、非 AI，未收，只當「無聊 API」對照。
+- 13 歲「在场」AI 陪讀（上海朱書浛，2026-08 Markethon；2026-12-13 第四十輪新增）：3 天近 90 單、¥1.8 萬；賽事場合、資料已超過 3 個月，且為未成年人，不入庫。
 
 ## 判讀
+- 第四十輪 2 筆皆歐美對照、皆 A 級；台灣連續第 9 輪 0 筆、大陸 0 筆。這輪的重點不是新地區，而是同一品類的兩種曲線。
+- ReadLens 與 ThreadMaster 是「訂閱制內容工具」的兩端：前者 5→11 月月收從 US$6 長到 US$3,437，年繳一次入帳讓近 30 天是 MRR 的 2.2 倍；後者 1 月 US$9,019 腰斬到 11 月 US$4,207，實收 ARPU US$4.97 只有標價一半。
+- ThreadMaster 證明「訂閱數 ≠ 收入」：811 個訂閱只換到 US$4.0k MRR；低客單要靠量，量一掉就沒有緩衝。
+- ReadLens 是「把既有需求換一個入口」：朗讀本身不是新需求（Speechify 已在），它賣的是「拍紙本→逐字跟讀」這一步與更便宜的價格。
 - 第三十九輪 5 筆：HK 3（ReviewGap、Clairon AI、Vivify，皆 A）、IN 1（BankStatementConverters.ai，A）、US 對照 1（Dictation Daddy，A）；台灣連續第 8 輪 0 筆、大陸 0 筆。
 - 同一輪三個香港 A 級金額都小（近 30 天 US$231–3,175）：「A 級」只證明金流真實，不證明規模；與第三十八輪 Scira 的 B- 自述要分開看。
 - ReviewGap 是「一次性 beta＋0 訂閱」的 launch spike：US$3,175 全來自 US$297／497 買斷，沒有訂閱就沒有留存證據，下輪要回頭看第 2 個月。
