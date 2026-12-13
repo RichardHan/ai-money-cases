@@ -7,7 +7,7 @@ Exits 0 with no changes when the file is unchanged.
 """
 import json, os, sys
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/Users/richard_han/.orca/bots/bot/memory/ai-money-cases.md'
+SRC = sys.argv[1] if len(sys.argv) > 1 else ('cases.md' if os.path.exists('cases.md') else '/Users/richard_han/.orca/bots/bot/memory/ai-money-cases.md')
 src = open(SRC, encoding='utf-8').read()
 
 cases, cur_round, inb, buf = [], '', False, []
