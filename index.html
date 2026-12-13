@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 賺錢案例庫</title>
+<style>
+:root{--bg:#0f1115;--fg:#e8eaed;--mut:#9aa0a6;--card:#171a21;--line:#262b35;--acc:#7cc4ff;--a:#3ddc84;--b:#ffd166;--c:#ff9f68;--d:#c792ea}
+@media(prefers-color-scheme:light){:root{--bg:#f7f8fa;--fg:#1b1d22;--mut:#5f6673;--card:#fff;--line:#e4e7ec;--acc:#0b6bcb}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+header{padding:28px 20px 8px;max-width:1080px;margin:0 auto}
+h1{margin:0 0 6px;font-size:24px}
+.sub{color:var(--mut);font-size:13px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 8px}
+input,select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:14px}
+input{flex:1;min-width:220px}
+.count{color:var(--mut);font-size:13px;margin:4px 0 14px}
+main{max-width:1080px;margin:0 auto;padding:0 20px 60px;display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.name{font-weight:650;font-size:16px}
+.badge{font-size:11px;padding:2px 7px;border-radius:999px;border:1px solid currentColor}
+.A{color:var(--a)}.B{color:var(--b)}.C{color:var(--c)}.D{color:var(--d)}
+.region{color:var(--mut);font-size:13px}
+.ev{margin:8px 0;padding:10px 12px;border-left:3px solid var(--line);background:rgba(127,127,127,.06);border-radius:0 8px 8px 0;font-size:14px}
+.row{font-size:13.5px;margin:4px 0}
+.k{color:var(--mut)}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+.foot{margin-top:10px;font-size:12px;color:var(--mut);display:flex;gap:12px;flex-wrap:wrap}
+.empty{color:var(--mut);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>AI 賺錢案例庫</h1>
+<div class="sub">已付費的 AI 產品研究：金額、證據等級、限制與可試做法。數字依來源，未審計。</div>
+<div class="controls">
+<input id="q" placeholder="搜尋產品、地區、做法、買家…" autocomplete="off">
+<select id="region"><option value="">全部地區</option></select>
+<select id="band"><option value="">全部證據</option><option value="A">A 支付平台／API</option><option value="B">B 自述／截圖</option><option value="C">C 媒體引述</option><option value="D">D 公司揭露</option></select>
+<select id="kind"><option value="">全部</option><option value="ex">只看反例</option><option value="pos">排除反例</option></select>
+</div>
+<div class="count" id="count"></div>
+</header>
+<main id="list"></main>
+<script>
+const bandName={A:'A',B:'B',C:'C',D:'D'};
+let DATA=[];
+const $=s=>document.querySelector(s);
+function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function isEx(c){return /反例/.test(c.product)}
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), r=$('#region').value, b=$('#band').value, k=$('#kind').value;
+  const rows=DATA.filter(c=>{
+    if(r && !c.region.includes(r)) return false;
+    if(b && c.band!==b) return false;
+    if(k==='ex' && !isEx(c)) return false;
+    if(k==='pos' && isEx(c)) return false;
+    if(!q) return true;
+    return [c.product,c.region,c.type,c.what,c.who,c.evidence,c.try,c.limits].join(' ').toLowerCase().includes(q);
+  });
+  $('#count').textContent=`${rows.length} / ${DATA.length} 筆`;
+  $('#list').innerHTML=rows.map(c=>`<article class="card">
+    <div class="top"><span class="name">${esc(c.product)}</span>
+      <span class="badge ${c.band}" title="證據等級">${esc(c.band)}｜${esc((c.grade.split('｜')[1]||'').trim())}</span>
+      <span class="region">${esc(c.region)} · ${esc(c.type)}</span></div>
+    <div class="ev">${esc(c.evidence)}</div>
+    <div class="row"><span class="k">誰付錢：</span>${esc(c.who)}</div>
+    <div class="row"><span class="k">AI 做了什麼：</span>${esc(c.what)}</div>
+    <div class="row"><span class="k">限制：</span>${esc(c.limits)}</div>
+    <div class="row"><span class="k">可以怎麼試：</span>${esc(c.try)}</div>
+    <div class="foot"><span>${esc(c.period)}</span><span>${esc(c.round)}</span><a href="${esc(c.source)}" target="_blank" rel="noopener">來源</a></div>
+  </article>`).join('')||'<div class="empty">沒有符合的案例</div>';
+}
+fetch('data.json').then(r=>r.json()).then(d=>{
+  DATA=d.cases;
+  const set=new Set(DATA.map(c=>{const r=c.region||'';return r.split(/[（(／\/]/)[0].trim();}).filter(Boolean));
+  const regs=[...set].sort();
+  $('#region').insertAdjacentHTML('beforeend',regs.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join(''));
+  document.querySelector('.sub').textContent+=` 共 ${DATA.count} 筆，更新 ${d.updated}。`;
+  render();
+});
+['input','change'].forEach(e=>document.addEventListener(e,render));
+</script>
+</body>
+</html>
