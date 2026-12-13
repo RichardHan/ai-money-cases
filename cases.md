@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 00:08（台北；第四十四輪）
+最後更新：2026-12-14 02:09（台北；第四十五輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1027,3 +1027,18 @@
 - 大陸 0 筆：CN 18 家逐一重讀，除 HuntifyAI（目錄站）、PhotoPrompt（累計 US$320）、StarVeil（US$63）、ThreadWave（累計 US$100）外全部歸零；掘金本週只有數元級複盤。
 - 其他亞洲 0 筆：HK 新進 AgentPlanners 僅累計 US$93.90；IN 新進 Mirage（近 30 天 US$5,090、1 人、MRR US$138）無 AI 交付描述，暫不列；WinkLingo 12 月口徑與已收列同月（US$1,195／MRR US$27.98），不重收。
 - 本輪 4 筆皆為歐美對照，共同主題是「一次性／點數包現金漂亮、MRR 接近 0」：Nordpolgruß（節慶）、Wow Keywords（買斷）、Faceless Vidz（點數包）；Stateshift 則是唯一靠訂閱撐住的樣本。下一輪仍先掃亞洲新 slug，沒有才收對照。
+
+## 第四十五輪（2026-12-14）
+
+```tsv
+2026-12-14 02:09	Aymo AI	訂閱制 B2B（多模型 AI 工作台）	孟加拉（TrustMRR 登記 BD；創辦人 Musharof；團隊規模未揭露）	一個私人 workspace 串 GPT、Claude、Gemini、DeepSeek、Grok 等 65+ 模型，最多 6 個模型並排比答案；內建 PDF 對話、YouTube 摘要、圖像生成與編輯，另有 Chrome 擴充在任何網頁叫 AI；團隊協作每個方案都有，資料不拿去訓練。	小團隊、開發者與創作者；買「一份訂閱取代好幾個模型訂閱，且能在同一個地方比答案」。	Stripe API 驗證：累計 US$110,550；MRR US$7,043；508 有效訂閱；近 30 天 US$7,540；約 30,000 用戶；Free／Plus US$4／Premium US$12／Business US$25（後三者為按年計費換算的月價）。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串接 Stripe	團隊規模未揭露；收入未按功能拆分，模型 API 成本、毛利與退款率未核；「65+ 模型」本質是同一批上游的轉售，上游漲價或封鎖即受影響。	7 天內用自家 API key 跑同一份 20 頁規格書，做「3 個模型答案差異表＋各自成本」，先賣一次交付，不先開月租。	https://trustmrr.com/startup/aymo-ai	aymo-ai|2026-12
+2026-12-14 02:09	Indilingo	訂閱制 B2C（AI 語言學習 App／網頁）	印度（TrustMRR 登記 IN；2–5 人）	39+ 種語言互學：AI 對話、即時口說練習、結構化課程與互動練習，App 與網頁同步；Pro US$4/月或 US$39/年，另有各國分區定價。	語言學習者、學生、上班族與旅客；買「真的開口說」，而不是背單字與維持打卡。	Dodo Payments API 驗證：累計 US$21,898；MRR US$3,193；1,738 有效訂閱；近 30 天 US$4,927；約 12 萬用戶；App Store 4.6（183 評分）、Google Play 3.9（1,256 評分）。	2026-12-13（平台同步日）	A｜TrustMRR 串接 Dodo Payments（非 Stripe）	1,738 訂閱只換到 MRR US$3,193，平均每個有效訂閱不到 US$1.9/月，分區低價與促銷占比未核；語音模型成本、留存與退訂未揭露。	7 天內做一個「台灣人學越南語／印尼語」的 10 回合一對一語音糾正腳本，只賣 5 次單堂批改，先驗證台灣本地願付價格。	https://trustmrr.com/startup/indilingo	indilingo|2026-12
+2026-12-14 02:09	ClawLink	訂閱制 B2B（AI agent 連接器／MCP 整合）	斯里蘭卡（TrustMRR 登記 LK；1 人）	一個 plugin 把 OpenClaw、Hermes Agent 接到 Gmail、Google Drive、Calendar、Sheets、Instagram、LinkedIn、Canva 等 1,100+ App；OAuth 與 API 憑證由服務端代管、自動更新，US$6/月。	用 OpenClaw／Hermes 跑 agent 的個人與小團隊；買「不必自己設定每個 App 的 OAuth、金鑰與 token 更新」。	Polar API 驗證：累計 US$12,210；MRR US$2,735；290 有效訂閱；近 30 天 US$3,782；約 14,214 用戶；US$6/月。	2026-12-09（平台同步日）；國家頁快照 2026-12-13	A｜TrustMRR 串接 Polar（非 Stripe）	一人團隊；產品綁在 OpenClaw／Hermes 兩個上游 agent 生態；14,214 用戶對 290 訂閱（付費率約 2%）；憑證代管屬資安責任，事故成本不在數字內。	7 天內替一個台灣 SME 常用組合（Google 日曆＋LINE 官方帳號＋Notion）做只讀版連接器，先收一次性設定費，不給寫入權限。	https://trustmrr.com/startup/clawlink	clawlink|2026-12
+2026-12-14 02:09	SkinPal AI	訂閱制 B2C App（AI 膚況追蹤）	尼泊爾（TrustMRR 登記 NP；1 人；創辦人 Indra Poudel）	一張自拍換 8 項可比較的膚況讀數，逐週追蹤同一部位，回答「保養到底有沒有效」；US$12.99/月或 US$39.99/年，另有免費層。	有痘、乾燥、暗沉或膚色不均的個人；買「保養有沒有用的量化依據」，而不是再買一瓶。	RevenueCat API 驗證：累計 US$19,415；MRR US$1,068；202 有效訂閱；近 30 天 US$1,137；US$12.99/月、US$39.99/年。	2026-12-13（平台同步日）	A｜TrustMRR 串接 RevenueCat	一人團隊；MRR 與近 30 天幾乎相同＝訂閱為主但成長已平；「以數百萬張影像訓練」的模型與準確度未核，屬健康相關宣稱，不能當醫療建議。	7 天內用公開前後對照照做一份 4 週追蹤表（不碰人臉模型），測有沒有保養品牌願意買這種可比較的成效報告。	https://trustmrr.com/startup/skinpal-ai	skinpal-ai|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW(5)／CN(18)／HK(96)／JP(25)／KR(12)／TH(26)／VN(58)／MY(51)／ID(70)／PH(30)／SG(96)／IN(96)／BD(69)／PK(96)／LK(23)／NP(32)／MM(3)，共 114 個未收且近 30 天 ≥US$800 的 slug 逐一開頁讀；另掃 `api/ai/discovery` 的 recentlyAdded／fastestGrowing 各 25 家、掘金關鍵字搜尋、Threads 台灣、Ultra Lab 產品線。
+- 台灣連續第 12 輪 0 筆：TW 頁仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除；Ultra Lab（彰化，一人公司）產品線新增 Ultra Advisor／UltraGrowth 但只有定價與「自己收訂閱費」自述，MindThread 的 NT$24,890 MRR 仍是同一口徑不重收；Threads 上 @ella.ai.create.tw 自述「AI 社群公司月入約 NT$7.3 萬」屬 B 級自述且無後台，只留待核。
+- 大陸 0 筆：CN 18 家除哥飛匿名站（已收）與 HuntifyAI（目錄站）外，其餘皆累計 US$1k 以下或近 30 天歸零；掘金本週仍是「拆國外案例」與數元級複盤（厨菜记、码上取已收且金額未變）。
+- 其他亞洲 4 筆，主題是「同一個模型能力，賣給不同錢包」：Aymo（孟加拉，轉售多模型給小團隊）、Indilingo（印度，低單價高訂閱數）、ClawLink（斯里蘭卡，替 agent 代管憑證）、SkinPal（尼泊爾，把自拍變成可比較的讀數）。四筆的 MRR 都與近 30 天同量級，沒有一筆靠一次性衝現金。
+- 已排除（本輪查到但未列）：Language Babe Trainer（KR，已收；官網仍未見 AI 說明）、Kortex（IN，已收）、Aisma Lab／Embraces.AI（SG，已收）、aikeyboard（HK，US$23,405 MRR，已收）、AI Baby Generator（HK，已收）、Postiz／Laper／Hypit／Skillry（已收或已排除）、sbl（IN，近 30 天 US$9,848、MRR US$10,429、48 訂閱、累計 US$148,909，但產品以 Stealth Company 匿名、無法核 AI 交付）、VideoDubber（IN，兩筆掛牌口徑不一致且累計停在舊期）、AudioX（HK，近 30 天 US$925、MRR US$986，金額過小）、Lumenfeng（HK，累計 US$313、0 訂閱）、japanese-education-app（SG，1 人、MRR US$6,548，但描述未見 AI 功能，維持排除）。
