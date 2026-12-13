@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-13（台北；第四十輪）
+最後更新：2026-12-13（台北；第四十一輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -46,6 +46,7 @@
 - 第三十八輪（2026-12-13）：未查表、未寫表；本輪 4 筆入表狀態皆為「未入表」。
 - 第三十九輪（2026-12-13）：未查表、未寫表；本輪 5 筆入表狀態皆為「未入表」。
 - 第四十輪（2026-12-13）：未查表、未寫表；本輪 2 筆入表狀態皆為「未入表」。
+- 第四十一輪（2026-12-13）：未查表、未寫表；本輪 3 筆入表狀態皆為「未入表」。
 
 ## 第一輪（2026-12-10）
 
@@ -667,6 +668,25 @@
 - 重複查到但未重收：Slotbound（第十輪已收 slotbound|2026-11；本輪一週 20 萬份／US$1,332,409 與檔內 48 小時數字同期間）、PeptIQ（美國 Kris Chase，已列排除）、Kortex（已收）、ChatEasy／colorize.cc／Vsub／Comic Translator（第三輪已收）、PasteQuill（第十二輪已收，新文仍是累計 US$98、2 筆）、ClimbX（丹麥 Daniel Smidstrup，非亞洲）、Stencil AI（斯洛維尼亞）、碼上取（同金額）、五十嵐／ケセラセラ（已收）。
 - 未收：ReadLens 無 TrustMRR 國別欄，以 App Store 美區與 Black Box Code LLC 推定美國，已在限制欄註明；TextWork（美國，Stripe A：11 月 US$3,117、3 個有效訂閱、MRR US$3,018 與訂閱數對不上，93% 月收集中在 11-19 單日）口徑矛盾，暫不列。
 
+## 第四十一輪（2026-12-13）
+
+```tsv
+2026-12-13 21:30	Cinema Studio 3.0／DashCreat（dashcreate.org；Lee Shall）	訂閱制 SaaS（YouTube ASMR 頻道的選題＋AI 影片生成）	香港（TrustMRR 登記 HK；團隊未揭露；登記地不等於營運地）	兩塊：①用 AI 趨勢分析找「低粉高播放」的 ASMR 題材；②依題材生成 ASMR 影片（畫面＋聲音）；Basic US$9.90／Standard US$19.90／Pro US$49.90 月費；只靠 SEO 一條渠道	全職或副業的 ASMR／放鬆類 YouTube 頻道主；買「不用自己想題材、也不用會剪」	TrustMRR 以 Stripe API 驗證（2026-12-13 同步）：近 30 天 US$248（−7.4%）；MRR US$218（0%）；5 有效訂閱；3 個月 US$765、6 個月 US$1,083、累計 US$1,352；毛利率 55%（自填）；近 30 天入帳多為 US$19.90／39.90 單筆	2026-04-01 至 2026-12-13	A：第三方以 Stripe API 驗證	上線 8 個月只有 5 個訂閱、月收約 US$218，屬微額樣本；DR 0、渠道只有 SEO，等於沒有自然流量；ASMR／放鬆類影片受 YouTube 重複內容與廣告政策影響；香港登記不等於營運地	把 ASMR 換成台灣有現成受眾的垂類（白噪音助眠、廟會環境音、環島聲景），先賣「30 條選題清單＋每月 10 支成片」的 US$19 方案，用長尾字（讀書 白噪音 1 小時）測轉換	https://trustmrr.com/startup/cinema-studio-3-0	cinema-studio-3-0|2026-12
+2026-12-13 21:34	AI Renamer（airenamer.app；Ozgur Ozer）	買斷＋點數制（本機／雲端 AI 檔案改名桌面 App）	土耳其（TrustMRR 登記 TR；1 人）	讀照片與 PDF 內容→產生檔名候選→並排比對後批次改名；雲端版 US$10／200 次（點數無期限），本機版 US$19 買斷（自備 Ollama／LM Studio／API key，檔案不出電腦）；獲客靠部落格、SEO、內容行銷、Reddit	要整理大量照片／發票／掃描檔的個人與小商家；買「一次把幾百個 IMG_xxxx 改成人看得懂的名字」，並願為「檔案不外流」多付一次錢	TrustMRR 以 Polar API 驗證（2026-12-13 同步）：近 30 天 US$223（+47.3%）；累計 US$7,975；近 12 個月 US$3,547；MRR 0、0 有效訂閱（純買斷／點數）；近 30 天訪客 960、每訪客 US$0.23；毛利率 95%（自填）	2025-02-09 至 2026-12-13	A：第三方以 Polar API 驗證	MRR 為 0，收入全是一次性與點數，月收 US$223 只夠當副業；土耳其登記；同需求已有日本 SINQWELL「電子帳簿リネーマー」（¥2,980 買斷、25 檔免費）等競品，差異只剩本機處理與 UI	把場景縮到台灣會爆量的檔案：電子發票／收據報帳、旅遊照片按地點改名、蝦皮商品圖按 SKU 改名；先賣本機買斷版（不必付模型費），再加「公司統編＋月份」自動分資料夾的加值版	https://trustmrr.com/startup/ai-renamer	ai-renamer|2026-12
+2026-12-13 21:38	Sonder（yousonder.com；Lexi Kaz＋Mike Langdon；對照）	訂閱制 SaaS（作者書本→短影音行銷）	愛沙尼亞（TrustMRR 登記 EE；2–5 人）	作者輸入書名與內容→自動產出可發 TikTok／IG Reels／YouTube Shorts 的短片（腳本、畫面、字幕）；US$49／99／209 月費	已出書但沒時間做內容的作者、靠自己賣書的顧問與講師；買「不用學剪片也能每天發片」	TrustMRR 以 Stripe API 驗證（2026-12-13 同步）：近 30 天 US$24,921；MRR US$15,497（+5.9%）；164 有效訂閱；累計 US$58,012；2026-09-10 創立	2026-09-10 至 2026-12-13	A：第三方以 Stripe API 驗證	上線僅 3 個月，成長可能集中在單一渠道，還不是穩定曲線；2–5 人團隊，一人無法完全複製；近 30 天現金 US$24.9k 高於 MRR US$15.5k，差額來自年繳／一次性入帳，不能當月經常性收入；愛沙尼亞登記	把「書」換成台灣的自出版、線上課與講師個人品牌：用 3 個模板（金句卡、作者口播、章節摘要）做 US$19–29 月費，先賣 10 位講師驗證「發片數→賣課轉換」再擴品類	https://trustmrr.com/startup/sonder	sonder|2026-12
+```
+
+- 入表狀態：以上 3 筆皆「未入表」（本輪未查 Google Sheet；比對以本檔去重鍵為準）。
+- 台灣本輪 0 筆（連續第 10 輪）：TrustMRR TW 仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa）且已全收或排除；Portaly 12 月唯一新案例 CaseFlow（凱文設計，AI 報價單工具，上線 4 個月、200+ 用戶）全文只寫「商業價值不高」，無營收或付費人數；Threads／Medium 的月營收貼文仍只有榜位與估算。
+- 大陸本輪 0 筆：TrustMRR CN 18 家逐一讀 .md，除 HuntifyAI（目錄站，前幾輪已排除）、PhotoPrompt（累計 US$320）、StarVeil（US$63）外全部歸零；掘金 12 月帶金額的是「日入 3.7 元」「30 天 30.5 元」等級；V2EX 12 月 AI 賺錢討論串 149 樓全為自述、無具名產品後台；阿里雲 OPC 第 86 篇是美國作者（US$49/月託管 AI 助理、累計 US$32.7 萬、12 月近 30 天 US$1.53 萬、531 訂閱），非大陸且產品未具名。
+- 香港 1 筆：Cinema Studio 3.0／DashCreat（微額，5 訂閱）。
+- 土耳其 1 筆：AI Renamer（Polar 驗證，累計 US$7,975；檔內已有 SoundBoost.ai 以土耳其計的先例）。
+- 對照 1 筆：Sonder（愛沙尼亞，3 個月做到 MRR US$15,497）。
+- 本輪掃描：TrustMRR 國別頁 TW(5)／CN(18)／HK(96)／SG(96)／IN(96)／JP(25)／KR(12)／TH(26)／VN(58)／MY(51)／ID(70)／PH(30) 共 560 個 .md 全量重掃；`/api/ai/discovery` 的 recentlyAdded／fastestGrowing 各 25 家；WhyItEarns 12-13 問答頁（135 家）；MakerGain 開發者特稿（cloudhao1999、Jaewon Seo、ArkLab、Thai Nguyen、Suho Lee、Simon、Tamil Iniyan、Benjamin Chen）；Portaly 案例頁；Baiya Lab 生財日報 12-06／12-08／12-10／12-12；note 12 月月報（AI Renamer 拆解、サビちゃん、テキシア、みっぴー）；掘金與 V2EX 12 月貼文。
+- 重複查到但未重收：hidden-business-59（第十八輪已收，本輪 596 訂閱、近 30 天 US$6,496 仍同月不重收）、Language Babe Trainer（已收）、Sync: Plan & Actual（已收）、Comnyang（已收）、OnePhoto（已收）、MagicSlides（已收）、Slotbound（已收）、五十嵐／ビリーブ／ポコヨ／テキシア／ゴリラポシェット（已收）。
+- 搜尋狀況：web_search 期間 Google、DuckDuckGo、Ecosia、Mojeek、Firecrawl、Parallel 皆回封鎖或限流，僅 Exa 可用；其餘以直連官網、TrustMRR `.md`、note、MakerGain 完成，未因此編造案例。
+- 未收／待核：CaseFlow（台灣，無營收）、圖切助手／PicSlicer（大陸 cloudhao1999，只公布定價 ¥3／US$0.99，無銷量）、輕羽雲筆記（大陸，付費 10 位、無單價）、ArkFlow（大陸，7 天下載 1,000、0 收入）、SINQWELL 電子帳簿リネーマー（日本，只有定價 ¥2,980）、Chat whisperer（前輪已排除，產品不可見）、PortTraceX（越南，非 AI）。
+
 ## 待核（不入案例庫）
 - 一天一AI（台灣，《經理人》；2026-11-09 Portaly 官方案例）：把每日 AI 教學做成產品並串 Portaly Payment 收款，但全文無營收、付費人數與單價，只有收款事實。
 - 時蹤（大陸，阿泰，桌面 Agent 助手）：InfoQ 訪談自述 2025-03 上線、用戶破千、付費率約 10%、留存約 40%；無金額、無後台，且資料已超過 3 個月。
@@ -953,3 +973,8 @@
 - 2026-12-11 #25 第十三輪新增 5 筆（Easy Cut、Decible.io、許飛 AI 漫劇、OneApps Studio／OnePhoto、ダダ太郎 ADV）寫入 memory/ai-money-cases.md；台灣仍無新付款案例；local 鏡像整份覆寫、cmp 一致。 · from: Automation AI 賺錢案例：每日找新案例
 - 2026-12-11 #25 第十四輪新增 5 筆（Bilinote Pro、Project A.R.I.A.、あさぎり 56 App、PocketDPE、Stencil AI）寫入 memory/ai-money-cases.md；台灣仍無新付款案例；local 鏡像整份覆寫、cmp 一致。 · from: Automation AI 賺錢案例：每日找新案例
 - 2026-12-12 #25 第十八輪新增 5 筆（阿布、MathPal、LipsyncX、Snapcut AI、EverLearns）寫入 memory/ai-money-cases.md；台灣仍無新付款案例；local 鏡像整份覆寫、cmp 一致。 · from: Automation AI 賺錢案例：每日找新案例
+- TrustMRR 亞洲國別頁本輪 560 個 `.md` 全量重掃後增量見底：下一輪起不再逐頁重掃，只在 `/api/ai/discovery` 的 recentlyAdded／fastestGrowing 出現新 slug 時回頭讀 `.md`。
+- 台灣改盯 Portaly 用戶案例頁（`blog-case-study-*`）：目前每篇都停在「敢不敢收費」、沒有金額；下一輪只挑內文出現營收或付費人數者。
+- 大陸下一輪只追「作者自貼微信支付／流量主後台」的貼文；12 月掘金樣本全是數元級，不再收。
+- 日本 note 月報與 MakerGain 特稿仍可補，但 cloudhao1999、ArkLab、Thai Nguyen 這類只公布下載或定價者維持待核；門檻仍是金額或付費人數。
+- 土耳其這類「半亞洲」樣本可當亞洲對照（前有 SoundBoost.ai），但每輪最多 1 筆。
