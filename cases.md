@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 02:09（台北；第四十五輪）
+最後更新：2026-12-14 04:15（台北；第四十六輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1042,3 +1042,19 @@
 - 大陸 0 筆：CN 18 家除哥飛匿名站（已收）與 HuntifyAI（目錄站）外，其餘皆累計 US$1k 以下或近 30 天歸零；掘金本週仍是「拆國外案例」與數元級複盤（厨菜记、码上取已收且金額未變）。
 - 其他亞洲 4 筆，主題是「同一個模型能力，賣給不同錢包」：Aymo（孟加拉，轉售多模型給小團隊）、Indilingo（印度，低單價高訂閱數）、ClawLink（斯里蘭卡，替 agent 代管憑證）、SkinPal（尼泊爾，把自拍變成可比較的讀數）。四筆的 MRR 都與近 30 天同量級，沒有一筆靠一次性衝現金。
 - 已排除（本輪查到但未列）：Language Babe Trainer（KR，已收；官網仍未見 AI 說明）、Kortex（IN，已收）、Aisma Lab／Embraces.AI（SG，已收）、aikeyboard（HK，US$23,405 MRR，已收）、AI Baby Generator（HK，已收）、Postiz／Laper／Hypit／Skillry（已收或已排除）、sbl（IN，近 30 天 US$9,848、MRR US$10,429、48 訂閱、累計 US$148,909，但產品以 Stealth Company 匿名、無法核 AI 交付）、VideoDubber（IN，兩筆掛牌口徑不一致且累計停在舊期）、AudioX（HK，近 30 天 US$925、MRR US$986，金額過小）、Lumenfeng（HK，累計 US$313、0 訂閱）、japanese-education-app（SG，1 人、MRR US$6,548，但描述未見 AI 功能，維持排除）。
+
+## 第四十六輪（2026-12-14）
+
+```tsv
+2026-12-14 04:15	Hirevire	訂閱制 B2B（AI 非同步面試初篩）	印度（孟買；TrustMRR 登記 IN；2021-12 成立）	候選人自錄影片回答固定題目、免登入；21 種語言、AI 產出評分卡與自動淘汰，被淘汰者不佔方案名額。	招募團隊與中小企業；買「第一輪電話面試不必排時段」。	Stripe API 驗證：近 30 天 US$13,570；MRR US$14,283（+0.5%）；累計 US$298,062；近 30 天營收成長 -0.9%；方案 US$79／199／249 月費（年繳 US$468／1,188／2,388）。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	有效訂閱數、AI 評分準確度與毛利未公布；金額未按 AI 功能拆分，不能由總營收推斷評分卡貢獻。	7 天內用 3 段合成面試影片產一份評分卡，請一位 HR 盲測排序，測是否願付一次費。	https://trustmrr.com/startup/hirevire	hirevire|2026-12
+2026-12-14 04:15	BankStatementConverters.ai	訂閱制 B2B 小工具（PDF 對帳單轉試算表）	印度（TrustMRR 登記 IN；2025-09 成立）	銀行／信用卡對帳單 PDF 與掃描檔轉 Excel、CSV、QuickBooks、Xero、QIF、OFX，另有 API；免費每日頁數，付費 US$15–50/月。	會計師、記帳士與小型財務團隊；買「每月手動重打對帳單」那段工。	Dodo Payments＋Lemon Squeezy API 驗證：近 30 天 US$866（-20.7%）；MRR US$843；累計 US$12,046；月線 2026-06 US$1,554、7 月 US$2,131、8 月起回落。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串接 Dodo Payments 與 Lemon Squeezy	金額小且 7 月後走低；轉檔準確率、退款率與 API 成本未核，不能把總營收歸給單一輸出格式。	7 天內拿三份不同銀行的合成對帳單，做一份人工覆核的 Excel 交付，先報單次價。	https://trustmrr.com/startup/bankstatementconvertersai	bankstatementconvertersai|2026-12
+2026-12-14 04:15	GetAmiora	訂閱制 B2C（AI 口說語言家教 App）	美國（Amiora AI, Inc.；2026-07 成立）	主打「先開口」：與 AI 家教對話、即時給更道地的說法與改進建議；西語、法語、義語、葡語、德語、英語。	想真的開口說、卡在單字與連勝的語言學習者；買「對話當下就被糾正」。	RevenueCat API 驗證：近 30 天 US$39,929；MRR US$14,543（+20.6%）；1,630 有效訂閱；累計 US$105,069。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串接 RevenueCat	近 30 天遠高於 MRR，年繳或一次性入帳混在裡面，不能全當月訂閱；App 內購價格、模型與語音成本、留存都未核。	7 天內用 3 段自錄口說做「錯句→更好說法」對照卡，找 5 位學習者盲測，測是否願付一次批改費。	https://trustmrr.com/startup/getamiora	getamiora|2026-12
+2026-12-14 04:15	JayMaker AI	訂閱制 B2C（AI 影片 agent）	美國（JAYMAKER AI LLC；2026-08 上線）	描述想法、貼腳本或參考片，產出可直接發布的 UGC 廣告、產品廣告、短片與解說影片；US$19／39／79+ 月費對應約 40／100／250 支 30 秒影片。	投放素材需求高的行銷與小品牌；買「不必開剪輯軟體就有的成品」。	Stripe API 驗證（12-13）：MRR US$15,000；570 有效訂閱（每訂閱約 US$26）；月線 2026-08 US$39、9 月 US$2,603、10 月 US$13,364、11 月 US$16,807。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe（經 theaireceipts 逐筆核對）	4 個月衝到 1.5 萬 MRR，但影片生成成本未揭露、毛利未知；12-01 已掛牌出售（售價為自述）；訂閱數為平台口徑。	7 天內用一個真實商品 brief 產 3 支 30 秒廣告，請投放者盲選，測是否願付一次製作費。	https://theaireceipts.com/case-studies/jaymaker-ai	jaymaker-ai|2026-12
+2026-12-14 04:15	EasySlice.AI	訂閱制 B2C（YouTube 自動切片）	美國（EasySlice Ai LLC）	綁一個 YouTube 頻道，新片上傳後自動切直式短片並發到 TikTok、IG、YouTube Shorts、FB；Whop 上賣年繳 US$149.99／299.99／599.99。	想靠 clipping 獎金與導流的內容創作者；買「一次設定、長期自動發片」。	Whop API 驗證（TrustMRR 串接）：MRR US$12,200；350 有效訂閱（每訂閱約 US$35）；月線 2026-03 US$4,274、6 月峰值 US$32,770、10 月 US$11,164、11 月 US$27,533；12-09 已掛牌出售。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Whop（經 theaireceipts 核對）	月線大起大落＝年繳與季節性混在一起，不能當穩定 MRR；切片品質、版權風險與平台政策未核。	7 天內拿 3 支授權長片做 9 支直式切片，人工檢查字幕與版權，先賣單次切片包。	https://theaireceipts.com/case-studies/easyslice-ai	easyslice-ai|2026-12
+```
+
+- 本輪掃描：TrustMRR 公開 discovery（recentlyAdded／fastestGrowing 各 25）、MakerGain 20 篇最新報告逐篇核對、theaireceipts 86 家驗證名單與 12-13 更新案例、whyitearns 12 月月報、掘金關鍵字、Threads 台灣、韓媒（전자신문／이데일리／이코노미스트）Heyron 報導。
+- 台灣連續第 13 輪 0 筆：TW 國別頁改為前端載入，本輪無法用公開 JSON 讀取（先前快照 5 家皆已收或排除）；Threads @ella.ai.create.tw（月入約 NT$7.3 萬自述）與 @jacky5453（FB 訂閱 1,600 人、約 US$2,500/月自述）都沒有後台截圖，維持待核、不入庫。
+- 大陸 0 筆：掘金 12 月仍是方法論與數元級複盤（廚菜记 44 天 375.5 元、码上取金額未變）；小红书／即刻本輪沒有帶後台的新產品。
+- 其他亞洲 2 筆：Hirevire（印度，面試初篩）、BankStatementConverters.ai（印度，對帳單轉檔）。歐美對照 3 筆：GetAmiora（語言口說，App 內購）、JayMaker（4 個月衝上 US$1.5 萬 MRR）、EasySlice（Whop 年繳、月線大起大落）。
+- 已排除：Qoest（PK，資料停在 2026-03、近 30 天 -99.2%，已過時）、Heyron（US，2026-12-12 已收列，同月不重收；本輪只補到 12-13 同口徑與韓媒交叉）、Mirage（IN，無 AI 交付描述）、CozyMac／dustyPad（非 AI）、Clawdi（US，近 30 天 US$439,333 但 MRR 僅 US$1,722，營收集中在少數企業單，無法拆 AI 功能）。
