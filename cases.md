@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 04:15（台北；第四十六輪）
+最後更新：2026-12-14 06:09（台北；第四十七輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1058,3 +1058,19 @@
 - 大陸 0 筆：掘金 12 月仍是方法論與數元級複盤（廚菜记 44 天 375.5 元、码上取金額未變）；小红书／即刻本輪沒有帶後台的新產品。
 - 其他亞洲 2 筆：Hirevire（印度，面試初篩）、BankStatementConverters.ai（印度，對帳單轉檔）。歐美對照 3 筆：GetAmiora（語言口說，App 內購）、JayMaker（4 個月衝上 US$1.5 萬 MRR）、EasySlice（Whop 年繳、月線大起大落）。
 - 已排除：Qoest（PK，資料停在 2026-03、近 30 天 -99.2%，已過時）、Heyron（US，2026-12-12 已收列，同月不重收；本輪只補到 12-13 同口徑與韓媒交叉）、Mirage（IN，無 AI 交付描述）、CozyMac／dustyPad（非 AI）、Clawdi（US，近 30 天 US$439,333 但 MRR 僅 US$1,722，營收集中在少數企業單，無法拆 AI 功能）。
+
+## 第四十七輪（2026-12-14）
+
+```tsv
+2026-12-14 06:09	dialagram（dialagram.me；Masfiq Mahmud）	每週訂閱 B2C（LLM API 中轉／路由器）	孟加拉（TrustMRR 登記 BD；1 人）	提供 OpenAI 相容端點，一個每週方案不設每小時／每週呼叫上限，把多家模型的用量包成定價；US$5.50／週；Python 後端、Dodo Payments 收款。	每天跑 AI 的重度個人（寫程式、研究、產品營運）；買「不用盯額度、不必自己管多把金鑰」。	Dodo Payments API 驗證：累計 US$4,341；MRR US$2,022；80 有效訂閱；近 30 天 US$1,807；US$5.50／週。	2026-08-23（平台最後同步；已過時）	A｜TrustMRR 串 Dodo Payments（非 Stripe）	Dodo 金鑰 2026-08-23 後過期，資料已逾 3 個月；上游模型的轉售毛利、合規與退款率未揭露；80 訂閱×US$5.5／週≈US$1.9k 與 MRR 相符，近 30 天略低於 MRR＝有流失；不能從累計 US$4.3k 回推利潤。	同樣的「每週吃到飽」可套在單一高頻 API（OCR、翻譯、語音轉字）；先算每週邊際成本，再定低於競品月費的週價。	https://trustmrr.com/startup/dialagram	dialagram|2026-08
+2026-12-14 06:09	Stealth Company（TrustMRR 代號 stealth-company-81；負責人代號 hule）	訂閱＋點數包 B2C（多模型 AI 影像／影片工作台）	香港（TrustMRR 登記 HK；1 人、自籌）	一個 workspace 串多個影像與影片模型：文字或參考圖→影片、商品視覺、社群素材；免費層＋月／年點數訂閱＋一次性點數包；Next.js＋Creem 收款，主要渠道是 SEO。	創作者、行銷與小品牌；買「同一個地方把多模型出圖與出片做完」。	Creem API 驗證：累計 US$105,705；MRR US$2,497；69 有效訂閱；近 30 天 US$1,999。	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Creem	品牌匿名，無法核對實際站點、模型授權與退款；69 訂閱換 MRR US$2,497＝每訂閱約 US$36／月，但近 30 天低於 MRR＝點數包（一次性）與流失混在一起；推論成本與毛利未揭露。	不要自己做模型：把 3–5 個模型包成「一種成品」（商品圖、15 秒短片），點數制收費，SEO 打「模型名＋用途」長尾。	https://trustmrr.com/startup/stealth-company-81	stealth-company-81|2026-12
+2026-12-14 06:09	王天一（音譯）AI 廣告工作室（產品名未公開；上海）	接案服務 B2B（AI 生成廣告素材）	中國大陸（上海；1 人；26 歲，前網路公司產品經理）	去年辭職後一人用 AI 為企業製作廣告素材，接單交付；無公司、無團隊。	需要廣告素材的中小企業與品牌；買「比代理商快、比外包便宜」。	天下雜誌引述（Bloomberg／AFP／DW 綜合）：月收入最高 4 萬元人民幣（約 NT$19.8 萬）。	2026-12-04（報導）；收入期間未明（辭職後至今）	C：媒體引述個人，無後台截圖、無客戶數	「最高」不是穩定月收；無產品名與後台可核；未扣模型與算力成本（同文引 OPC 報告：每 5 位創業者就有 1 位每月算力支出逾 US$200）；1 人接案無法規模化。	先不做 SaaS：談 3 家固定客戶的「每月 N 支素材」月費，把提示詞與版型存成模板，再決定是否產品化。	https://www.cw.com.tw/article/5145509	wang-tianyi-ai-ads|2026-12
+2026-12-14 06:09	王艾瑪（Emma Wang）AI 微短劇編劇＋線上課（作品名未公開）	內容製作＋知識付費 B2C	中國大陸（城市未揭露；1 人；2024 起）	把 ChatGPT、Claude、DeepSeek、豆包等 6 款模型當「長老會」互相辯論劇情反轉（例如把豪門外遇劇搬到古羅馬），再自己合稿；收入來自劇本稿費與線上授課。	短劇平台與想學方法的創作者；買「可量產的劇本」與「多模型互評的流程」。	天下雜誌引述：每月賺進數千美元；同文另述其單部劇本稿費一年內幾乎腰斬（平台製作費由每分鐘 US$300 降至 US$150–200）。	2026-12-04（報導）	C：媒體引述，無平台後台、無稿費單	收入含課程與稿費，無法拆分；稿費腰斬即供給過剩的直接證據；每月模型成本未揭露；產品名與帳號未公開。	把「多模型互相批評」固化成流程（各寫 1 版→互評→合稿），賣流程與模板，而不是賣單篇劇本。	https://www.cw.com.tw/article/5145509	emma-wang-ai-drama|2026-12
+2026-12-14 06:09	Tiro（韓國；創辦人 Lim）	訂閱制 B2B（AI 會議錄音與紀錄）	韓國	自動錄音並整理會議紀錄；個人方案按錄音時長扣額度，重新生成摘要與追問不扣額度；Team 方案按席位收費。2026-08 韓國電信 LG U+ 經部門試用與權限／資安審查後全公司導入。	會議多的企業員工與採購；買「開會不必邊聽邊記」。	創辦人於 d·camp 訪談自述：MRR 至少 US$100,000（2026-02-23）；未公布截斷時點與後續月線。	2026-02-23（自述時點；已過時）	B：創辦人受訪自述，經 MakerGain 2026-12-11 報告整理	自述數字已逾 3 個月且無截圖／平台驗證；「至少」為下限非精確值；團隊規模、毛利、LG U+ 合約金額皆未揭露；生成摘要不另收費＝用量增加不帶收入。	切一個「開完會還要再做一次」的重複動作（會議紀錄、客服通話摘要），按時長限量、團隊按席位收費，用大企業試用換全公司導入。	https://makergain.com/en/reports/tiro-profile/	tiro|2026-02
+```
+
+- 本輪掃描：TrustMRR 16 個國別頁（TW／CN／HK／JP／KR／TH／VN／MY／ID／PH／SG／IN／BD／PK／LK／NP，改用 `/country/XX` 直接讀，全部可讀）逐頁核對既有 210 筆找未收者；`api/ai/discovery` 的 recentlyAdded／fastestGrowing 各 25；MakerGain 最新 50 篇報告與 zh-tw 225 個案例 slug；theaireceipts 86 家；36氪（白鲸出海）12 月三篇；天下雜誌 12-04 OPC 編譯；掘金／V2EX 關鍵字；Threads 繁中；韓媒（전자신문／이데일리／이코노미스트）與 d·camp。
+- 台灣連續第 14 輪 0 筆：`/country/TW` 仍只有 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除（前兩者無 AI 功能、BestskyTools 是目錄站）；Threads 與繁中搜尋本輪仍只有自述（@ella.ai.create.tw、@jacky5453），無後台。
+- 大陸 2 筆皆 C 級、同一篇天下 12-04（Bloomberg／AFP／DW 編譯）：王天一（AI 廣告接案，月入最高 ¥4 萬）、王艾瑪（多模型互評寫微短劇，月賺數千美元）。同文另有姚振國（AI 記帳服務逾百家微型企業）與張乾超（80 個 AI 代理、月產 2,000 款棒球帽設計）只有客戶數與產能、無金額，留待核；掘金 12 月仍是數元級複盤。
+- 其他亞洲 2 筆＋1 個 B 級：Stealth Company（HK，1 人、多模型影像工作台，Creem A 級、12-13 同步）、dialagram（BD，LLM API 每週吃到飽，Dodo A 級但停在 8-23）、Tiro（KR，創辦人自述 MRR ≥US$10 萬但數字停在 2026-02）。
+- 已排除：Supergrow（IN，US$79k MRR 但 Stripe 停在 2026-02-28，前幾輪已排除，不重收）、anonymous-startup-110／private-enterprise-77／confidential-startup-82（HK，累計 US$3.7k～US$69 萬但無產品描述、無法核實 AI 交付）、startup-x7220ipg＝Language Babe Trainer（KR，官網仍未見 AI 說明）、speechactors（IN，前輪已以金額過小排除）、zocialcomment（TH，非生成式 AI）、vividsites／yovid-ai／roomxai／webnovelai／stivio（HK，MRR 均低於 US$600）、Lovekey鍵盤（與第三十五輪同一證據期間，不重收）、Pickle（同 2026-12，不重收）、Tipsy（CN，公司團隊非小團隊）、Rizz（US，創辦人自述 US$400k MRR，僅作對照）。
