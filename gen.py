@@ -7,28 +7,35 @@ Exits 0 with no changes when the file is unchanged.
 """
 import json, os, sys
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else ('cases.md' if os.path.exists('cases.md') else '/Users/richard_han/.orca/bots/bot/memory/ai-money-cases.md')
-src = open(SRC, encoding='utf-8').read()
+import glob
+if len(sys.argv) > 1:
+    SRCS = [sys.argv[1]]
+elif glob.glob('cases*.md'):
+    SRCS = sorted(glob.glob('cases*.md'))
+else:
+    SRCS = ['/Users/richard_han/.orca/bots/bot/memory/ai-money-cases.md']
 
 cases, cur_round, inb, buf = [], '', False, []
-for line in src.splitlines():
-    if line.startswith('## 第'):
-        cur_round = line[3:].strip()
-    if line.strip() == '```tsv':
-        inb, buf = True, []
-        continue
-    if inb and line.strip() == '```':
-        inb = False
-        for r in buf:
-            f = r.split('\t')
-            if len(f) != 13:
-                continue
-            cases.append({'time': f[0], 'product': f[1], 'type': f[2], 'region': f[3], 'what': f[4],
-                          'who': f[5], 'evidence': f[6], 'period': f[7], 'grade': f[8],
-                          'limits': f[9], 'try': f[10], 'source': f[11], 'key': f[12], 'round': cur_round})
-        continue
-    if inb:
-        buf.append(line)
+for src_path in SRCS:
+  src = open(src_path, encoding='utf-8').read()
+  for line in src.splitlines():
+      if line.startswith('## 第'):
+          cur_round = line[3:].strip()
+      if line.strip() == '```tsv':
+          inb, buf = True, []
+          continue
+      if inb and line.strip() == '```':
+          inb = False
+          for r in buf:
+              f = r.split('\t')
+              if len(f) != 13:
+                  continue
+              cases.append({'time': f[0], 'product': f[1], 'type': f[2], 'region': f[3], 'what': f[4],
+                            'who': f[5], 'evidence': f[6], 'period': f[7], 'grade': f[8],
+                            'limits': f[9], 'try': f[10], 'source': f[11], 'key': f[12], 'round': cur_round})
+          continue
+      if inb:
+          buf.append(line)
 
 seen, uniq = set(), []
 for c in cases:
