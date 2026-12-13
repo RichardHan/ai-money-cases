@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-13（台北；第四十一輪）
+最後更新：2026-12-13（台北；第四十二輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -47,6 +47,7 @@
 - 第三十九輪（2026-12-13）：未查表、未寫表；本輪 5 筆入表狀態皆為「未入表」。
 - 第四十輪（2026-12-13）：未查表、未寫表；本輪 2 筆入表狀態皆為「未入表」。
 - 第四十一輪（2026-12-13）：未查表、未寫表；本輪 3 筆入表狀態皆為「未入表」。
+- 第四十二輪（2026-12-13）：未查表、未寫表；本輪 5 筆入表狀態皆為「未入表」。
 
 ## 第一輪（2026-12-10）
 
@@ -687,6 +688,25 @@
 - 搜尋狀況：web_search 期間 Google、DuckDuckGo、Ecosia、Mojeek、Firecrawl、Parallel 皆回封鎖或限流，僅 Exa 可用；其餘以直連官網、TrustMRR `.md`、note、MakerGain 完成，未因此編造案例。
 - 未收／待核：CaseFlow（台灣，無營收）、圖切助手／PicSlicer（大陸 cloudhao1999，只公布定價 ¥3／US$0.99，無銷量）、輕羽雲筆記（大陸，付費 10 位、無單價）、ArkFlow（大陸，7 天下載 1,000、0 收入）、SINQWELL 電子帳簿リネーマー（日本，只有定價 ¥2,980）、Chat whisperer（前輪已排除，產品不可見）、PortTraceX（越南，非 AI）。
 
+## 第四十二輪（2026-12-13）
+
+```tsv
+2026-12-13 22:30	Frontrun（frontrun.vc；Jon Gall／JG）	訂閱制 SaaS（追蹤創投在 X 的關注動作，找早期標的）	美國（TrustMRR 登記 US；1 人；2026-02 成立）	每天掃 2,000+ 位創投在 X 的公開關注動作、比對 42,000+ 家公司，找出「多位創投短期內同時關注」的標的，早上寄 email／Telegram／Slack 報告；另有 REST API 與 MCP，讓客戶的 AI 助手直接取名單；Starter US$49、Pro US$99 月費	創投、天使、幫基金找案子的 deal-sourcing 團隊；買「比融資公告早 2–8 週看到誰在關注誰」	TrustMRR 以 Stripe API 驗證（2026-12-13 10:35 同步）：近 30 天 US$12,531；MRR US$13,192；114 有效訂閱；累計 US$55,260；訂閱 112 時 30 天 US$12,147，倒推客單約 US$108	2026-02 至 2026-12-13	A：第三方以 Stripe API 驗證	AI 主要用於寫程式與報告摘要，核心資產是「盯誰」的名單與平台資料，不是自有模型；平台（X）改規則或限流即斷供；客戶池限於創投圈，天花板明顯；阿里雲 OPC 第 87 篇為未具名轉述，本列以 TrustMRR 具名頁為準	找一個「公開但沒人持續盯」的動作（招聘職缺暴增、店家同時上架同類新品、KOL 連環追蹤同品牌），先手工盯 20 個對象兩週，做成每日 3 行名單賣訂閱	https://trustmrr.com/startup/frontrun	frontrun|2026-12
+2026-12-13 22:34	Brawler（App Store「#1 boxing app」；George Lampropoulos）	訂閱制 iOS App（AI 拳擊教練：上傳對打／空擊影片→技術評分與課表）	美國（TrustMRR 登記 US；19 歲創辦人；非嚴格 1 人：分析系統由技術雇員重建、教學影片跟專業教練拍）	上傳空擊或對打影片→AI 拆解站姿、防禦、腳步、出拳選擇、組合、頭部移動、距離控制 7 項→給 drills；live 模式在雙手放下時即時提醒；另有飲食記錄與連續打卡；月 US$9.99／年 US$59.99（折扣年 US$29.99）	各種程度的拳擊與格鬥自練者；買「沒有教練在場也能被糾正動作」	TrustMRR 以 RevenueCat API 驗證（2026-12-13 10:21 同步）：近 30 天 US$62,324；MRR US$32,691；6,416 有效訂閱；累計 US$255,859；2026-05 開始有收入，11 月 US$62,479 為最佳月；App Store 4.8 分、3,840 則評分	2026-05 至 2026-12-13	A：第三方以 RevenueCat API 驗證	成長主要靠 Meta 廣告與創作者投放，廣告成本未公開，停投即可能回落；「不會寫程式」但後期請技術雇員重建分析、影片跟職業教練合作，不是完全單人；2026-06 曾以 US$20 萬掛售	挑一個你真正練過的運動，先做「上傳影片→3 個具體錯誤＋1 份課表」的最小版本，用一對一創作者合作換首批用戶，再測廣告	https://trustmrr.com/startup/brawler	brawler|2026-12
+2026-12-13 22:38	Pattrn（App Store；Pedro Schott）	訂閱制 iOS App（習慣／紀律追蹤＋AI 教練）	巴西（TrustMRR 未列國別；創辦人 Pedro Schott 巴西、App Store 開發者本人；1 人；2025-02 上線）	60 天紀律挑戰、連續天數、專注分數、桌面小工具；不確定怎麼設目標時問內建 AI 教練（接 OpenAI）；免費下載，訂閱解鎖進階；US$4.99／月起、年 US$34.99、買斷 US$44.99	想建立習慣、維持自律的個人（創作者、學生、運動者）；買「有人盯＋看得到連續紀錄」	TrustMRR 以 RevenueCat API 驗證（2026-12-13 10:44 同步）：近 30 天 US$17,474；MRR US$8,046；2,856 有效訂閱；累計 US$87,936；2026-02 US$13,023→6 月 Meta 廣告帳號被封跌到 US$1,047→11 月 US$15,721 回到高點	2025-02 至 2026-12-13	A：第三方以 RevenueCat API 驗證	30 天現金是 MRR 的 2.2 倍，年繳與買斷一次入帳，不能當穩定月收；成長高度依賴 Meta 廣告，2026-02 一封號即掉 8 成；2026-08 起以 US$17.5 萬掛售，16 位買家表達興趣；AI 教練每次呼叫都有成本	先做一個自己每天真的會開的小工具，上架後只優化「試用開始」這個事件；內容一定要露出產品名，避免爆紅只帶來 200 個下載	https://trustmrr.com/startup/pattrn	pattrn|2026-12
+2026-12-13 22:42	GETebook.ai（getebook.ai；Bogdan Dragomir）	訂閱＋點數制 SaaS（一句話生成可出版的電子書）	羅馬尼亞（布加勒斯特；TrustMRR 登記 RO；1 人；2025-07-29 成立）	輸入主題、讀者、語氣→AI 產出大綱、章節與封面→匯出 PDF／EPUB／Word，可上 Amazon KDP、Etsy、Apple Books；免費預覽全文，下載需訂閱；US$29／月 300 點到 US$99／月 2,000 點，依書型扣 25–60 點	想賣電子書、做 lead magnet 的創作者、教練、行銷人與獨立作者；買「不用會寫、不用會排版就能上架賣」	TrustMRR 以 Stripe API 驗證（2026-12-13 09:13 同步）：近 30 天 US$28,768；MRR US$13,441；281 有效訂閱；累計 US$196,596；2026-07 US$19,312、8–9 月約 US$47,000、10 月 US$36,754（已從高點回落）	2025-07-29 至 2026-12-13	A：第三方以 Stripe API 驗證	前一年 MRR 只有 US$249，靠 2026-06 起改文案（賣「在家賣電子書賺外快」而非「做電子書」）與 Meta 廣告才起來；廣告費 US$2–3 萬／月（自述），停投即回落；毛利率 50% 為自填；AI 生成內容不可退款	挑一個「買家本來就在花錢」的成品（履歷、講義、著色本、KDP 書），先做免費預覽、下載收費，再用三批素材／週測 Meta 廣告	https://trustmrr.com/startup/getebook-ai	getebook-ai|2026-12
+2026-12-13 22:46	MimikFlow（mimikflow.com；Mo Alani；Danmind SAS）	訂閱制 SaaS（LinkedIn AI 開發客戶：找訊號→寫信→回覆→約會議）	法國（TrustMRR 登記 FR；1 人；2026-03 成立、4 月上線）	給網站或 LinkedIn 資料→AI 學會賣什麼→找有購買訊號的人（剛融資、招聘、換職）→用你的語氣寫第一封、追蹤、回覆並約進行事曆；可逐封審核；接 Claude／ChatGPT 使用；Pro €97／月、Pro Plus €137、代操 Growth €997	靠 LinkedIn 開發的 B2B 專業人士、顧問、代理商；買「少發一點、但有人回」	TrustMRR 以 Stripe API 驗證（2026-12-13 09:51 同步）：近 30 天 US$15,293；MRR US$12,473；84 有效訂閱；累計 US$54,239；月收 4 月 US$1,875→10 月 US$10,986，11 月已超過 10 月	2026-04 至 2026-12-13	A：第三方以 Stripe API 驗證	先用 n8n 手搓 3 個月跑真實 outreach 才寫成 App，前期邏輯驗證不能省；LinkedIn 對第三方自動化的條款風險由用戶承擔；30 天現金高於 MRR 是因年繳一次入帳；創辦人有 10 年資料科學背景	選一個你已經在做的重複流程（找名單、寫第一封、追蹤），先在 n8n 跑兩週真實數據，再花一個月寫成產品	https://trustmrr.com/startup/mimikflow	mimikflow|2026-12
+```
+
+- 入表狀態：以上 5 筆皆「未入表」（本輪未查 Google Sheet；比對以本檔去重鍵為準）。
+- 台灣本輪 0 筆（連續第 12 輪）：TrustMRR TW 仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa）且已全收或排除；Portaly 12 月案例仍無營收；Threads 的月營收貼文只有榜位與估算；App Store 暢銷榜反查不到開發者公開後台。
+- 大陸本輪 0 筆：阿里雲 OPC 86（Heyron，已收）與 87（Frontrun，本輪已具名收入案例庫）都是轉述；掘金 12 月帶金額者仍為數元級；36氪 12 月多為公司級（Tipsy、Moras ARR US$1,000 萬 D 級）或遊戲（Slotbound 已收）；V2EX 無具名產品後台。
+- 其他亞洲 0 筆新增：TrustMRR 國別頁 TW(5)／CN(18)／HK(174)／SG／JP(25)／KR(12)／TH／VN／MY／ID／PH 重掃；note 11 月月報（Tsuzuki、ゴリラポシェット、ポコヨ、ビリーブ、texiaApps）與 DBD APP 均已收或非 AI（Wallop 為英國非 AI、월폽 同）；Audio Visualizer（US$364）已收。
+- 歐美對照 5 筆：Frontrun（A，Stripe）、Brawler（A，RevenueCat）、Pattrn（A，RevenueCat，封號後回升）、GETebook（A，Stripe，高點回落）、MimikFlow（A，Stripe）。
+- 本輪掃描：TrustMRR 國別頁與 discovery API、Solo100K 全部 25 案、Small Start 12 月新增、note 11 月月報、DBD APP 12-10～12-13、1k.com.cn 18 篇 OPC、阿里雲 OPC 86–87、aihustletracker 231 案、WhyItEarns、MakerGain 12-13 feed、掘金搜尋 API、36氪、V2EX。
+- 重複查到但未重收：Cinema Studio、AI Renamer、Sonder、ReadLens、ThreadMaster、Stencil AI、Heyron、Polsia、Postiz、Laper、CreativeClaw、Mono、slotbound、Smooth AI、Speechactors（本輪新查但金額過小）。
+- 未收／待核：Wallop（英國，RevenueCat A：30 天 US$4,647、MRR US$3,143、316 訂閱，但產品是預算 App、非 AI）；Post Bridge（加拿大，Stripe A：30 天 US$51,487、MRR US$50,476，但產品是社群排程、非 AI）；Ritmo（法國人在巴西，RevenueCat A：30 天 US$14,794，運動交友、非 AI）；AutoShorts.ai／ReelFarm（資料為 2024–2025，已過時）；Moras（K2 Lab，公司級 ARR US$1,000 萬，D 級）；AI 代寫年終總結（騰訊雲 OPC 84，產品未具名、只有旺季月入 ¥1.8 萬）；證件照小程序（X 原帖自述營收超 ¥5 萬，產品未具名）；GetEbook 由第三十七輪待核升級為本輪 A 級，該待核列移除。
+
 ## 待核（不入案例庫）
 - 一天一AI（台灣，《經理人》；2026-11-09 Portaly 官方案例）：把每日 AI 教學做成產品並串 Portaly Payment 收款，但全文無營收、付費人數與單價，只有收款事實。
 - 時蹤（大陸，阿泰，桌面 Agent 助手）：InfoQ 訪談自述 2025-03 上線、用戶破千、付費率約 10%、留存約 40%；無金額、無後台，且資料已超過 3 個月。
@@ -697,7 +717,6 @@
 - Notewave（越南 Alex Nguyen）：IndieMakerList 寫 $47.5K/mo，另一頁寫 ~$19K/mo（2026-05）；騰訊雲 2026-11-11 轉述「37 萬用戶、月入 ¥13 萬、把月付 US$20 改週付 US$10」，仍無 TrustMRR／金流原始頁，口徑互相矛盾，維持待核。
 - TonePerfect（AI 發音教練，1 人 Nik）：TrustMRR 經 RevenueCat＋Stripe 驗證，近 30 天 US$16,445、MRR US$5,187、576 訂閱、累計 US$78,258（2026-12-11 同步）；支援中文聲調評分，但國別未揭露，2026-12-09 以 US$499,999 掛牌出售，入庫前需先確認地區與 AI 自有程度。
 - 小烽海外 AI 工具站（大陸，生財有術 2026-12-01；2026-12-13 第三十七輪新增）：上線半個月收到首筆 US$19.9；產品未具名、無後台截圖，只有金額。
-- GetEbook（getebook.ai，創辦人 Bogdan；2026-12-13 第三十七輪新增）：4 個月 US$13 萬、1,700 付費、約 5,000 註冊、US$29/月起＋credits＋課程；數字來自 Starter Story 訪談出示後台，國別與支付平台未核實。
 - AI 學科知識卡片（大陸，心海的貓；2026-12-13 第三十七輪新增）：20 天店鋪＋私域合計 ¥1 萬餘、公眾號新增 883 關注；口徑混合、無單品付款截圖。
 - zohanlin（台灣，Threads 2026-11-06）：第一個 App 上架 260 天 MRR 剛破 US$100，自述靠 ASO 與大膽收費；未公開產品名、訂閱數與下載，只能當「台灣有人付費但金額極小」的旁證。
 - Ultra Lab（台灣彰化，一人公司）：只有標價與「自己收訂閱費」自述，無金額。
@@ -978,3 +997,6 @@
 - 大陸下一輪只追「作者自貼微信支付／流量主後台」的貼文；12 月掘金樣本全是數元級，不再收。
 - 日本 note 月報與 MakerGain 特稿仍可補，但 cloudhao1999、ArkLab、Thai Nguyen 這類只公布下載或定價者維持待核；門檻仍是金額或付費人數。
 - 土耳其這類「半亞洲」樣本可當亞洲對照（前有 SoundBoost.ai），但每輪最多 1 筆。
+- 2026-12-13 第四十二輪：亞洲國別頁與日本／韓國月報增量見底，改用 Solo100K／Small Start 的「付款 API 驗證＋近 30 天」清單補歐美對照；下一輪仍先掃亞洲新 slug，沒有才收對照。
+- 同一產品在 TrustMRR 的 30 天現金與 MRR 常背離（年繳、買斷、促銷一次入帳）：寫 MRR 與近 30 天兩個數，不把 30 天現金當月收。
+- 廣告型 App（Brawler、Pattrn、GETebook）要記「停投風險」與封號史，不能只看上升曲線；掛售中的產品在限制欄註明。
