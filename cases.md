@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-15 02:15（台北；第 59 輪）
+最後更新：2026-12-15 04:10（台北；第 60 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1283,3 +1283,20 @@
 - 待核（查到但未入庫）：Livity（MakerGain 週報稱 TrustMRR／RevenueCat 核驗 2026-11 收入 US$104,738，但 TrustMRR 公開頁 all-time 僅 US$2,734、近 30 天 US$131，兩個口徑對不上，疑為不同實體或機密掛牌，暫不入庫）；38-0-0（UK，iOS 30 萬＋Android 70 萬下載，開發者只說「足以全職」未公布金額）；AI 數學家教王（蒙恬科技 NT$590,050，公司級）、meekee 的 AI 硬體線（Loona 桌面助理、SAYU 錄音秘書、AeroSight 眼鏡皆硬體）；ParakeetAI（自述月入 US$1M，僅創辦人自述）；知識星球「AI 產品經理大本營」3,200+ 成員×¥699、「AI 起勢研究院」10,000+ 成員（人數與標價公開但無實收，且屬社群非產品）。
 - 方法面：本輪把「賣什麼」和「誰收得到錢」拆開看。meekee 賣的是「解掉訂閱選擇困難」——把模型、額度、prompt 全包進一次買斷，靠硬體按鍵當介面，兩次募資合計 NT$3,400 萬；Distribb 賣的是「每天有稿且有人代發」，把 AI 產文變成可外包的日更勞務，30 天 +72.6%。反過來，喜鹿起名寶與 Wireflow 的免費工具頁說明同一件事：把最得意的功能（個性化推薦、免費工具導流）做在需求之前，換不到付費；NotFair 則是把「不可逆操作」變成可審批可撤銷，才敢收 US$99。
 - 風險面：五筆都缺成本口徑。嘖嘖那一筆（含一代專案）是預售＋硬體，NT$9.6M 是含鍵盤滑鼠的收款，不能當軟體 ARR；喜鹿是廣告分成不是訂閱，且作者自估成本；Distribb／Wireflow／NotFair 為 TrustMRR 單一平台串接 Stripe／Whop，日均同步但無 churn 與留存曲線，Wireflow 的 MRR 近 30 天已轉負，Distribb 的 +72.6% 只有一個月，不能外推。
+
+## 第 60 輪（2026-12-15）
+
+```tsv
+2026-12-15 04:10	QR Code AI（qrcode-ai.com；Nicolas Cella）	訂閱制 SaaS（AI 藝術 QR Code 生成＋掃描追蹤）	法國	把品牌元素、連結與風格丟給模型，生成可掃的藝術 QR Code（可嵌 logo、手繪／霓虹／材質風），附掃描次數、地區與裝置追蹤，目的地可事後改；按月訂閱給點數，量大另購點數包	品牌與小型行銷團隊；買「QR 也要能當視覺素材，印出去之後還能改連結看成效」	近 30 天 US$15,533、MRR US$13,874（MRR 近 30 天 −4.6%）、累計 US$354,077	2026-12-14 同步；2026-12-15 讀取	A｜TrustMRR 串接 Stripe，平台公開數據	未公開訂閱數與 churn；掃描成功率、生成品質未實測；碼的美觀與可掃性存在取捨，量大時印刷尺寸限制未驗	用 20 個真實活動連結各生一版碼，實測掃描成功率，並確認已印物料改目的地後是否失效	https://trustmrr.com/startup/qr-code-ai	qr-code-ai|2026-12
+2026-12-15 04:10	Stealth Company（ai-photo-editor-app；匿名掛牌，產品名與網域未公開）	iOS／Android 訂閱 App（AI 自拍重繪成相機／底片風格）	土耳其（TR；團隊規模未揭露）	選一個造型（Canon G7X 數位相機、Kodak Gold 底片、復古拍貼、夜間閃燈）→上傳自拍→輸出同風格重繪；免費版只給本機濾鏡，AI 生成走週訂閱與點數包；iOS 2026-06 上線、Google Play 2026-09 上架	想在社群放「相機感」照片的年輕使用者；買「一鍵有底片味，不必買相機、不必學修圖」	近 30 天 US$66,679、MRR US$70,498、累計 US$268,604；上線約 6 個月	2026-12-14 同步；2026-12-15 讀取	A｜TrustMRR 串接付款 API（匿名掛牌，金流仍由平台驗證）	匿名掛牌：產品名、網域、商店頁、評分與留存都無法查；單月高峰不能年化；獲客成本與抽成後的淨額未揭露	找同類「底片風格」App 的商店評論，數「像不像真的相機」的抱怨比例，判斷這類生圖 App 的回頭客從哪來	https://trustmrr.com/startup/ai-photo-editor-app	ai-photo-editor-app|2026-12
+2026-12-15 04:10	Humanize AI Text（humanizeaitext.ai；AE-intelligence 旗下）	網頁 SaaS（把 AI 生成文字改寫成更像人寫的）	阿聯（AE；AE-intelligence 為多業務控股，團隊規模未揭露）	貼上 AI 產出的段落→改寫成人味文字，並給「AI 偵測分數」對照；按字數賣點數或訂閱，主打交作業、交稿、社群文案	學生、內容工作者與要交稿的人；買「交出去不要被看出是 AI 寫的」	近 30 天 US$32,993（+19.9%）、MRR US$32,531（+11.0%）、近 12 個月 US$350,456、累計 US$903,714	2026-12-14 同步；2026-12-15 讀取	A｜TrustMRR 串接 Stripe，平台公開數據	掛牌是控股公司多業務合計，不能全算 Humanize 一支；偵測分數無公開基準；此類工具同時受學校與平台政策風險	拿 10 段自己寫的文字丟進去，比「改寫後是否保留原意」與「偵測分數變化」，看它賣的是真改寫還是換詞	https://trustmrr.com/startup/ae-intelligence	ae-intelligence|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai/discovery`（recent 25＋fastest 25）、18 個國別頁（TW 5／CN 19／HK 96／JP 25／KR 12／SG 96／IN 96／TH 26／VN 58／ID 72／MY 51／PH 30／BD 68／PK 96／AE 96／SA 4／TR 96／IL 17）共 963 個 slug，逐支抓 804 份新 `.md` 比對既有 276 筆；嘖嘖科技／教育分類與 Google 站內檢索（11～12 月募資成功案）、36氪 AI 頻道、少數派 10～12 月獨立開發文、掘金 OPC 系列與「國內 AI 創業第 3 年」、生財有術 169 篇收入復盤、阿里雲 OPC 專欄、bizgut 62 位獨立開發者榜。
+- 台灣 0 筆：嘖嘖 11～12 月新成功的 AI 案全是硬體或大廠（ARPHA V1 Pro 人臉掌靜脈鎖、ENABOT EBO Max、人因 SAYU AI 錄音秘書、Loona 桌面助理、EDIFIER 翻譯耳夾、LG xboom、INMO GO3 眼鏡、xTool M2 雷雕機），PHILIPS AI 小智囊 NT$13,916,792 為飛利浦台灣公司級；TalkTong（NT$5,798）金額過小；TrustMRR TW 頁仍同 5 家。圭話行銷何佳勳（台灣，1 人 4 個月 30 套系統、1 個訂閱制產品）有過程無金額，列待核。
+- 大陸 0 筆：掘金「國內 AI 創業第 3 年」的 10 個案例（AI 客服出海月入 34 萬、AI 小工具矩陣 MRR 6.2 萬、南京 HR 接單 6,100 元等）全部匿名、無產品名與後台，維持不採；阿里雲 OPC 第 61 篇（37 萬用戶、月收 13 萬）經核為越南 Alex Nguyen 的 Feynman AI（前身 Notewave），兩版口徑仍衝突且 App Store 已下架，維持待核；小紅書桌面寵物（¥1,773.82）與皓月（2025-11 單月 ¥9 萬）為 AI 生產的虛擬資料／掛件，產品本身非生成式功能，依第 59 輪口徑不列入；TrustMRR CN 頁 19 支全在 US$200 以下。
+- 其他亞洲 2 筆（TR、AE）、歐美對照 1 筆（FR），三筆皆 A 級：Stealth Company／ai-photo-editor-app（TR，近 30 天 US$66,679、MRR US$70,498、上線 6 個月累計 US$268,604）、QR Code AI（FR，US$15,533／MRR US$13,874、累計 US$354,077）、Humanize AI Text（AE，US$32,993、MRR US$32,531、累計 US$903,714）。
+- 去重：qr-code-ai、ai-photo-editor-app、ae-intelligence 在檔內均無舊列；Notewave／Feynman、小紅書桌面寵物、皓月、CozyMac、dustyPad、Jiggicons、Speel、Aura++、artkit.cc、video-any、motioncomicgenerator 皆為已收、已排除或維持待核，不重收。
+- 待核（查到但未入庫）：圭話行銷何佳勳（台灣，30 套系統與 1 個訂閱制產品，無金額）；FV／Feynman AI（VN，$47.5K 與 $19K 兩版口徑衝突、App Store 2026-08 起查無此 App）；AI 復古濾鏡 App（TR，生財原帖稱 4 個月 US$136,000，疑與 ai-photo-editor-app 同一支，未確認前不重複計）；ADPunk.AI／artkit.cc（HK，US$2,842／US$78,672 累計，非生成式 AI）；video-any（HK，近 30 天 US$758、MRR US$345）、motioncomicgenerator（HK，US$207）金額過小。
+- 方法面：本輪把「地區優先」讓位給「證據可核」。台灣與大陸不是沒有故事，是沒有可核的數字：前者全是硬體預售與大廠，後者全是匿名轉述。三筆都是用同一個標準篩出來的——有名有姓、可點開、金流經平台驗證。反過來看，三筆的共同點是把一個「舊需求」的計價單位換掉：QR 從連結變成品牌素材、自拍從修圖變成造型、作文從寫變成改。
+- 風險面：三筆都是 TrustMRR 單一平台口徑，無 churn、無留存、無獲客成本；Stealth Company 匿名，連產品都看不到；AE-intelligence 是控股公司合計，不能拆成 Humanize 一支；QR Code AI 的 MRR 近 30 天已轉負（−4.6%），一個月不能外推。
