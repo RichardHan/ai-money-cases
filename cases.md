@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 12:11（台北；第 51 輪）
+最後更新：2026-12-14 14:15（台北；第 52 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1136,3 +1136,20 @@
 - 其他亞洲 1 筆為日本反例：ダメ男のAIせどり（營收 80 萬日圓、最終 -18 萬，2.5 個月撤退，12-06 公開）。TrustMRR 亞洲本輪新名單的 AI 產品金額都過小：SeiSei AI（HK，累計 US$827、MRR US$73）、MotionComicGenerator（HK，Bruce Tan，累計 US$564、MRR US$228）、Moss（BD，Polar，2026-12 上線無 MRR）、BuildPress（BD，LemonSqueezy，累計 US$2,638、無訂閱）、Nano Banana AI／dreamisland／SeenForAI（CN，Dodo／Creem 已連線但尚無營收）。
 - 歐美對照 1 筆：PromptWise（US，Stripe A：累計 US$477,857、MRR US$67,827、2,029 訂閱、近 30 天 US$150,831），但團隊 11–25 人，只當規模對照。
 - 已排除／待核：Twittershots（HK，Stripe，累計 US$15,241、MRR US$1,072，X 截圖產生器非 AI）、VideoDubber（IN，資料停在 2026-09-13）、SheetAI.app（IN，MRR US$375、34 訂閱，金額過小）、Kaigi AI（JP，累計 US$238，舊資料）、てんぷら（同 2025-11～2026-06 證據期間，不重收）、AutoShorts.ai（2024–2025 資料）、秀才「上線第 7 天日入千美元」（同第八輪同一產品）、尹星河／婉嫣／圖帕先生（團隊或無金額）。
+
+## 第 52 輪（2026-12-14）
+
+```tsv
+2026-12-14 14:15	陳天團隊（GEO 服務；公司與客戶名未公開）	企業服務（AI 培訓→生成式搜尋優化 GEO）	中國大陸（團隊；城市與人數未揭露）	先做企業 AI 培訓，再轉做 GEO：幫品牌在生成式搜尋答案裡被提到、被引用；服務跨行業客戶，做過後才區分客戶想要的效果與能交付的結果	想追上 AI 搜尋流量的品牌；買「被 ChatGPT／AI 搜尋回答提到」	原帖（生財有術 2026-11-24，經「AI 變現榜單」摘要）：發帖所述上季度營收超過 100 萬元人民幣	2026 年第三季（發帖 2026-11-24）	B-：作者自述營收，經第三方榜單摘要；無合約、無後台截圖	營收非利潤，未扣人力與投放；團隊規模、客戶數與續約未揭露；GEO 效果難歸因到單一交付。	挑一個自有品牌，列 20 個買家真的會問的問題，記錄 AI 搜尋答案有無提到你，兩週後用同一組問題再量一次。	https://yilearnai.com/ai-money/chen-tian-geo-service-million-quarter	chen-tian-geo|2026-Q3
+2026-12-14 14:15	橘貓胖墩墩（抖音／全網帳號；Nicole，90 後，任職網路公司）	內容帳號（AI 寵物短影音，品牌商單）	中國大陸（城市未揭露；1 人兼職）	2025-06 起用 AI 做橘貓「墩墩」日常 vlog；從模板化內容轉成原創生活化劇情，粉絲由 3 萬到 10 萬以上、全網近 40 萬，角色自稱從工具使用者變成導演	品牌方；買「有穩定人設與流量的帳號曝光」	廣州日報 2026-12-11 報導（受訪者提供截圖）：帳號每月帶來 10 萬元以上人民幣收入	2026-12（報導日；收入統計期未細分）	C：媒體引述受訪者，未見後台	「月入 10 萬＋」未拆商單、流量分成與帶貨；未扣模型、剪輯與投放成本；本職工作與投入工時未揭露。	用同一角色做 10 條 15 秒 AI 短片，看 7 天完播與粉絲增長，再拿這組數據去談第一筆小商單。	https://newspaper.gzdaily.cn/h5/html5/2026-12/11/content_873_918903.htm	nicole-ai-cat|2026-12
+2026-12-14 14:15	OC Video Editor（ocvideoai.com；Benpiaz）	訂閱制桌面軟體（AI 影片剪輯，本機處理）	越南（TrustMRR 登記 VN；1 人；2026-11 成立；自籌）	丟入原始素材、選風格，自動完成剪接、音量、調色、字卡、字幕與音效，停在人工複核；AI 用使用者自己的 Claude／ChatGPT 方案，素材留在本機；試用 3 天後 US$19.90／月或 US$167／年，另有 US$49 買斷	YouTube 與短影音創作者；買「不會剪片也能把素材變成可發布的片」	Polar API 驗證：近 30 天 US$316；MRR US$289；16 個有效訂閱；累計 US$374	2026-12-14 04:00（平台時區未標）	A｜TrustMRR 串 Polar	上線約 1 個月，累計與 30 天數字幾乎相同，樣本極小；只支援 Apple silicon Mac；AI 成本由使用者自己的方案承擔，實際留存未核。	拿 3 支 10 分鐘自有素材跑一次，記錄初剪可用比例與人工修片時間，再和手剪同一批素材比較。	https://trustmrr.com/startup/ocvideoai	ocvideoai|2026-12
+2026-12-14 14:15	AudioX（audiox.app；colin gao）	訂閱制 B2C（文字／圖／影片→專業音訊）	香港（TrustMRR 登記 HK；1 人；2024-08 成立）	把文字、圖片或影片轉成配樂與音效等音訊；免費層加 Premium 訂閱；自述約 1 萬使用者	創作者；買「不用找版權音樂與音效」	Stripe API 驗證（最後同步 2026-01-21）：MRR US$986；79 個有效訂閱；近 30 天 US$925；累計 US$10,927	2026-01-21（API 金鑰失效，資料已過時）	A｜TrustMRR 串 Stripe（已過時）	金鑰自 2026-01 失效，之後 11 個月無更新，只能當歷史水位；是否仍營運、現行定價與留存未核。	用 3 段 30 秒自拍影片要它配樂，比較授權條款與人工挑版權音樂的時間。	https://trustmrr.com/startup/audiox	audiox|2026-01
+2026-12-14 14:15	AutoClip（autoclip.dev；George）	訂閱制 SaaS（長片→短影音切片＋自動發布）	美國（TrustMRR 登記 US；1 人；2026-02 成立；自籌）	上傳長影片自動切成短影音、加字幕，一鍵發到 TikTok／Reels／Shorts；US$19.99／39.99／79.99 月費，約 630 名用戶	創作者、行銷與代理商；買「不用剪片也能多平台日更」	Whop API 驗證：MRR US$28,196；近 30 天 US$19,372；817 個有效訂閱；累計 US$68,744	2026-12-14 04:06（平台時區未標）	A｜TrustMRR 串 Whop	付款走 Whop 非 Stripe；頁面 630 用戶與 817 訂閱口徑不一致，平台未解釋；切片品質、版權與模型成本未核；獲客靠 TikTok 自然流。	拿 3 支 20 分鐘自有影片跑一次切片，記錄可用片段比例與人工修片時間，再和自剪比較。	https://trustmrr.com/startup/autoclip	autoclip|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW（5 家不變）／CN（18）／HK（96）／SG（96）／JP（25）／KR（12）／TH／VN／MY／ID／PH／IN／BD／PK／LK／NP，共 719 個站點逐筆比對既有 237 筆，另抓 513 個未見名稱的詳情頁；`api/ai/discovery` recentlyAdded；「AI 變現榜單」117 篇全量抓取後比對金額與原帖日；36氪 12 月 AI 頻道、廣州日報 12-11、生財有術微信。
+- 台灣連續第 18 輪 0 筆：`/country/TW` 仍只有 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除；Threads、Portaly、繁中搜尋本輪仍只有 MindThread 同口徑定價與工具教學，無新的台灣付款後台。
+- 大陸 2 筆皆非工具產品：陳天 GEO（B-，上季度 100 萬元＋，團隊）與 Nicole 橘貓帳號（C，廣州日報，月 10 萬元＋）；同日榜單另有婉嫣（8 條商單、無金額）、小河（8 單／約 332 元）、老臉（1,000 元）、小烽（首單 US$19.9）維持待核或金額過小。
+- 其他亞洲 2 筆：OC Video Editor（VN，Polar A，上線 1 個月 MRR US$289、16 訂閱）、AudioX（HK，Stripe A 但同步停在 2026-01，已過時）。
+- 歐美對照 1 筆：AutoClip（US，Whop A，MRR US$28,196、817 訂閱、累計 US$68,744、1 人）。
+- 未收：nano-banana-pro（HK，Stripe A，累計 US$19,644、MRR US$887）— 與第五十輪 Kling Image O1／Runway Gen 4.5 AI 同屬模型名 SEO 站群，第五十輪已在限制欄記錄同組數字，不重收；Hidden Business（VN，LemonSqueezy，30 天 US$13,720）與 BillionVerify 同為金鑰失效舊資料；HuntifyAI／Magicbox.tools／AIWITH.ME 為目錄站；Flowshorts（IN）第十一輪已收；Anonymous Startup（HK，MRR US$4,004、278 訂閱）產品與品牌全匿名，無法描述做法。
