@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 06:09（台北；第四十七輪）
+最後更新：2026-12-14 08:12（台北；第四十八輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1074,3 +1074,19 @@
 - 大陸 2 筆皆 C 級、同一篇天下 12-04（Bloomberg／AFP／DW 編譯）：王天一（AI 廣告接案，月入最高 ¥4 萬）、王艾瑪（多模型互評寫微短劇，月賺數千美元）。同文另有姚振國（AI 記帳服務逾百家微型企業）與張乾超（80 個 AI 代理、月產 2,000 款棒球帽設計）只有客戶數與產能、無金額，留待核；掘金 12 月仍是數元級複盤。
 - 其他亞洲 2 筆＋1 個 B 級：Stealth Company（HK，1 人、多模型影像工作台，Creem A 級、12-13 同步）、dialagram（BD，LLM API 每週吃到飽，Dodo A 級但停在 8-23）、Tiro（KR，創辦人自述 MRR ≥US$10 萬但數字停在 2026-02）。
 - 已排除：Supergrow（IN，US$79k MRR 但 Stripe 停在 2026-02-28，前幾輪已排除，不重收）、anonymous-startup-110／private-enterprise-77／confidential-startup-82（HK，累計 US$3.7k～US$69 萬但無產品描述、無法核實 AI 交付）、startup-x7220ipg＝Language Babe Trainer（KR，官網仍未見 AI 說明）、speechactors（IN，前輪已以金額過小排除）、zocialcomment（TH，非生成式 AI）、vividsites／yovid-ai／roomxai／webnovelai／stivio（HK，MRR 均低於 US$600）、Lovekey鍵盤（與第三十五輪同一證據期間，不重收）、Pickle（同 2026-12，不重收）、Tipsy（CN，公司團隊非小團隊）、Rizz（US，創辦人自述 US$400k MRR，僅作對照）。
+
+## 第四十八輪（2026-12-14）
+
+```tsv
+2026-12-14 08:12	冬青（小紅書虛擬資料單店；產品名未公開）	知識產品電商＋自建 AI 工作台	中國大陸（1 人；城市未揭露）	小紅書虛擬資料店只上一個商品；自己搭一套 AI 工作台處理每日選品、素材與客服；此前最多開到 8 家店，3 家店的類目被平台收回後重建	買虛擬資料（模板、資料包）的家長與職場人；買「省下自己整理的時間」	原帖（生財有術 2026-11-03，經「AI 變現榜單」摘要）：單店 4 月起步、到 11 月累計提現約 11.3 萬元；暑假單月近 3 萬元	2026-04～2026-11（單店累計提現）	B-：作者自述提現金額，經第三方榜單摘要；未見店鋪後台截圖	「AI 工作台」是內部流程，不是賣給客人的產品；提現額未扣平台費、退貨與 AI 成本；一店一商品，無法拆出 AI 的貢獻	7 天內把自己每天重複的三件事（選品、出素材、回覆）串成一個固定流程，先只上一個商品，跑到月收 NT$3,000 再加第二個品類	https://yilearnai.com/ai-money/xiaohongshu-single-product-store-113k-year	冬青小紅書虛擬資料單店|2026-04～2026-11
+2026-12-14 08:12	waiting🍃（AI 輔助教育課件店；產品名未公開）	知識產品電商（教育課件）	中國大陸（1 人）	原本賣職場演示模板，春節後銷量下滑，四月底轉做相近的教育課件；AI 分擔製作，自己只留「能不能真的進課堂」這道審核	中小學教師與家長；買「不用自己從零做、能直接上課的課件」	原帖（生財有術 2026-12-07，經「AI 變現榜單」摘要）：2026 年 9–11 月主力店後台支付金額約 11.37 萬元	2026-09～2026-11（主力店）	B-：作者自述後台支付金額，經第三方榜單摘要；未見截圖	支付額不是淨利，未扣平台費與 AI 成本；AI 只佔製作環節，商品本身不是 AI 產品；只算主力店，其他店與私域未計	把手上一個賣不動的數位商品，換成同一群客人的「隔壁需求」（模板→課件），用 AI 壓製作時間、自己只留品質關卡	https://yilearnai.com/ai-money/waiting-ai-courseware-store-payments	waiting 教育課件店|2026-09～2026-11
+2026-12-14 08:12	Runway Gen 4.5 AI（runwaygen45.com）	訂閱制 B2C（模型名 SEO 站／AI 影片生成）	香港（TrustMRR 登記 HK；創辦人未公開）	用當紅模型名當網域與品牌，把 Runway 的影片生成包成自家訂閱站：免費額度＋月費，主要靠模型名的搜尋流量進站	想生電影感短片、不想自己接 API 的創作者與小團隊；買「打開就能出片」	Stripe API 驗證（TrustMRR 12-13 同步）：近 30 天 US$3,371；MRR US$1,759；100 有效訂閱；累計 US$18,162；站點 DR 3	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	站名直接用他牌模型名，商標與上游授權風險未核；本質是 API 轉售，毛利取決於上游定價與點數消耗；創辦人、團隊、退款率未公開	挑一個 3 個月內搜尋量大、官方站體驗又差的模型名，做一頁「比官方更好用」的生成器，收月費而不是賣一次性點數	https://trustmrr.com/startup/runway-gen-4-5-ai	Runway Gen 4.5 AI|2026-12
+2026-12-14 08:12	Kling Image O1（klingimageo1.com）	訂閱制 B2C（模型名 SEO 站／AI 圖像生成）	香港（TrustMRR 登記 HK；創辦人未公開）	同一套打法換模型：以 Kling 影像模型名當品牌，主打角色一致性與文字渲染、商業授權；Basic US$7.99／Pro US$25.90／Studio US$59.90 月費	代理商、工作室與行銷團隊；買「免接 API 的商業可用圖」	Stripe API 驗證（TrustMRR 12-13 同步）：近 30 天 US$2,381；MRR US$1,576；77 有效訂閱；累計 US$21,478；站點 DR 3	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	與 Runway Gen 4.5 AI 同月成立、同一組價格帶，另 Z-Image.io（累計 US$7,921）與 nano-banana-pro（累計 US$19,644、MRR US$887）同型，疑似同一站群（推論，未證實）；商標與上游授權風險同上	不用自己養品牌：把同一套生成器換 3 個模型名各開一站，用站群吃搜尋關鍵字，再看哪一站把免費流量變成訂閱	https://trustmrr.com/startup/kling-image-o1	Kling Image O1|2026-12
+2026-12-14 08:12	Stealth Company（TrustMRR 代號 sbl；創辦人代號 Sbl）	訂閱制 B2B（AI SDR／外銷開發）	印度（TrustMRR 登記 IN；2–5 人、自籌、2023-07 成立）	AI SDR：找出有真實購買意圖的線索，在 LinkedIn 與 WhatsApp 自動開場、追問、篩選、約會議；US$99／189／997 月費，約 900 名用戶，另含代管 LinkedIn 帳號與 CRM 整合	B2B 創辦人、銷售與外銷代理；買「不必先請一個 SDR 就能跑外銷」	Stripe API 驗證（TrustMRR 12-13 同步）：近 30 天 US$9,728；MRR US$10,430；48 有效訂閱；累計 US$148,909	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	品牌與站點匿名，無法核對實際產品；代管 LinkedIn 帳號有平台政策風險；48 訂閱對 US$10,430 MRR 表示客單約 US$217、集中度高；毛利與模型成本未公開	挑一個「名單已經有、但沒人持續跟」的動作（例如展會後 3 天內的第一封訊息），做成只做這件事的 agent，先賣 US$99 月費	https://trustmrr.com/startup/sbl	Stealth Company sbl|2026-12
+```
+
+- 本輪掃描：TrustMRR 16 個國別頁（TW／CN／HK／JP／KR／TH／VN／MY／ID／PH／SG／IN／BD／PK／LK／NP）直接讀卡片上的 30 天／MRR／累計與描述，逐筆比對既有 215 筆；`api/ai/discovery` 的 recentlyAdded／fastestGrowing 各 25；MakerGain 12-10 週報全文（Livity、NotFair、Wireflow、Grow with Ghost、VoxNow、Render a House、TextWork 皆非亞洲或已收）；「AI 變現榜單」（小亦 AI 學習實驗室）115 篇逐篇核 12 月與近期；白鯨出海／36氪 12 月 AI 陪伴與國產模型出海（皆公司級、無後台）；codelove 繁中轉載的日本工程師月收 17 萬（日圓，產品＝イントロQuiz，已收）。
+- 台灣連續第 15 輪 0 筆：`/country/TW` 仍只有 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除（前兩者無 AI 功能、BestskyTools 是目錄站）；繁中搜尋本輪只撞到日本工程師的繁中轉載與 MOXIE／WhyItEarns 的英文案例中譯，沒有台灣本地帶後台截圖的新產品。
+- 大陸 2 筆皆 B-（自述＋第三方榜單摘要、無截圖）：冬青（小紅書虛擬資料單店，11.3 萬元）、waiting（AI 輔助課件店，9–11 月後台 11.37 萬元）。掘金 12 月仍是支付打通方法論與數元級複盤（厨菜记、码上取金額未變），小紅書／即刻本輪沒有帶後台的新產品。
+- 其他亞洲 3 筆：Runway Gen 4.5 AI（HK，模型名 SEO 影片站，Stripe A）、Kling Image O1（HK，同型第二站，Stripe A）、Stealth Company（IN，AI SDR，2–5 人，Stripe A）。HK 另有 Z-Image.io（累計 US$7,921）、nano-banana-pro（累計 US$19,644）同價格帶、同月成立，疑似同一站群（推論），本輪只收兩站當樣本。
+- 已排除：Qoest（PK，30 天 771 對 MRR 4,274，資料與前輪同）、Supergrow（IN，Stripe 停在 2026-02）、站群其餘成員（H3 Max US$747、FLUX3 video US$1,294、Seedance Art US$1,379、Video Any US$1,033，金額過小）、Skillry／GeFei 三站（已收）、Larpr（PH，30 天 US$10k 但 MRR US$48、非 AI）、FileOctopus（VN，非 AI）、japanese-education-app（SG，未見 AI 交付）、developedbyumair（PK，匿名、無產品描述）、Clawdi（US，企業單，前輪已排除）、Tiro／dialagram（前輪同月，不重收）。
