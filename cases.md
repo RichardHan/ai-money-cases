@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 14:15（台北；第 52 輪）
+最後更新：2026-12-14 16:17（台北；第 53 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1153,3 +1153,22 @@
 - 其他亞洲 2 筆：OC Video Editor（VN，Polar A，上線 1 個月 MRR US$289、16 訂閱）、AudioX（HK，Stripe A 但同步停在 2026-01，已過時）。
 - 歐美對照 1 筆：AutoClip（US，Whop A，MRR US$28,196、817 訂閱、累計 US$68,744、1 人）。
 - 未收：nano-banana-pro（HK，Stripe A，累計 US$19,644、MRR US$887）— 與第五十輪 Kling Image O1／Runway Gen 4.5 AI 同屬模型名 SEO 站群，第五十輪已在限制欄記錄同組數字，不重收；Hidden Business（VN，LemonSqueezy，30 天 US$13,720）與 BillionVerify 同為金鑰失效舊資料；HuntifyAI／Magicbox.tools／AIWITH.ME 為目錄站；Flowshorts（IN）第十一輪已收；Anonymous Startup（HK，MRR US$4,004、278 訂閱）產品與品牌全匿名，無法描述做法。
+
+## 第 53 輪（2026-12-14）
+
+```tsv
+2026-12-14 16:17	大塚亜美 個人軟體公司（產品名未公開；約 20 個 AI 代理）	一人軟體公司（App／書籍／開發案，AI 代理分工）	日本（1 人、無員工；2026-10 移居曼谷）	100 日做 100 個 App 起步；把重複工作拆給約 20 個 AI 代理，先讓 AI 寫工作指示書再外判插畫與會計；自己只保留是／否與品質判斷，每日工作約 2.5 小時	App 使用者、書的讀者與軟體開發客戶；買「一個人也能交付的 App 與內容」	《週刊文春》2026-12-07 報導（香港經濟日報轉述）：年收入約 2,000 萬日圓（報導換算約 HK$100 萬）；同時運行約 20 個 AI 代理；未拆收入來源	2026-12（報導日；收入統計期未細分）	C｜媒體引述受訪者，未見後台或金流	年收入未拆 App、書籍、開發案與 AI 代理各自的貢獻；20 個代理的自動化比例未核；無截圖；日圓換算為報導口徑。	挑一件每週重複 3 次以上的工作，先寫成 AI 可執行的工作指示書，記錄人工接手率與省下的時間，不急著增加代理數量。	https://wealth.hket.com/article/4236674	大塚亜美|2026-12
+2026-12-14 16:17	Transcribe.so（transcribe.so；Seunghun Sunmoon Lee）	訂閱＋按量（AI 語音轉錄與引用）	新加坡（TrustMRR 登記 SG；創辦人姓名見頁面，營運地未核）	錄音→逐字稿、章節、引用與字幕，保留講者與時間碼；可從 ChatGPT／Claude／Codex／Cursor 以 MCP 讀取，也收 WhatsApp 語音與連結；52 種語言	播客、創作者、研究者、學生與團隊；買「不用重聽就能引用、剪輯與問答」	Stripe API 驗證：近 30 天 US$1,166；MRR US$670；48 個有效訂閱；累計 US$2,034；近 30 天 +151.9%；7,178 訪客	2026-12-14（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	上線 14 個月累計僅 US$2,034，近一個月才放大，樣本小；團隊規模未填；模型與頻寬成本、留存未核；免費 US$3 額度可能拉高試用。	用 3 段合成的雙人會議錄音，測講者標註、時間碼引用與 MCP 問答是否指回原句。	https://trustmrr.com/startup/transcribe-so	transcribe-so|2026-12
+2026-12-14 16:17	Vividsites（vividsites.app）	訂閱制（AI 網站模板與提示詞庫）	香港（TrustMRR 登記 HK；團隊與營運地未核）	341 個電影感網站模板與提示詞，讓使用者在 Claude Code／Cursor 內改造成自己的網站；每週新增模板	設計師、開發者與要差異化官網的小型企業；買「不用從空白開始想版面」	Stripe API 驗證：近 30 天 US$3,519；MRR US$594；39 個有效訂閱；累計 US$8,058；近 30 天 +162.6%	2026-12-14（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	模板與提示詞可被複製，護城河低；團隊、創辦人與流量來源未揭露；39 訂閱對 US$594 MRR，單價約 US$15；模型成本未核。	用同一段產品描述套 3 個模板生成首頁，記錄改成可上線版面的時間與差異。	https://trustmrr.com/startup/vividsites	vividsites|2026-12
+2026-12-14 16:17	sightradar（sightradar.com）	按量 API（人臉辨識與搜尋）	印度（TrustMRR 登記 IN；1 人；自籌）	與 AWS Rekognition 相容的人臉索引、搜尋、比對與偵測 API；按張計價（即時 US$0.00093／張、批次 US$0.00062），儲存 US$6／百萬張／月	建人臉搜尋或身分驗證的開發者與團隊；買「不用重寫 Rekognition 整合、單張更便宜」	Dodo Payments API 驗證：近 30 天 US$3,690；累計 US$11,657；近 30 天 +94%；MRR US$0、0 訂閱（全按量）；自填毛利率 50%	2026-12-14（平台同步日；UTC 日界）	A｜TrustMRR 串 Dodo Payments	人臉屬生物辨識，涉 GDPR／印度 DPDP 等在地法規，頁面僅自述 GDPR-ready、不用於訓練；按量收入波動大；客戶數與留存未核。	只用合成人臉或公開授權測試集，驗索引、搜尋與刪除流程，不碰真人個資。	https://trustmrr.com/startup/sightradar	sightradar|2026-12
+2026-12-14 16:17	QueryPigeon（querypigeon.com）	買斷＋即將月費（MCP SEO／AI 搜尋儀表板）	馬來西亞（TrustMRR 登記 MY；1 人；自籌；2026-11-17 成立、11-22 上線）	把 Search Console、GA4、Bing、Cloudflare、排名與地圖網格收進一個帳號，讓 Claude／ChatGPT 透過 MCP 讀取並產生每站修復清單；也可單用儀表板	SEO 顧問、小型代理商與多站站主；買「不用逐個 Google 帳號登入、再把數字貼給 AI」	Stripe API 驗證：近 30 天 US$1,009；累計 US$1,009；MRR US$0、0 訂閱；買斷 US$47 起、每 5 筆加 US$10、上限 US$197；2026-12-16 才開月費	2026-12-14（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	上線約 3 週、僅約 15–20 筆買斷，樣本極小；月費尚未開始，MRR 為 0；留存、續約與 API 配額成本未核。	接 2 個自有網站的唯讀 GSC／GA4，問 agent「哪 5 頁掉點擊、為什麼」，對照手動報表。	https://trustmrr.com/startup/querypigeon	querypigeon|2026-12
+```
+
+- 本輪掃描：TrustMRR 14 個國別頁（TW／CN／HK／JP／KR／SG／MY／TH／VN／ID／PH／IN／BD／PK）共 744 個 slug 逐筆比對既有 242 筆，抓 670 份 `.md` 排營收（74 份限流未重抓，皆為舊名單）；`api/ai/discovery` 50 家；36氪 12-08～12-14 AI 頻道、香港經濟日報 12-07 週刊文春轉述、The AI Receipts 12-13 一人公司榜、WhyItEarns 12-08。
+- 台灣連續第 19 輪 0 筆：`/country/TW` 仍只有 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除；繁中搜尋只回到 AI 副業成本教學與 SoloBiz 的 Stencil Labs 舊案例，無新的台灣付款後台。
+- 大陸 0 筆：TrustMRR CN 19 家仍為哥飛匿名站、SEO 模型名站群與 US$0 微型站；36氪 12 月新文（AI to C、AI 陪伴 Q3、AI 辦公）皆為大廠或賽道數據，無小團隊後台；生財有術 12-10 後未見新的具名付款截圖。
+- 其他亞洲 5 筆：日本大塚亜美（C，年收 2,000 萬日圓、20 個 AI 代理）、新加坡 Transcribe.so（A，MRR US$670、48 訂閱）、香港 Vividsites（A，MRR US$594、39 訂閱）、印度 sightradar（A，30 天 US$3,690、按量）、馬來西亞 QueryPigeon（A，買斷 US$1,009、月費 12-16 才開）。
+- 已排除：Larpr（PH，上線 3 週 US$10,653，但產品明打「No-AI timed builds」，不是 AI 產品）、Jiggicons（PH，30 天 US$6,205，動畫圖示包加 MCP，非 AI 生成）、Compresto／FileOctopus／CursorClip／ScreenSage（壓縮、檔案管理、錄影，非 AI）、SeekSocial／Mediaboost／PRWiz／Aura++（名單、PR、連結與目錄站）、Hairdoo（Shopify 禮盒電商）、Heron Copier／Tap Zap／NeoFilm（跟單、濾藍光、底片相機）、Talent Tech Global／GPTProto（已收）、Hypit／Laper／artkit.cc（已收或前輪排除）。
+- 待核（金額小或樣本不足，暫不入庫）：Jiggicons（PH，US$6,205 首月）、Larpr（PH，US$10,653 首月，非 AI）、ReelPigeon（MY，US$621、MRR 0）、Moss（BD，US$584、MRR 0）、SeiSei AI（HK，US$516、MRR US$73）、SupWriter（IN，US$655、MRR 0）、FixMyExport（IN，US$766、MRR 0）。
+- 方法面：本輪 A 級增量集中在「把既有 AI 能力包成一個很清楚的工作」：Transcribe 賣「誰在幾分幾秒說了什麼」、Vividsites 賣「不用從空白開始的版面」、QueryPigeon 賣「把多個站的數據餵給 agent」、sightradar 賣「Rekognition 相容但更便宜」。四筆都不是新模型，而是把分發與格式做到位。
+- 風險面：QueryPigeon 與 Vividsites 的樣本分別只有 3 週與 39 訂閱，且 MRR 口徑不同（前者 0、後者 US$594）；sightradar 的人臉資料法規風險不能用頁面自述取代；大塚案只有媒體引述，收入未拆產品。
