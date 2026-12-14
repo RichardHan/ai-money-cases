@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 10:52（台北；第四十九輪）
+最後更新：2026-12-14 11:02（台北；第 50 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1107,3 +1107,15 @@
 - 其他亞洲 3 筆（Quicklead 印度、Depost AI 巴基斯坦、Loominote 新加坡反例）＋歐美對照 2 筆（AutoReels、TabStory）。共同主題是「AI 幫你產內容／找客戶」：前三筆都靠單一動作（外聯、發文、語音轉待辦）收訂閱，兩筆對照則是流量驅動（Meta 廣告）與純點數制，MRR 一個靠訂閱撐、一個為 0。
 - 已排除：Vivify／RaisedHand／Hidden Business／GPTProto（HK，皆已收）、TonePerfect（US，待核同 12-11 口徑）、Magicbox.tools／AIWITH.ME（AI 工具目錄站）、Jobhuntify（SG，工具站未見 AI 交付）、Tokfluence（SG，網紅媒合非 AI）、Pin Power Course（PK，Pinterest 課程）、Heron Copier／TradeCopier.cloud（跟單工具非 AI）、Nurpay（MY，營收模型顧問）、Listminer（名單 API 非 AI 交付）、Smokify（金鑰停在 2026-11-10）、BillionVerify（金鑰停在 2026-04-06）、Scrape Mentor（金鑰停在 2026-05-18）、Mirage／CozyMac／dustyPad（非 AI 或前輪已排除）。
 - 待核（金額過小、暫不入庫）：ListingsSaaS（BD，近 30 天 US$1,100、累計 US$2,000）、Blog2Video（SG，US$651／US$6.9k）、PngTuberMaker（HK，US$288／US$6.4k）、Veo3 Gen（IN，US$345／US$34k）。
+
+## 第 50 輪（2026-12-14）
+
+```tsv
+2026-12-14 11:02	Lazurio	企業 AI 知識與權限工作台	捷克	將公司知識、工具與 AI 客戶端放進可審核和發布的工作空間	企業團隊為共用上下文、存取規則及審核流程付費	Stripe 累計 US$4,734；近 30 天 US$3,189；MRR US$2,547；10 個有效訂閱	2026-12-14 00:39，平台時區未標	A｜TrustMRR 串 Stripe API	團隊規模及利潤未核；不拆訂閱、導入或自架收入。官方 FAQ：客戶自備模型／客戶端，同一環境內代理沒有沙盒。	用兩個隔離的合成工作區驗證越權讀取會被拒，及草稿能否經人審發布；不連公司系統。	https://trustmrr.com/startup/lazurio	lazurio|2026-12
+2026-12-14 11:02	FlipScan	二手商品估值 iOS 訂閱	美國	辨識商品照片並估算二手價	轉售者為快速識別商品及估算上架價付費	RevenueCat 累計 US$3,203；近 30 天 US$48；MRR US$193；26 個有效訂閱	2026-12-13 18:04，平台時區未標	A｜TrustMRR 串 RevenueCat API	平台自填單人；採 API 區塊 26，不採舊文案 33。估價不等於成交，獲客與校對成本未核。	挑 10 件自有非敏感商品，對照公開已售價，記錄品項錯認和估值偏差，不上架。	https://trustmrr.com/startup/flipscan	flipscan|2026-12
+2026-12-14 11:02	Sopravo	本地 AI 會議筆記 iOS 訂閱	法國	錄音轉逐字稿、區分講者並在支援裝置本地摘要	使用者為少手寫會議筆記及本地處理付費	RevenueCat 累計 US$209；MRR US$22；8 個有效訂閱；近 30 天未核	2026-12-13 17:01，平台時區未標	A｜TrustMRR 串 RevenueCat API	平台自填單人；本地摘要受 Apple 裝置規格限制，雲端同步為選用。未拆分訂閱與一次付款、利潤未核。	用三段合成雙人錄音，在支援裝置離線核講者、時間碼與摘要可讀性，不用真實會議錄音。	https://trustmrr.com/startup/sopravo	sopravo|2026-12
+2026-12-14 11:02	FeatureBot	AI 產品意見收集 SaaS	英國	以對話收回饋、用 AI 歸類並整理優先順序	產品團隊為減少重複客服意見整理付費	Stripe 累計 US$1,188；近 30 天 US$99；MRR US$99；1 個有效訂閱	2026-12-14 02:37，平台時區未標	A｜TrustMRR 串 Stripe API	團隊規模及利潤未核；只有 1 個有效訂閱，營收不能歸因於個別分群或排序功能。	用 20 筆虛構回饋驗分群、出處追蹤及人工重排，對照手工整理時間。	https://trustmrr.com/startup/featurebot	featurebot|2026-12
+2026-12-14 11:02	Documind Ltd	AI PDF 問答 SaaS	英國	將 PDF 轉成可問答介面以定位與取用資訊	讀長文件的個人和團隊為減少逐頁尋找付費	Stripe 累計 US$107,611；MRR US$1,240；89 個有效訂閱；近 30 天未採未同版核實數字	2026-12-13 20:25，平台時區未標	A｜TrustMRR 串 Stripe API	團隊規模、利潤和各功能營收未核；平台顯示的用戶數不當付費證據。	用公開規格 PDF 設十題含故意無答案的題目，驗引文頁碼及是否拒答。	https://trustmrr.com/startup/documind-ltd	documind-ltd|2026-12
+2026-12-14 11:02	Blog Recorder（反例）	AI 口述轉文章訂閱	荷蘭	將靈感錄音整理成可編輯、可匯出的文章草稿	部落客為縮短從口述到初稿的時間付款	創辦人稱 2024-12-31 時有 17 名付費客、每月逾 US$250、累計逾 US$2,000；產品於 2026-05 底關閉	2024-12 至 2026-05	B｜創辦人營收回顧與專案退役頁	已過時的歷史反例；原文以 $ 記，未獨立核對金流、末期收入、利潤或停業原因。關閉原文：https://www.eddyvinck.com/projects/blog-recorder/	用三段合成錄音對比逐字稿和可編輯短文，記錄人工改到可用的時間，不對外發布。	https://www.eddyvinck.com/blog/my-first-saas-6-months-in/	blog-recorder|2024-12~2026-05
+2026-12-14 11:02	Content Goblin（反例）	AI 內容製作 SaaS	未核	從主題產出圖文清單、食譜與宣傳視覺	內容經營者為縮短編輯和圖片製作時間購買訂閱	創辦人自述上線後峰值 MRR 約 US$15,000，後跌至約 US$1,000；實際低點日期未核	2025-01 起；2026-07-17 回顧	B｜創辦人事後自述	已過時的歷史反例；金流、淨利未核，停止日期敘事不一致，因此只採收入下降；區間終點為文章月份。	用三組虛構主題分別做圖文初稿，記查錯、素材校對與改稿時間，不發布、不投放。	https://johnathanward.com/im-shutting-down-content-goblin-a-post-mortem/	content-goblin|2025-01~2026-07
+```
