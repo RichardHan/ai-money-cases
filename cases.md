@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-15 04:10（台北；第 60 輪）
+最後更新：2026-12-15 07:28（台北；第 61 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1300,3 +1300,21 @@
 - 待核（查到但未入庫）：圭話行銷何佳勳（台灣，30 套系統與 1 個訂閱制產品，無金額）；FV／Feynman AI（VN，$47.5K 與 $19K 兩版口徑衝突、App Store 2026-08 起查無此 App）；AI 復古濾鏡 App（TR，生財原帖稱 4 個月 US$136,000，疑與 ai-photo-editor-app 同一支，未確認前不重複計）；ADPunk.AI／artkit.cc（HK，US$2,842／US$78,672 累計，非生成式 AI）；video-any（HK，近 30 天 US$758、MRR US$345）、motioncomicgenerator（HK，US$207）金額過小。
 - 方法面：本輪把「地區優先」讓位給「證據可核」。台灣與大陸不是沒有故事，是沒有可核的數字：前者全是硬體預售與大廠，後者全是匿名轉述。三筆都是用同一個標準篩出來的——有名有姓、可點開、金流經平台驗證。反過來看，三筆的共同點是把一個「舊需求」的計價單位換掉：QR 從連結變成品牌素材、自拍從修圖變成造型、作文從寫變成改。
 - 風險面：三筆都是 TrustMRR 單一平台口徑，無 churn、無留存、無獲客成本；Stealth Company 匿名，連產品都看不到；AE-intelligence 是控股公司合計，不能拆成 Humanize 一支；QR Code AI 的 MRR 近 30 天已轉負（−4.6%），一個月不能外推。
+
+## 第 61 輪（2026-12-15）
+
+```tsv
+2026-12-15 07:28	GarageLab（App Store「GarageLab: AI Car Designer」；Ahmet Hakan Eroğlu）	iOS App 訂閱／內購（AI 汽車影像與影片生成）	土耳其（TR；單人；團隊規模未揭露）	上傳自己車子的照片→選場景、天氣、光線、鏡位與風格，輸出 2K／4K 汽車形象照；可把靈感圖的構圖換成自己的車與人；靜態照再生成電影感短片；面向車主、改裝與車聚社群、車商與汽車自媒體	車主與汽車自媒體；買「不約拍、不租場地，手機就出片」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$4,756；MRR US$4,932（月增 +13.1%）；有效訂閱 127；累計 US$17,706；近 30 天訪客 5,255、每訪客收入 US$0.87；月收入 2026-04 US$46 → 2026-11 US$4,707	2026-12-14 同步；2026-12-15 07:28 讀取	A｜TrustMRR 串接 RevenueCat，平台公開數據	內購單價未公開（App 免費＋IAP），客單只能用 MRR／訂閱推估約 US$39；利潤率 65% 與訪客數為自填；車商 B2B 與個人占比未拆	7 天內用 5 張不同車型與光線的合成車照跑一輪，檢查車牌、輪圈與車身接縫是否走鐘，再判斷能不能交給車商	https://trustmrr.com/startup/garagelab	garagelab|2026-12
+2026-12-15 07:28	VocalLab AI（vocallab.ai；VocalLab LLC；Peter Sibirtsev）	訂閱＋點數（AI 語音合成與聲音克隆）	以色列（TrustMRR 登記 IL；公司名 VocalLab LLC、地址美國奧克拉荷馬；2–5 人）	貼文字、選聲音→輸出旁白；可克隆自己的聲音、多語系；主打 TikTok／YouTube／Reels、廣告與 Podcast 配音；Lite US$9／月、Pro US$24／月、Max US$299／月、Enterprise 另談	短影音創作者與小團隊；買「不買麥克風、不進錄音室」的旁白	TrustMRR 以 Stripe 與 RevenueCat API 驗證：近 30 天 US$3,983（+90.0%）；MRR US$842；有效訂閱 62；累計 US$12,993；月收入 2026-03 US$249 → 2026-11 US$3,758	2026-12-14 同步；2026-12-15 07:28 讀取	A｜TrustMRR 串接 Stripe／RevenueCat，平台公開數據	MRR（842）只有近 30 天（3,983）的 1/4.7，收入多來自一次買的點數或年繳，不是訂閱基數；客戶名單（Amazon Kindle、NYT 等）為自述；聲音克隆的授權與濫用風險未核	7 天內用 300 字中文稿跑一輪，聽多音字、數字與情緒停頓，再比對 Max 檔的商用授權條款	https://trustmrr.com/startup/vocallab-ai	vocallab-ai|2026-12
+2026-12-15 07:28	JourneyFuse（journeyfuse.com）	訂閱 SaaS（旅行顧問 CRM；AI 代寫報價與行程）	美國（US；團隊規模未揭露；官網 founding 2024、TrustMRR 登記 2026-03-07）	給旅行顧問與旅行社的後台：線索、客戶、行程、報價、收款、佣金一處管；AI 依需求草擬報價與行程並可改版；客戶入口網站與品牌網域；單一價 US$25／月含全部功能、無加購模組	一人旅行社與小型旅行顧問；買「把散在 email 與 Excel 的行程、報價、佣金收進一套」	TrustMRR 以 Stripe API 驗證：近 30 天 US$28,597；MRR US$15,801；有效訂閱 742；累計 US$104,449	2026-12-14 同步；2026-12-15 07:28 讀取	A｜TrustMRR 串接 Stripe，平台公開數據	742 訂閱×US$25 上限約 US$18.5k，與 MRR 大致相符但仍含折扣與年繳；AI 只佔報價與行程草稿，核心價值在 CRM；成立年份兩個口徑對不上	7 天內用 3 組假客戶跑「線索→報價→收款」一遍，量 AI 草稿要改幾成才敢寄給客戶	https://trustmrr.com/startup/journeyfuse	journeyfuse|2026-12
+2026-12-15 07:28	Alchie（alchie.fr；Pierre Guilbaud）	訂閱 SaaS（法語 AI 語音訪談→LinkedIn 貼文）	法國（FR；單人創辦人）	用法語跟 AI 做一段語音訪談，把零散想法抽成貼文角度，再寫成有你語氣的 LinkedIn 文；Bronze €19／月、Argent €49／月、Or €89／月（含每月直播工作坊），年繳兩個月免費	法國創業者、自由工作者與主管；買「每週要發文但寫不出來」	TrustMRR 以 Stripe API 驗證：近 30 天 US$7,730；MRR US$7,711；有效訂閱 143；累計 US$77,668	2026-12-14 同步；2026-12-15 07:28 讀取	A｜TrustMRR 串接 Stripe，平台公開數據	均客單 US$54／月，是 €19 入門價的 2.6 倍，方案占比與年繳比重未公開；法語市場單一，搬英語圈要重做內容與定位	7 天內用法語跑一次訪談→發一篇草稿，檢查它抓的是你的觀點還是通用模板	https://trustmrr.com/startup/alchie	alchie|2026-12
+```
+
+- 本輪掃描：TrustMRR 21 個國別頁（TW 5／CN 19／HK 96／SG 96／JP 25／KR 12／IN 96／TH 26／VN 58／ID 72／MY 51／PH 30／BD 68／PK 96／AE 96／SA 4／TR 96／IL 17／NP 32／LK 22／UZ 19）共 1,040 個 slug，逐支抓 967 份 `.md` 比對既有 279 筆；`api/ai/discovery`（recent 25＋fastest 25）、whyitearns「4 週可做」13 支、aihustletracker 231 案、yilearnai 變現榜、嘖嘖 11–12 月 AI 成功案、OPC Report 12-13～12-15。
+- 台灣 0 筆（連續第 24 輪）：TrustMRR TW 仍同 5 家——Sweetee 11-22 才上線、近 30 天 US$1,088（RevenueCat A 級），但 App 是情侶測驗與桌布，未見 AI 功能；BestskyTools 金鑰停在 2026-02、近 30 天 US$98.60。嘖嘖 12 月成功的 AI 案全是硬體或大廠：視界守衛鐵捲門 NT$464,955（65 人）、AEROGA+ 吹風機 NT$97,955、輝葉八電極體脂計 NT$299,040、PaPaPaw 貓臉餵食器 NT$377,240、PHILIPS AI 小智囊 NT$13,891,142。
+- 大陸 0 筆：TrustMRR CN 19 支已全為已收（哥飛三站）或金額過小（HuntifyAI US$1,344、StarVeil AI US$32）；yilearnai 與 aihustletracker 本輪新增的中文案例多為虛擬資料店、接單與培訓，且同名案例（輝仔 3.7 萬元、月野兔 12.57 萬元、M M Mo 4,800 元商單）已在檔，其餘只有自述、無後台。
+- 其他亞洲 2 筆（TR、IL）＋歐美對照 2 筆（US、FR），四筆皆 A 級：GarageLab（TR，近 30 天 US$4,756、MRR US$4,932、127 訂閱、+13.1%）、VocalLab AI（IL，US$3,983、MRR US$842、62 訂閱、+90%）、JourneyFuse（US，US$28,597、MRR US$15,801、742 訂閱）、Alchie（FR，US$7,730、MRR US$7,711、143 訂閱）。
+- 去重：garagelab、vocallab-ai、journeyfuse、alchie 在檔內均無舊列；VirtualJK（Stripe 金鑰 2026-10-23 過期）、ADELANTE、AI Baby Generator、Language Babe、Mirage、Larpr、Asklog（第十五輪已收、本輪仍 0 訂閱）、Supergrow（金鑰停在 2026-02）、匿名群（private-venture-99 US$36,502、private-enterprise-77 US$26,628，皆無產品名）不重收。
+- 待核（查到但未入庫）：tinyScale AI（AE，近 30 天 US$4,499、MRR US$4,499，但只有 2 個有效訂閱，30 天內僅 12-13 US$3,000 與 12-14 US$1,499 兩筆入帳，官網只寫電商工作流、未見模型功能）；Adstudio（TR，AI 行銷工作台，近 30 天 US$865，金額過小）；Chatrevia（AE，10 月 US$1,101、11 月 US$1,080、12 月 US$133，MRR 與有效訂閱已歸零，可作下輪反例但金額過小）；米川（中國，累計營業額 50 萬元人民幣，企業 AI 服務，B 級自述）；阿追（中國出海站群，其中一支 AI 影片站首月 US$5,296.50，自述）。
+- 方法面：四筆都把「原本要人或要設備的動作」壓成單一方案——GarageLab 把汽車攝影棚換成手機、VocalLab 把錄音室換成文字框、Alchie 把寫手換成語音訪談、JourneyFuse 把旅行社的 Excel 與 email 換成一個後台。四筆都不是爆發型曲線：GarageLab 從 4 月 US$46 爬到 11 月 US$4,707，Alchie 上線 8 個月累計 US$77,668，都是「先有一個明確交付物，再慢慢加價」。
+- 風險面：四筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；GarageLab 的利潤率與訪客數是自填、內購單價不公開；VocalLab 的 MRR 只有近 30 天的 1/4.7，收入偏一次性點數或年繳，客戶名單為自述；JourneyFuse 的 742 訂閱×US$25 與 MRR 大致相符但仍含折扣與年繳，且成立年份兩個口徑對不上；Alchie 的均客單 US$54（≈€46）是 €19 入門價的 2.6 倍，方案占比未公開。
