@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 08:12（台北；第四十八輪）
+最後更新：2026-12-14 10:52（台北；第四十九輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1090,3 +1090,20 @@
 - 大陸 2 筆皆 B-（自述＋第三方榜單摘要、無截圖）：冬青（小紅書虛擬資料單店，11.3 萬元）、waiting（AI 輔助課件店，9–11 月後台 11.37 萬元）。掘金 12 月仍是支付打通方法論與數元級複盤（厨菜记、码上取金額未變），小紅書／即刻本輪沒有帶後台的新產品。
 - 其他亞洲 3 筆：Runway Gen 4.5 AI（HK，模型名 SEO 影片站，Stripe A）、Kling Image O1（HK，同型第二站，Stripe A）、Stealth Company（IN，AI SDR，2–5 人，Stripe A）。HK 另有 Z-Image.io（累計 US$7,921）、nano-banana-pro（累計 US$19,644）同價格帶、同月成立，疑似同一站群（推論），本輪只收兩站當樣本。
 - 已排除：Qoest（PK，30 天 771 對 MRR 4,274，資料與前輪同）、Supergrow（IN，Stripe 停在 2026-02）、站群其餘成員（H3 Max US$747、FLUX3 video US$1,294、Seedance Art US$1,379、Video Any US$1,033，金額過小）、Skillry／GeFei 三站（已收）、Larpr（PH，30 天 US$10k 但 MRR US$48、非 AI）、FileOctopus（VN，非 AI）、japanese-education-app（SG，未見 AI 交付）、developedbyumair（PK，匿名、無產品描述）、Clawdi（US，企業單，前輪已排除）、Tiro／dialagram（前輪同月，不重收）。
+
+## 第四十九輪（2026-12-14）
+
+```tsv
+2026-12-14 10:52	Quicklead（quicklead；創辦人 Parth Solanki）	訂閱制 B2B SaaS（LinkedIn＋Email 外聯自動化，AI 個人化）	印度（TrustMRR 登記 IN；6–10 人；2024-01 成立）	從 LinkedIn／Sales Navigator 匯入名單、找驗證信箱，跑多步驟邀請、訊息與 InMail；AI 依知識庫寫個人化訊息與回覆草稿；含多帳號管理、統一收件匣、ICP 評分與 HubSpot／Zoho／HighLevel 同步；US$59／月起（10 帳號以上 US$69、Scale US$79），7 天免卡試用	B2B 銷售團隊、創辦人、名單代操代理商與招募；買「不必自己拼名單工具就能每天跑完外聯」	Stripe API 驗證：近 30 天 US$3,812；MRR US$4,459；41 個有效訂閱；累計 US$41,377；約 1,800 名註冊用戶、G2 4.8/5	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	團隊 6–10 人，非一人公司；MRR 高於近 30 天＝年繳或預收混在內，不能當本月現金；AI 只佔一層（名單抓取與寄信仍靠第三方），毛利與 LinkedIn 政策風險未核	7 天內用一份 50 人名單跑一輪「一句話開場＋追問」，只寄給自願者，算回覆率與受限風險，再決定要不要做工具	https://trustmrr.com/startup/quicklead	quicklead|2026-12
+2026-12-14 10:52	Depost AI（depost.ai）	訂閱制 SaaS（AI LinkedIn 內容代理）	巴基斯坦（TrustMRR 登記 PK；2025-07 成立；團隊規模未揭露）	分析 LinkedIn 表現→用你的語氣規劃並寫貼文、產品牌圖、排程；發佈走 LinkedIn 官方 API 且需人工核准；另可經 MCP 接 Claude／ChatGPT／Cursor；Solo US$59、Team US$199，7 天試用	B2B 創辦人、行銷與代理商；買「每天 30 分鐘就有一條能發的貼文」	Paddle API 驗證：近 30 天 US$1,200；MRR US$1,041；25 個有效訂閱；累計 US$15,335；約 2,000 用戶	2026-12-13（平台同步日）	A｜TrustMRR 串 Paddle（非 Stripe）	金額小、MRR 略低於近 30 天；團隊規模、退款與模型成本未揭露；貼文品質與 LinkedIn 限流風險未核	7 天內挑一個利基（如會計師事務所），用「表現分析→改寫→排程」交付 5 篇貼文，先收一次性費	https://trustmrr.com/startup/depost-ai	depost-ai|2026-12
+2026-12-14 10:52	Loominote（反例；iOS＋Apple Watch）	訂閱制 B2C（語音→結構化筆記與待辦）	新加坡（TrustMRR 登記 SG；1 人；2026-01 成立；已掛牌出售）	錄音或口述→摘要＋可執行待辦；主打專業人士、ADHD、醫生與學生；週 US$9.99／月 US$14.99／年 US$79.99／終身 US$129；App Store 4.8（36 評分）、約 6,500 用戶；RevenueCat 收款	想「講完就有清單」的個人；實際付費者只有 24 人	RevenueCat API 驗證：近 30 天 -US$32；MRR US$140；24 個有效訂閱；累計 US$2,676	2026-01 至 2026-12-13（平台同步日）	A｜TrustMRR 串 RevenueCat	近 30 天為負＝退款或沖銷多於新收入（平台未拆項）；6,500 用戶對 24 訂閱＝付費轉換不到 0.4%；出售原因是轉向新產品，不等於產品已關閉	7 天內用同一段會議錄音做「摘要＋3 個待辦」與人工版對照，找 5 個願付一次費的人；先驗留存再談訂閱	https://trustmrr.com/startup/loominote	loominote|2026-12
+2026-12-14 10:52	AutoReels（autoreels.co；創辦人化名 Grind Slave）	訂閱制 B2C（AI 無露臉短片自動發佈）	美國（TrustMRR 登記 US；2–5 人；2026-03 成立；已掛牌出售）	選利基、畫風與語言→AI 寫腳本、生成畫面、配音與字幕，每日自動發 TikTok／IG Reels／YouTube Shorts；20+ 利基、20 種畫風；月費 US$19.99～129.99（年繳 US$155.88～935.88）	想做無露臉頻道的個人與副業者；買「不用剪片也能日更」	Stripe API 驗證：近 30 天 US$20,625；MRR US$24,590；621 個有效訂閱；累計 US$72,709；約 600 用戶；成長全來自 Meta 廣告	2026-12-14（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	已掛牌出售（創辦人稱轉做新產品）；自述「成長優先於利潤」、多數利潤回流廣告，毛利未揭露；Q4 折扣客群流失後才回到原價；621 訂閱對約 600 用戶兩個數字互相矛盾	7 天內用一個利基（如寵物知識）做 5 支全自動短片，先不投廣告，看自然流量與完播，再決定值不值得買流量	https://trustmrr.com/startup/autoreels-ai	autoreels|2026-12
+2026-12-14 10:52	TabStory（tabstory.net；創辦人 AiPluse）	按量付費 B2C（文字→AI 漫畫）	美國（TrustMRR 登記 US；2024-08 成立；團隊規模未揭露）	貼故事或想法→AI 生成分鏡與漫畫頁，免繪圖；1,000 點 US$9.99 起，純點數制、無訂閱	想把故事變成漫畫的創作者與讀者；買「一次生成、不必綁月費」	Stripe API 驗證：近 30 天 US$17,237；MRR US$0、0 個有效訂閱（全為點數）；累計 US$52,950	2026-12-13（平台同步日；UTC 日界）	A｜TrustMRR 串 Stripe	無訂閱＝收入全看單次用量，30 天已占累計約三分之一，屬短期衝量；漫畫品質、版權與模型成本未核；DR 3、獲客渠道不明	7 天內把一篇公開短篇小說做成 8 頁漫畫，先賣「客製 8 頁」給 3 個人，測願意付多少	https://trustmrr.com/startup/tabstory	tabstory|2026-12
+```
+
+- 本輪掃描：TrustMRR 16 個國別頁（TW／CN／HK／JP／KR／TH／VN／MY／ID／PH／SG／IN／BD／PK／LK／NP，HK／SG／IN／PK 加讀第 2 頁）逐筆比對既有 220 筆；`api/ai/discovery` recentlyAdded／fastestGrowing 各 25 全開頁；36氪（白鯨出海 Q3 AI 陪伴、DataEye 互動影游、Tech星球 Tipsy）、新京報 12-08 AI 貓狗、阿里雲 12-08 OPC 拆解、掘金 12 月、Threads 繁中、WhyItEarns／MakerGain／Stringers 統計頁。
+- 台灣連續第 16 輪 0 筆：`/country/TW` 仍只有 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），已全收或排除；繁中搜尋只回到 MindThread（同 11-26 口徑，不重收）與日本工程師案例的中譯，無本地新後台。
+- 大陸 0 筆：新京報 12-08 AI 貓狗（老趙「一個多月稅後淨賺 4 萬多、商單近八成」、阿豆 10 月即夢激勵 5.66 萬元）與 36氪 11-30《幸存者笔记》（4 人、兩月測算流水 ¥150 萬）都已在 12-13／第八輪收過，同證據期間不重收；36氪 12-01 AI 陪伴 Q3 是 AppMagic 公司級座次表，無小團隊後台；掘金 12 月仍是數元級複盤。
+- 其他亞洲 3 筆（Quicklead 印度、Depost AI 巴基斯坦、Loominote 新加坡反例）＋歐美對照 2 筆（AutoReels、TabStory）。共同主題是「AI 幫你產內容／找客戶」：前三筆都靠單一動作（外聯、發文、語音轉待辦）收訂閱，兩筆對照則是流量驅動（Meta 廣告）與純點數制，MRR 一個靠訂閱撐、一個為 0。
+- 已排除：Vivify／RaisedHand／Hidden Business／GPTProto（HK，皆已收）、TonePerfect（US，待核同 12-11 口徑）、Magicbox.tools／AIWITH.ME（AI 工具目錄站）、Jobhuntify（SG，工具站未見 AI 交付）、Tokfluence（SG，網紅媒合非 AI）、Pin Power Course（PK，Pinterest 課程）、Heron Copier／TradeCopier.cloud（跟單工具非 AI）、Nurpay（MY，營收模型顧問）、Listminer（名單 API 非 AI 交付）、Smokify（金鑰停在 2026-11-10）、BillionVerify（金鑰停在 2026-04-06）、Scrape Mentor（金鑰停在 2026-05-18）、Mirage／CozyMac／dustyPad（非 AI 或前輪已排除）。
+- 待核（金額過小、暫不入庫）：ListingsSaaS（BD，近 30 天 US$1,100、累計 US$2,000）、Blog2Video（SG，US$651／US$6.9k）、PngTuberMaker（HK，US$288／US$6.4k）、Veo3 Gen（IN，US$345／US$34k）。
