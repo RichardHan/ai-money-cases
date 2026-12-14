@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-14 22:40（台北；第 56 輪）
+最後更新：2026-12-14 23:02（台北；第 57 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1233,3 +1233,13 @@
 - 已排除：hairdoo（IN，Shopify，US$188k 累計，實為禮盒電商、非 AI，TrustMRR 分類誤標）、bemoa-home（家具 DTC，US$13.8k／30 天，非 AI）、cozymac／dusty-pad／pokey／cursorclip（桌面小工具，非生成式 AI）、datafast（SG，分析工具，非 AI）、mediaboost（SG，PR 套餐，非 AI）、heron-copier（ID，交易複製，非 AI）、neofilm（ID，底片相機 App，非 AI）、compresto（VN，圖檔壓縮）、fileoctopus（VN，檔案工具）、shotomatic（KR，截圖自動化，US$792／30 天）、artkit.cc／screensage-pro／twittershots（HK，收藏頁／錄影／截圖，非 AI）、prwiz（IN，只有 1 個訂閱）、vinceredev（ID，外包團隊）、uaparser-js／web3forms／syncsignature／whogoes（非 AI）。
 - 方法面：這一輪的五筆排成「聚合 vs 商品化」的對照。Kolbo 把 100 個模型收成一份訂閱、賣「角色跨模型一致」，12 個月月收長 14 倍；SEOBOT 賣「每週自動產文章」，同一段時間從 US$103k 掉到 US$30k——當生成能力變成每家的標配，賣「產量」的會先被壓價，賣「一致性與流程」的還能收年繳。ADELANTE 與 Landy 是同一條光譜的兩端：前者賣「有人幫你跑」（US$900 起、61 客、全靠 outbound），後者賣「一週 5 小時就能維持的小生意」（US$7.1k／月、241 訂閱、56% 毛利）。Vid.AI 則是消費級影片供給過剩的縮影：一年腰斬後止穩，靠 730 個訂閱撐 US$55k MRR。
 - 風險面：五筆全為 TrustMRR 單一平台口徑，日均同步但沒有 churn 與留存曲線；ADELANTE 的 61 訂閱與 US$900 起價對不上（平均每客 US$269），且 30 天只有 35 個訪客，數字漂亮但完全依賴人脈與 outbound；Kolbo 的客單 US$168／月與 US$27–89 方案差 2–6 倍，看不清是年繳還是點數包在撐；Landy 的 56% 毛利、Vid.AI 的 69% 毛利、ADELANTE 的 80% 毛利都是創辦人自填，模型與人力成本未拆；Landy 與 Vid.AI 的「近 30 天成長率」與 12 個月月線方向相反，只能讀月線。
+
+## 第 57 輪（2026-12-14）
+
+```tsv
+2026-12-14 23:02	Babill.ai	語音報價與發票 SaaS	法國	語音或文字補齊欄位，生成法國格式報價和發票草稿，由人確認後送出	小公司和工匠為少打欄位、少手動重做單據付錢	累計 US$38；MRR US$31；1 份有效訂閱	2026-12-14，頁面時區未標	A｜TrustMRR 串接 Stripe，平台公開數據	樣本僅 1 份訂閱；團隊和成本未核；SuperPDP 端到端未核；不等於台灣發票可用	7 天內用 10 張合成單據測補欄位及人工核准，記每筆重工時間	https://trustmrr.com/startup/babill-ai	babill-ai|2026-12
+2026-12-14 23:02	VoxNow	律師事務所語音助理 SaaS	比利時	將留言轉寫、摘要和分流，產出回覆或下一步	律師事務所為漏接電話時也能分類和跟進客戶付錢	累計 US$33,677；近 30 天 US$3,853；MRR US$3,626；33 份有效訂閱	2026-12-14 19:12 台北，營收同步與同頁指標快照	A｜TrustMRR 串接 Stripe，平台公開數據	團隊 2–5 為刊登資料；訂閱數不等於事務所數；不把價格或毛利快照當已核成本	7 天內用 20 段合成留言測轉錄、事由分流、回覆草稿正確率；不打外部電話	https://trustmrr.com/startup/voxnow.md	voxnow|2026-12
+2026-12-14 23:02	Expensa	iPhone 個人預算與支出工具	烏克蘭	按既有類別與習慣分類支出、輔助預算並生成超支提示	iPhone 使用者為不必交出銀行登入的預算與記帳套件付錢	累計 US$2,610；近 30 天 US$631；MRR US$304；120 份有效訂閱	2026-12-14 06:00 台北，營收同步與同頁指標快照	A｜TrustMRR 串接 RevenueCat，平台公開數據	刊登自報 1 人；收入包含整體工具，不拆 AI、年繳或終身方案；成本及利潤未核	7 天內用 30 筆合成消費核錯類、幣別及可用離線流程；不連銀行帳號	https://trustmrr.com/startup/expensa.md	expensa|2026-12
+2026-12-14 23:02	pdfs.build（反例）	文件模板生成與渲染 API	阿拉伯聯合大公國	描述文件後產生 Typst 模板、JSON schema 與測試資料，再用 API 轉 PDF	開發者為重用報表、合約及發票模板並省去維護渲染環境付錢	近 30 天 US$87.51（平台顯示較前窗 -94%）；累計 US$1,686；MRR US$205；5 份有效訂閱	2026-12-14 19:20 台北，營收同步與同頁指標快照	A｜TrustMRR 串接 Polar，平台公開數據	近 30 天付款下降，MRR 口徑不同；不代表關站、流失或虧損；下降原因與成本未核	7 天內以合成發票設計一個 JSON schema＋模板，檢查換頁、缺欄和多語字型	https://trustmrr.com/startup/pdfs-build.md	pdfs-build|2026-12
+2026-12-14 23:02	Wordsworth AI（反例）	企業行銷落地頁 AI；後轉小商家網站	美國	協助企業產生及測試不同版本的行銷頁，後來嘗試以自助方式生成網站	早期 10 個企業客戶為客製落地頁與實驗方案的付費試點買單	創辦人自述 10 個付款企業客戶及六位數營收；幣別、計量期間、MRR 未核	企業線 2025-12 收尾；2026-03 底決定關閉；2026-06-03 回顧	B｜創辦人公開回顧，非審計	已過時的歷史經營資料；新業務購買意願不等於實收；不把客戶成效寫成自身營收	7 天用三份合成需求比較自助交付與人工複核耗時，不投放或收個資	https://siddhantmanocha.substack.com/p/shutting-down-wordsworth-ai	wordsworth-ai|2025-12~2026-03
+```
