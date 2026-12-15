@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 00:08（台北；第 68 輪）
+最後更新：2026-12-16 03:27（台北；第 69 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1434,3 +1434,22 @@
 - 待核（查到但未入庫）：Nullface AI（ID，Lemon Squeezy 金鑰過期，同步停在 2026-03-09 已過時逾 9 個月，累計 US$7,818、MRR 與訂閱歸零，列下輪反例候選）；AlienArt.io（AE，累計 US$76,003、MRR US$1,735、97 訂閱，但產品為圖表動畫工具、AI 佔比不明）；BizGenius／ReplylessAI／MakeLocalAds／Mailsfinder 金額過小或 AI 佔比不明。
 - 方法面：三筆正例都賣「把一件重複工作自動化並清楚標價」：Stox AI 用 iOS 週／年訂閱把看圖變成報告、FrameOS 用低價月費切長影片、Whisperchat 用 4 個訂閱守住 US$448–588 月收；反例 ReelMoney 與 TheFluxTrain 都曾月收破 US$1,000 甚至 US$5,000，但續訂沒接住後降至 US$0–33。
 - 風險面：五筆皆 TrustMRR 單一平台口徑，獲利為自填未核，無 churn、留存與獲客成本；Stox AI 集中在單一 App 且月收已從 8 月高點回落、FrameOS 僅 2 訂閱、Whisperchat 僅 4 訂閱；ReelMoney 與 TheFluxTrain 未證明停業但已近歸零。
+
+## 第 69 輪（2026-12-16）
+
+```tsv
+2026-12-16 03:27	The Running Genie（therunninggenie.com；創辦人 Prashanth Vaidya）	訂閱制 App（AI 跑步教練）	印度（IN；TrustMRR 登記 IN；2026-01-01 成立）	依跑者風格、體能與賽事目標產生個人化訓練建議與分析；免費下載，Premium 解鎖完整 AI 訓練計畫與進階分析	跑者；買「不用請教練也能拿到依自己狀態調整的訓練課表與分析」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$1,004（-22.7%）；MRR US$445；82 個有效訂閱；近 3 個月 US$2,964；累計 US$5,121；月收 2026-04 US$183 → 07 US$566 → 08 US$941 → 09 US$431 → 11 高峰 US$1,329，12 月前 15 天 US$432；30 天訪客 10,270	2026-01 至 2026-12；2026-12-15 15:35 UTC 同步	A｜TrustMRR 串 RevenueCat API	付費方案價格未公開；churn、成本與利潤未核；30 天營收較上月回落	7 天內用自填 4 週跑步紀錄核對課表是否依疲勞與配速調整、有無可執行指標，不購買	https://trustmrr.com/startup/the-running-genie.md	the-running-genie|2026-01~2026-12
+2026-12-16 03:27	Mythx AI（創辦人 Nayan）	iOS App 訂閱（AI 角色扮演遊戲）	印度（IN；TrustMRR 登記 IN；2026-03-01 成立；1 人）	文字角色扮演，AI 即時續寫下一幕並以圖像生成場景；免費試用，週 US$5.99、月 US$12.99、年 US$79.99	互動小說與角色扮演玩家；買「即時生成劇情＋插畫的個人化冒險」	TrustMRR 以 Dodo Payments 與 RevenueCat API 驗證：近 30 天 US$1,593（+84.6%）；MRR US$136（30 天 -16.4%）；12 個有效訂閱；近 3 個月 US$2,873；累計 US$3,588；月收 2026-05 US$8.58 → 08 US$271 → 10 US$693 → 11 US$1,289，12 月前 15 天 US$776	2026-05 至 2026-12；2026-12-15 15:56 UTC 同步	A｜TrustMRR 串 Dodo Payments／RevenueCat API	雙支付管道並列，無法拆分各自貢獻；MRR 與 30 天現金口徑不同；成本、留存未核	7 天內開免費試用，記錄 10 次場景生成延遲、圖文一致度與每週續玩意願，不付費	https://trustmrr.com/startup/mythx-ai.md	mythx-ai|2026-05~2026-12
+2026-12-16 03:27	Shadow: AI Language Speaking（反例；App Store id6758269114）	iOS App 訂閱（AI 語言口說）	土耳其（TR；TrustMRR 登記 TR；2025-11-01 成立）	以跟讀、對話與角色扮演練口說，AI 給發音與流暢度回饋，支援 7 種語言、5 種練習模式；週 US$5.99、年 US$59.99	語言學習者；買「不用真人陪練也能練口說並取得即時回饋」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$419（-22.6%）；MRR US$331；23 個有效訂閱；近 3 個月 US$1,631；累計 US$15,861；月收 2026-01 US$2,555 → 03 高峰 US$2,942 → 06 US$656 → 11 US$510，12 月前 15 天 US$207；2026-03-30 起在 TrustMRR 掛售	2026-01 至 2026-12；2026-12-15 15:37 UTC 同步	A｜TrustMRR 串 RevenueCat API	年內月收自高峰下滑逾 8 成且掛售中；churn、成本與利潤未核；非確認停業	7 天內用 3 段自錄短句測發音回饋是否具體可行動與 7 語系品質，不訂閱	https://trustmrr.com/startup/shadow-app.md	shadow-app|2026-01~2026-12
+2026-12-16 03:27	Framenet（反例；framenet.ai；創辦人 Ajith）	訂閱制 SaaS（AI 動態圖像生成）	印度（IN；TrustMRR 登記 IN；X 1,953 追蹤）	輸入想法生成含 AI 視覺與旁白的完整影片／動態圖像；B2B 內容製作	行銷與內容團隊；買「不用動畫師也能快速產出動態圖像影片」	TrustMRR 以 Dodo Payments API 驗證：近 30 天 US$303（+4.5%）；MRR US$378（30 天 -32.0%）；20 個有效訂閱；近 3 個月 US$1,318；累計 US$16,629；月收 2026-01 US$2,693 → 04 US$1,835 → 08 US$699 → 11 US$323，12 月前 15 天 US$172；30 天訪客 2,679、每訪客 US$0.12；2026-09-30 起掛售	2026-01 至 2026-12；2026-12-15 14:39 UTC 同步	A｜TrustMRR 串 Dodo Payments API	月收自 1 月高點下滑近 9 成且掛售中；單價與方案細節未公開；成本、留存未核；非確認停業	7 天內用 3 頁自編簡報腳本測輸出動態圖像的可用率與重做次數，不訂閱	https://trustmrr.com/startup/framenet.md	framenet|2026-01~2026-12
+2026-12-16 03:27	SkinStuff（App Store id6759579069；創辦人 Kasap）	iOS／Android App 訂閱（AI 保養品掃描）	土耳其（TR；TrustMRR 登記 TR；2026-05-04 成立；1 人）	掃條碼或拍照辨識保養／護髮產品，給成分安全分數、研究摘要與膚質媒合分析；iOS 硬付費牆，週 US$12.99、年 US$39.99（離場優惠 US$26.99），支援 17 種語系	想避開不適合膚質成分的消費者；買「掃一下就知道這瓶是否適合我」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$321（-36.6%）；MRR US$302（30 天 -23.3%）；85 個有效訂閱；近 3 個月 US$1,899；累計 US$3,515；月收 2026-04 US$365 → 09 US$593 → 10 高峰 US$1,012 → 11 US$410，12 月前 15 天 US$134	2026-03 至 2026-12；2026-12-15 17:04 UTC 同步	A｜TrustMRR 串 RevenueCat API	10 月高峰後連兩月下滑；成分資料庫與 AI 判定準確率未核；成本、留存未核	7 天內拿 10 瓶自有產品掃描，核對成分標示、安全分數與膚質建議是否一致，不購買	https://trustmrr.com/startup/skinstuff.md	skinstuff|2026-03~2026-12
+```
+
+- 本輪掃描：TrustMRR TW 5／CN 19 全為已收或排除；HK／SG／IN／JP／KR／TH／VN／ID／MY／PH／BD／PK／AE／TR／IL／SA／NP／LK／UZ／KZ／GE／AZ／AM 國別頁含分頁（IN 13 頁、HK／SG／PK／AE／TR 各 2 頁）逐筆比對去重；`/recent` 50 支新掛牌多為 US$0–小額；繁中與大陸來源搜尋（嘖嘖、小紅書、36氪、小報童）無新可驗證付款產品。
+- 台灣 0 筆：TrustMRR TW 仍為 bestskytools／halal-formosa／lineart-ink／renmory／sweetee，均已收或排除；嘖嘖近期 AI 類為硬體集資（AEROGA+ 吹風機、視界守衛等），非軟體訂閱；公平會與數產署調查為市場總體數據。
+- 大陸 0 筆：CN 19 支仍為已收（Skillry 等）或金額過小；小紅書小工具 2026-08 開放付費，但查到的是平台政策與媒體報導、無個別產品付費金額；36氪 12-12 文章為消費者 AI 支出大盤。
+- 其他亞洲 5 筆（TR 2、IN 3，含 2 反例）：The Running Genie、Mythx AI 為正例；Shadow、Framenet 為掛售且月收自高點大幅下滑的反例；SkinStuff 為 1 人開發、10 月高峰後回落的個案。歐美對照 0 筆。
+- 去重：the-running-genie、mythx-ai、shadow-app、framenet、skinstuff 在檔內均無舊列；tinyScale AI、Veo3 Gen、GoStudio、CYNCO、Tanlearn（同步過時）、Robomonkey（金額小）維持前輪待核或排除，不重收。
+- 待核（查到但未入庫）：Open Claw HQ（IN，近 30 天 US$481、累計 US$6,648、5 訂閱）、Landkit（IN，US$313、MRR US$262、52 訂閱）、Trade Hunterr（IN，MRR US$688、近 30 天 US$360 -46.2%、累計 US$6,411）列下輪候選；stealth-company-97（AE，Whop API US$186,198／30 天，但匿名、只稱「hard-to-find product」，AI 功能未明）不入庫。
+- 方法面：兩筆正例都從免費下載轉訂閱並用具體場景（跑步課表、角色扮演）撐起 30 天 US$1,000–1,600；兩筆反例都是 2026 年上半年月收 US$2,500–2,700、年底剩 US$300–500，且早已掛售。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Mythx 的支付管道與 30 天現金和 MRR 口徑不同；Framenet 與 Shadow 的 MRR 與 30 天現金走勢不一致；SkinStuff 與 Framenet 未證明停業。
