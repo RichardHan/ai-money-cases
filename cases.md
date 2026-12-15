@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 03:27（台北；第 69 輪）
+最後更新：2026-12-16 04:07（台北；第 70 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1453,3 +1453,22 @@
 - 待核（查到但未入庫）：Open Claw HQ（IN，近 30 天 US$481、累計 US$6,648、5 訂閱）、Landkit（IN，US$313、MRR US$262、52 訂閱）、Trade Hunterr（IN，MRR US$688、近 30 天 US$360 -46.2%、累計 US$6,411）列下輪候選；stealth-company-97（AE，Whop API US$186,198／30 天，但匿名、只稱「hard-to-find product」，AI 功能未明）不入庫。
 - 方法面：兩筆正例都從免費下載轉訂閱並用具體場景（跑步課表、角色扮演）撐起 30 天 US$1,000–1,600；兩筆反例都是 2026 年上半年月收 US$2,500–2,700、年底剩 US$300–500，且早已掛售。
 - 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Mythx 的支付管道與 30 天現金和 MRR 口徑不同；Framenet 與 Shadow 的 MRR 與 30 天現金走勢不一致；SkinStuff 與 Framenet 未證明停業。
+
+## 第 70 輪（2026-12-16）
+
+```tsv
+2026-12-16 04:07	Qalta（App Store id6756010294；創辦人 Daniel Tokkozhin）	iOS App 訂閱（AI 語音記帳）	哈薩克（KZ；TrustMRR 登記 KZ；2025-12-16 成立）	用語音輸入快速記帳與追蹤個人財務；主打「說一句話就記好收支」，App Store 上架	懶得手動記帳的個人；買「不用打字，用說的就能掌握每月開銷」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$2,547（-6.9%）；MRR US$2,482（近 30 天 +7.1%）；595 個有效訂閱；近 3 個月 US$7,661；累計 US$19,608；月收 2026-01 US$1,054 → 06 US$987 → 09 US$2,220 → 11 高峰 US$3,053，12 月前 15 天 US$1,243	2026-01 至 2026-12；2026-12-15 14:54 UTC 同步	A｜TrustMRR 串 RevenueCat API	訂閱方案與 churn、成本、利潤未核；12 月未結束；總營收不可拆分到單一語音功能	7 天內用 20 筆自編口述收支測辨識與分類正確率，不購買	https://trustmrr.com/startup/qalta.md	qalta|2026-01~2026-12
+2026-12-16 04:07	Car Dealer Tracker（cardealertracker.app；創辦人 Aydan）	訂閱制 B2B SaaS（二手車商庫存與 AI 助理）	阿聯（AE；TrustMRR 登記 AE；2025-07-02 成立）	追蹤車輛庫存、拍賣／整備費用、每台車淨利、現金帳與 CRM，內建 AI 語音輸入助理、AI 車輛照片工作室與 ChatGPT MCP；iOS、Android、Web，17 種語言	獨立二手車商與翻車商；買「不用試算表也能算清每台車利潤，並用語音快速記帳」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$3,425（+136.2%）；MRR US$1,657（近 30 天 +17.5%）；92 個有效訂閱；近 3 個月 US$6,251；累計 US$10,584；月收 2026-01 US$274 → 07 US$538 → 09 US$1,798 → 11 US$2,093，12 月前 15 天 US$2,035；自填獲利 85%	2026-01 至 2026-12；2026-12-15 16:04 UTC 同步	A｜TrustMRR 串 RevenueCat API	核心是車商庫存 SaaS，AI 功能佔營收比重未拆分；52% 試用轉付費、3,831 帳號與 85% 利潤為自填未核；成本與 churn 未核	7 天內用 5 台合成車輛資料算庫存、整備費與淨利，檢查 AI 語音能否省下輸入時間，不購買	https://trustmrr.com/startup/car-dealer-tracker.md	car-dealer-tracker|2026-01~2026-12
+2026-12-16 04:07	Adstudio（useadstudio.com；創辦人 Enes）	訂閱制 SaaS（AI 行銷工作台）	土耳其（TR；TrustMRR 登記 TR；2025-12-15 成立）	以 AI 為核心的行銷團隊工作台，集中產出與管理行銷內容	行銷團隊；買「把重複的行銷內容製作放進同一個 AI 工作台」	TrustMRR 以 Stripe API 驗證：近 30 天 US$865（+28.3%）；MRR US$925（近 30 天 +26.0%）；28 個有效訂閱；近 3 個月 US$1,963；累計 US$1,963；月收 2026-09 US$38 → 10 US$579 → 11 US$824 → 12 月前 15 天 US$522	2026-09 至 2026-12；2026-12-15 17:12 UTC 同步	A｜TrustMRR 串 Stripe API	2025-12 成立但首筆營收在 2026-09，產品細節與方案、成本、churn 未核；金額小	7 天內用一份虛構活動簡報測它產出的受眾、文案與排程建議能否直接交付，不購買	https://trustmrr.com/startup/adstudio.md	adstudio|2026-09~2026-12
+2026-12-16 04:07	blogr.ai（反例；blogr.ai；創辦人 Serg）	訂閱制 SaaS（AI SEO 行動計畫）	亞美尼亞（AM；TrustMRR 登記 AM；2026-06-04 成立）	讀 Search Console 資料，產生 onpage SEO 的 AI 行動計畫	網站經營者與小團隊；買「不用自己解讀搜尋資料，直接拿到修正清單」	TrustMRR 以 Stripe API 驗證：近 30 天 US$574（-76.4%）；MRR US$556（近 30 天 -18.6%）；14 個有效訂閱；近 3 個月 US$4,519；累計 US$13,650；月收 2026-06 US$1,364 → 09 高峰 US$4,490 → 10 US$2,053 → 11 US$1,343 → 12 月前 15 天 US$279；30 天訪客 1,283	2026-06 至 2026-12；2026-12-15 16:16 UTC 同步	A｜TrustMRR 串 Stripe API	12 月未結束；月收自 9 月高點連跌、12 月前 15 天驟降原因未核；未證明停售或關站；成本與 churn 未核	7 天內接一份自有 Search Console 匯出，抽 5 頁核對 AI 建議是否具體可執行，不購買	https://trustmrr.com/startup/blogr-ai.md	blogr-ai|2026-06~2026-12
+2026-12-16 04:07	XcutAI（反例；xcut.ai；創辦人未列）	訂閱制 SaaS（AI 短影音腳本）	印度（IN；TrustMRR 登記 IN；2025-04-15 成立）	AI 畫布分析各利基市場的高效內容，依熱門模式生成 Instagram／TikTok／YouTube 腳本	創作者與行銷人員；買「不用自己拆解爆款，也能照熱門結構寫腳本」	TrustMRR 以 Lemon Squeezy 與 Dodo Payments API 驗證：近 30 天 US$245（-27.8%）；MRR US$29（近 30 天 -70.4%）；1 個有效訂閱；近 3 個月 US$1,043；累計 US$1,314；月收 2026-01～03 各 US$12.50 → 09 US$191 → 10 高峰 US$513 → 11 US$250，12 月前 15 天 US$187	2026-01 至 2026-12；2026-12-15 15:48 UTC 同步	A｜TrustMRR 串 Lemon Squeezy／Dodo Payments API	雙支付管道合計；金額小且僅 1 個有效訂閱；下滑原因與是否停售未核；成本與 churn 未核	7 天內拿 3 支同類爆款短片測它給的腳本結構與原片差異，不購買	https://trustmrr.com/startup/xcutai.md	xcutai|2026-01~2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW 5／CN 19／HK 176／SG 103／JP 25／KR 12／IN 479／TH 26／VN 58／ID 72／MY 51／PH 30／BD 68／PK 111／AE 149／SA 4／TR 126／IL 17／NP 31／LK 22／UZ 19，另補掃 KZ／GE／AZ／AM／MN／KH／MM／MV 等國別頁，共抓到 2,410 個 slug 並逐支抓 `.md` 比對去重；`/recent` 50 支新掛牌同掃，除已收 Flyrouter、Miria AI 外皆為 US$0 或小額。
+- 台灣 0 筆：TrustMRR TW 仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），均已收或排除；嘖嘖、Threads 與繁中搜尋只回到已收的 MindThread 與訂閱比較文，無新可驗證付款金額。
+- 大陸 0 筆：CN 19 支仍為已收或排除（US$0／金額過小／目錄站）；小紅書小工具 2026-08 全量開放與 12-15 阿里雲 Meoo 合作的新聞只有平台政策、使用量與媒體報導，無個別產品付費金額；36氪 12 月仍以公司口徑為主。
+- 其他亞洲 5 筆（KZ 1、AE 1、TR 1、AM 1、IN 1；含 2 反例）：Qalta、Car Dealer Tracker、Adstudio 為正例；blogr.ai（9 月 US$4,490 高點 → 12 月前 15 天 US$279）與 XcutAI（10 月 US$513 → 12 月前 15 天 US$187、MRR US$29、1 訂閱）為反例。歐美對照 0 筆。
+- 去重：qalta、car-dealer-tracker、adstudio、blogr-ai、xcutai 在檔內均無 TSV 舊列；Tokfluence（SG，網紅媒合非 AI）、SheetAI.app（IN，MRR US$375、34 訂閱，前輪已列金額過小）、SaasPrompter（TH，前輪已排除）、Cormak（KZ，累計 US$900、MRR 與訂閱為 0）、Talkable（AM，累計 US$439）、AnyTest（GE，US$218／30 天）、ForexCity Signal（IN，全期 US$62,071 但 30 天 US$0，非明確 AI 產品）維持排除或待核，不重收。
+- 待核（查到但未入庫）：Cormak（KZ，AI 全方位內容平台，近 30 天 US$375、累計 US$900，但 MRR／有效訂閱為 0，一次性銷售口徑）；Talkable（AM，IG／WhatsApp AI 客服，近 30 天 US$217、MRR US$237、3 訂閱）；AnyTest（GE，agentic 網頁測試，近 30 天 US$218、1 訂閱）；confidential-startup-60（MM，Whop 驗證 US$7,509／30 天、累計 US$81,379，但匿名無產品描述）；Qalta 與 blogr.ai 以外的 KZ／GE／AZ／AM 新掛牌多為 US$0 或小額。
+- 方法面：兩筆正例都賣「把一個垂直產業的日常紀錄變成 AI 語音或工作台」——Qalta 用語音記帳、595 訂閱撐出 US$2,547／30 天；Car Dealer Tracker 用 AI 語音＋照片把車商庫存 SaaS 做到 92 訂閱、近 30 天 +136%。兩筆反例 blogr.ai 與 XcutAI 都是內容／SEO 生成工具，曾在 9–10 月衝高後快速回落。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Car Dealer Tracker 的 AI 佔收入比重未拆分且多項數據自填；Qalta 總營收不可拆到單一語音功能；blogr.ai 與 XcutAI 未證明停業；XcutAI 僅 1 個有效訂閱。台灣與大陸本輪仍 0 筆。
