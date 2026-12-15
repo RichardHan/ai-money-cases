@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-15 23:02（台北；第 67 輪）
+最後更新：2026-12-16 00:08（台北；第 68 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1415,3 +1415,22 @@
 2026-12-15 23:02	Screen Charm（反例）	macOS 錄屏與影片製作	德國（平台登載）	錄製操作影片，內建由旁白產生字幕	製作演示或教學的人可在同一工具錄製、編輯並輸出	9／10／11 月完整月 US$3,681／2,493／954；近 30 天 US$855（-46.7%）；累計 US$58,980；MRR US$19；1 個有效訂閱	2026-09 至 2026-11 完整月；2026-12-15 08:15 UTC 同步	A｜TrustMRR 串接 Stripe API	12 月未結束；整個產品實收不可歸因字幕；下滑原因、成本及利潤未核，非關閉	7 天內用自錄 90 秒技術示範算字幕錯詞與校訂時間，不購買	https://trustmrr.com/startup/screen-charm.md	screen-charm|2026-09~2026-12
 2026-12-15 23:02	Blawgy（反例）	AI 代撰與排程發布	美國（平台登載）	按品牌規則產生草稿並支援審稿、發布與更新	公司及代理商為持續交付網站內容付費	近 30 天 US$3,560（-40.5%）；累計 US$48,887；MRR US$5,237；27 個有效訂閱	2026-12-15 09:34 UTC 同步	A｜TrustMRR 串接 Stripe API	只有短期下滑，10 月 US$3,972 到 11 月 US$4,614 上升；非關閉，毛利未核	7 天內以虛構網站做三篇草稿，核事實和引用，全部不發布	https://trustmrr.com/startup/blawgy-com.md	blawgy-com|2026-12
 ```
+
+## 第 68 輪（2026-12-16）
+
+```tsv
+2026-12-16 00:08	Stox AI（iOS App id6755832256；TrustMRR 未列創辦人）	iOS App 訂閱（AI 圖表分析）	阿聯（AE；TrustMRR 登記 AE；2025-11-30 成立）	上傳圖表截圖，AI 給出讀圖、進出場計畫與歷史數據依據；涵蓋美股、加密、外匯與商品；每週 US$4.99 或每年 US$29.99，App 內一次性年費 US$17.99 優惠；硬付費牆	散戶交易者；買「不用付費加入 Discord 群組，也能快速看懂圖表並取得有紀律的進出場計畫」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$613（+4.7%）；MRR US$594（近 30 天 -12.5%）；143 個有效訂閱；累計 US$7,079；近 3 個月 US$2,138；月收 2026-01 US$81 → 04 US$625 → 08 高峰 US$1,212 → 11 US$610，12 月前 15 天 US$319；自填獲利 90%；自述 100% 自然量、無付費投放	2026-01 至 2026-12；2026-12-15 11:05 UTC 同步	A｜TrustMRR 串 RevenueCat API	單一平台口徑；MRR 與月收因週訂閱／年繳口徑不同；團隊規模、churn、成本未核；財經分析工具不構成投資績效證明	7 天內用 10 張歷史圖表截圖，事後對照 AI 進出場價位與實際走勢，不先訂閱	https://trustmrr.com/startup/stock-ai.md	stox-ai|2026-12
+2026-12-16 00:08	FrameOS（frameos.studio；創辦人 Satvik Shrivas）	訂閱制 SaaS（AI 長影片切短片）	印度（IN；TrustMRR 登記 IN；2026-06-15 成立）	把長影片自動找片段、鉤子排序、人物追蹤重構圖、字幕、B-roll 與時間軸編輯，輸出 Shorts／Reels／TikTok；Starter US$7／月、Pro US$14／月，年繳 US$4.5／US$9	創作者與剪輯師；買「不用手動看完整支影片找亮點、裁切與上字幕」	TrustMRR 以 Dodo Payments API 驗證：近 30 天 US$1,063；MRR US$9；2 個有效訂閱；累計 US$2,963；月收 2026-09 US$400 → 10 US$750 → 11 US$1,255，12 月前 15 天 US$558；近 7 天 US$204；自填獲利 96%	2026-09 至 2026-12；2026-12-15 11:36 UTC 同步	A｜TrustMRR 串 Dodo Payments API	上線約半年，僅 2 個有效訂閱；MRR 與 30 天營收差距大（多為一次性或月付未續）；成本、churn 未核	7 天內用 3 支 10 分鐘自有人聲影片測切點、字幕錯字與直式構圖，不先付費	https://trustmrr.com/startup/frameos.md	frameos|2026-12
+2026-12-16 00:08	Whisperchat（whisperchat.ai；創辦人 Ashish Hirpara）	訂閱制 SaaS（AI 客服問答）	印度（IN；2023-08-23 成立）	用 AI 把重複的客戶問題即時回答，做成網站客服 widget；Free、Standard US$49／月、Pro US$149／月、Scale US$399／月	網站與小型電商；買「不用人工重複回覆常見問題」	TrustMRR 以 Stripe API 驗證：近 30 天 US$448；MRR US$556；4 個有效訂閱；累計 US$7,067；近 12 個月 US$4,764；月收 2026-04 US$387 → 07 US$448 → 10 US$588 → 11 US$448；30 天訪客 1,229；每訪客 US$0.36；自填獲利 94%	2025-12 至 2026-11；2026-12-15 16:01 UTC 同步	A｜TrustMRR 串 Stripe API	僅 4 個有效訂閱、金額小；客戶留存、churn 與成本未核；免費方案用戶不計入	7 天內用 20 條自家常見問題建測試腳本，比對回答正確率與可編輯性，不先付費	https://trustmrr.com/startup/whisperchat.md	whisperchat|2026-12
+2026-12-16 00:08	ReelMoney（反例；reel.money；創辦人 Hamid Siddiqui）	訂閱制 SaaS（自動化 TikTok 無露臉短影音行銷）	印度（IN；2025-06-01 成立）	把客戶問題轉成可發布的 TikTok 內容，主打無露臉影片、幻燈片與自動化；Free、Basic US$9／月、Plus US$15／月	想靠 TikTok 導流的小商家與創作者；買「不用自己出鏡也能量產短影音」	TrustMRR 以 Polar API 驗證：近 30 天 US$0；近 3 個月 US$9；近 12 個月 US$22,585；累計 US$28,416；MRR US$0、有效訂閱 0；月收 2026-01 高峰 US$5,310 → 04 US$2,707 → 08 US$1,036 → 09 US$429，10 月起無收入列；30 天訪客 6,275；自填獲利 75%	2025-12 至 2026-12；2026-12-15 15:06 UTC 同步	A｜TrustMRR 串 Polar API	未證明停售或關站（30 天仍有 6,275 訪客）；10–12 月無月營收列，可能無交易而非停業；下滑原因、成本與利潤未核	7 天內用 5 條自有產品痛點產 10 支無露臉腳本，測 3 天的完播與導流，不先付費	https://trustmrr.com/startup/reelmoney.md	reelmoney|2026-12
+2026-12-16 00:08	TheFluxTrain（反例；thefluxtrain.com；創辦人 Saquib Alam）	訂閱制 SaaS（AI 影片生成與剪輯）	印度（IN；2023-07-05 成立）	同一平台內建 AI 角色、場景、逐鏡生成、視覺工作流與時間軸剪輯，產出完整 AI 影片；Free、Starter US$11／月、Pro US$19／月、Advance US$39／月、Cosmo US$189／月	獨立創作者與小型製作團隊；買「不用分開用多個生成工具再拼接」	TrustMRR 以 Stripe API 驗證：近 30 天 US$33.11；MRR US$144；5 個有效訂閱；累計 US$36,044；近 3 個月 US$295；月收 2026-01 US$1,066 → 04 高峰 US$1,194 → 08 US$143 → 11 US$51，12 月前 15 天 US$22	2026-01 至 2026-12；2026-12-15 10:29 UTC 同步	A｜TrustMRR 串 Stripe API	未證明停業；月收已近歸零但仍有 5 個訂閱；churn、成本與行銷支出未核	7 天內用 60 秒腳本測同一角色跨 5 顆鏡頭的一致性與重生成次數，不先付費	https://trustmrr.com/startup/thefluxtrain.md	thefluxtrain|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW（5）、CN（19）、HK（176）、SG（103）、JP（25）、KR（12）、IN（479）、TH（26）、VN（58）、ID（72）、MY（51）、PH（30）、BD（68）、PK（111）、AE（149）、SA（4）、TR（126）、IL（17）、NP（31）、LK（22）、UZ（19）共 1,600 餘個 slug 與 `/recent` 50 支新掛牌比對去重；繁中與大陸關鍵字搜尋仍無新增可驗證付款。
+- 台灣 0 筆：TrustMRR TW 仍同 5 家（均已收或排除）；台灣 AI 訂閱搜尋只查到訂閱比較與公平會調查，無新產品付費證據。
+- 大陸 0 筆：CN 19 支除已收或前輪排除外，新查 dreamisland／funny-video／ltx-2-3／mentob／nano-banana-ai／runkun-miao／seenforai／tancky-ai／thesigil-id／tokenfaucet 皆為 US$0 或近 30 天無收入；huntifyai 為目錄站、photo-prompt 與 starveil-ai 金額過小（US$40／US$32），不重收。
+- 其他亞洲 5 筆（AE 1、IN 4，含 2 反例）：Stox AI、FrameOS、Whisperchat 為正例；ReelMoney、TheFluxTrain 為反例。歐美對照 0 筆。
+- 去重：stock-ai、frameos、whisperchat、reelmoney、thefluxtrain 在檔內均無舊列；Supergrow、Chat whisperer、japanese-education-app、VideoDubber、Speechactors、Looktara、Qoest、developedbyumair、zocialcomment、AlienArt（官網未見 AI 功能）、Hidden Business 8／AutoPrintEmail／Pushouse（非生成式 AI）維持前輪排除或本輪排除，不重收。
+- 待核（查到但未入庫）：Nullface AI（ID，Lemon Squeezy 金鑰過期，同步停在 2026-03-09 已過時逾 9 個月，累計 US$7,818、MRR 與訂閱歸零，列下輪反例候選）；AlienArt.io（AE，累計 US$76,003、MRR US$1,735、97 訂閱，但產品為圖表動畫工具、AI 佔比不明）；BizGenius／ReplylessAI／MakeLocalAds／Mailsfinder 金額過小或 AI 佔比不明。
+- 方法面：三筆正例都賣「把一件重複工作自動化並清楚標價」：Stox AI 用 iOS 週／年訂閱把看圖變成報告、FrameOS 用低價月費切長影片、Whisperchat 用 4 個訂閱守住 US$448–588 月收；反例 ReelMoney 與 TheFluxTrain 都曾月收破 US$1,000 甚至 US$5,000，但續訂沒接住後降至 US$0–33。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，獲利為自填未核，無 churn、留存與獲客成本；Stox AI 集中在單一 App 且月收已從 8 月高點回落、FrameOS 僅 2 訂閱、Whisperchat 僅 4 訂閱；ReelMoney 與 TheFluxTrain 未證明停業但已近歸零。
