@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-15 21:32（台北；第 65 輪）
+最後更新：2026-12-15 22:05（台北；第 66 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1386,3 +1386,22 @@
 - 待核（查到但未入庫）：tinyScale AI（AE，近 30 天 US$4,499、MRR US$4,499，但僅 2 個有效訂閱、30 天入帳為整數月費，產品描述仍只有「We shrink the elephant in the room」，未見明確生成式 AI 功能）；CYNCO（MY，US$1,569／30 天，記帳自動化，AI 佔比不明）；Hana AI（IN，US$485／30 天、累計 US$9,600，金額過小）；李飛飛／其他 AI 陪伴公司口徑（媒體報導、無個人後台）；微信／小紅書匿名虛擬資料店（只有自述，未見支付後台）。
 - 方法面：本輪 4 筆正向案例都在賣「別人的算力或內容再加工」——Flyrouter 轉售模型路由、Posterly 把 AI 草稿接進排程、Yume 把生圖包成週訂閱、Lautus 把長片自動拆短；反例 Chatrevia 則是 B2B 客服 AI，靠月訂閱但 12 月幾乎歸零，顯示「AI 客服」若沒有綁進客戶流程，續訂最脆弱。
 - 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Yume 為週訂閱高流失、Lautus 上線僅 2 個月、Flyrouter 為用量制無訂閱基礎；Chatrevia 已歸零不宜當模板。台灣與大陸本輪仍 0 筆，所有金額與結論僅代表其他亞洲抽樣。
+
+## 第 66 輪（2026-12-15）
+
+```tsv
+2026-12-15 22:05	Stealth Company（匿名掛牌 unnamed-company-30；產品名與網域未公開）	App 訂閱制 SaaS（AI 電商內容與營運自動化）	土耳其（TR；TrustMRR 登記 TR；2025-02-03 成立；團隊與創辦人未揭露）	替電商企業自動化每日重複的內容與營運流程；週訂閱 US$12.99 起、月費最高 US$159.99，另有 US$339.99 一次性用量包；金流由 RevenueCat 串接	電商商家；買「把每天重複的內容與營運工作交給 AI，比手工或加人快」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$23,649；MRR US$22,195（近 30 天 -8.9%）；464 個有效訂閱；累計 US$580,221；30 天獲利自填 22%；月收 2026-01 US$52,408 連 11 個月降至 11 月 US$25,350，12 月前 15 天 US$11,809	2026-12-15 10:53 UTC 同步（月線 2026-01 至 2026-12）	A｜TrustMRR 串 RevenueCat API	匿名掛牌，產品名、網域、團隊與具體 AI 功能未公開；金額屬整個 App；月收連續 11 個月下滑；獲利自填未核；成本與 churn 未核	7 天內挑一個電商重複流程（例如每日商品文案＋客服回覆），用 20 筆假商品測 AI 產出可用率與人工修改時間。	https://trustmrr.com/startup/unnamed-company-30	unnamed-company-30|2026-12
+2026-12-15 22:05	Snap UGC（反例；snapugc.com；創辦人 Mustafa Sosa）	訂閱制 SaaS（AI UGC 短影音生成）	土耳其（TR；TrustMRR 登記 TR；2025-01-03 成立）	替行銷團隊用 AI 生成 UGC 風格短影音；Starter US$29.90／月、Pro US$59.90／月、Business US$129.90／月	行銷團隊與品牌；曾有訂戶買「幾分鐘產出可發各平台的 UGC 影片」	TrustMRR 以 Lemon Squeezy API 驗證：近 30 天 US$0；近 3 個月 US$61.62；累計 US$2,193；MRR US$0、有效訂閱 0；月收 2026-06 US$165 高峰 → 8～10 月各 US$30.81 → 11 月起 US$0；30 天訪客 17；獲利自填 50%	2025-12 至 2026-11；2026-12-15 08:29 UTC 同步	A｜TrustMRR 串 Lemon Squeezy API	未證明停售或關站；下滑原因、成本與退款未核；獲利自填；僅見 Lemon Squeezy 金流	7 天內用 3 個虛構品牌各做一支 UGC 腳本與分鏡，和現成模板比可用率，不急著付費。	https://trustmrr.com/startup/snap-ugc	snap-ugc|2026-12
+2026-12-15 22:05	Visualizee.ai（visualizee.ai；創辦人 Piotr Obidowski）	訂閱制 SaaS（建築草圖轉寫實渲染）	波蘭（PL；TrustMRR 登記 PL；2023-08-10 成立）	上傳建築草圖或設計，AI 產生高寫實渲染圖；Free 5 張浮水印、Hobby US$15／月、Pro US$35／月、Max US$80／月	建築師、室內設計師與小型設計工作室；買「不用花幾小時建模就能給客戶看寫實圖」	TrustMRR 以 Stripe API 驗證：近 30 天 US$9,837（+21.3%）；MRR US$7,074（近 30 天 -8.8%）；267 個有效訂閱；近 3 個月 US$26,731；累計 US$107,719；月收 2026-01 US$5,264 → 04 月 US$9,929 → 11 月 US$8,607，12 月前 14 天 US$4,664	2026-01 至 2026-12；2026-12-14 09:51 UTC 同步	A｜TrustMRR 串 Stripe API	金額屬整個 SaaS，未拆方案或功能；團隊規模、churn、成本與淨利未核；30 天營收正成長但 MRR 月減，年繳與方案口徑未明	7 天內拿 3 張室內草圖測 5 種材質與光線變體，記錄比手工建模省多久、哪些細節要重畫。	https://trustmrr.com/startup/visualizee-ai	visualizee-ai|2026-12
+2026-12-15 22:05	CutUGC（App Store 上架；創辦人 Jayme）	iOS App 訂閱／內購（AI 短影音製作）	加拿大（CA；TrustMRR 登記 CA；2026-09-16 成立）	從選題鉤子、腳本、提詞器錄影、AI 回饋到自動剪輯與多版本輸出，一站式做短影音；3 天試用，Starter US$17.99／月起，週／月／年繳	想量產短影音的創作者與行銷人員；買「不用在選題、寫稿、錄影、剪輯四個工具間切換」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$7,807（-4.1%）；MRR US$8,040（近 30 天 +4.9%）；335 個有效訂閱；累計 US$33,418；月收 2026-09 US$4,499 → 10 月 US$16,675 → 11 月 US$8,193 → 12 月前 15 天 US$4,051；獲利自填 70%	2026-09 至 2026-12；2026-12-15 04:18 UTC 同步	A｜TrustMRR 串 RevenueCat API	上線僅約 3 個月，促銷或季節性無法排除；金額屬整個 App；團隊、churn、成本與淨利未核；獲利自填；創辦人自述尋找接手者	7 天內用同一支 30 秒虛構主題，分別手動與用它做 3 個版本，比較鉤子、字幕、剪輯時間與可用率。	https://trustmrr.com/startup/cutugc	cutugc|2026-12
+2026-12-15 22:05	Miria AI（miria.ai；創辦人未列）	訂閱制 B2B 平台（替專家打造付費 AI 分身）	法國（FR；TrustMRR 登記 FR；2025-11-30 成立）	把教練、顧問與創作者的書、課程、Podcast 訓練成品牌 AI 分身，讓觀眾用聊天與語音訂閱；專家端 €2,500／年起（含開通與平台）＋銷售 10% 抽成，終端用戶 €20–30／月或 €200／年	教練、顧問與創作者；買「不用一對一回覆，也能把內容變成可收訂閱的分身」	TrustMRR 以 Stripe API 驗證：近 30 天 US$5,143（+4.7%）；MRR US$4,150（近 30 天 -52.3%）；34 個有效訂閱；累計 US$96,248；月收 2026-01 US$7,917 → 07 月 US$15,913 → 11 月 US$4,163，12 月前 15 天 US$2,704；賣家自述 286 位專家上線、6,150 用戶；獲利自填 34%	2026-01 至 2026-12；2026-12-15 09:31 UTC 同步	A｜TrustMRR 串 Stripe API	營收含專家開通費、年費與抽成，不是單純訂閱；MRR 近 30 天腰斬與 30 天營收微增並存，方案拆解不明；創辦人未列；賣家自述數字未核；成本與 churn 未核；產品正掛牌出售	7 天內用自己的 10 篇公開筆記訓練一個小分身，找 3 位朋友測 20 題，記錄答錯題與缺資料主題，不上傳私人內容。	https://trustmrr.com/startup/miria-ai	miria-ai|2026-12
+```
+
+- 本輪掃描：TrustMRR 21 個國別頁（TW／CN／HK／SG／JP／KR／IN／TH／VN／ID／MY／PH／BD／PK／AE／SA／TR／IL／NP／LK／UZ）共 1,036 個 slug 重掃，另抓 `/recent` 49 支新掛牌與國別頁前段候選共 466 份 `.md`；繁中搜尋與嘖嘖 11～12 月 AI 案仍無新付款證據。
+- 台灣 0 筆：TrustMRR TW 仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa），均已收或排除；嘖嘖新查到的 POWERRIDER 為硬體募資，其餘仍為已收硬體或大廠。
+- 大陸 0 筆：CN 19 支仍為已收或維持前輪排除（PhotoPrompt 累計 US$320、StarVeil AI 累計 US$63 金額過小，HuntifyAI 為目錄站），不重收；36氪 12 月仍是公司 ARR 與 AI 陪伴公司口徑（D 級），無新增個人產品後台。
+- 其他亞洲 2 筆（TR 2，含 1 反例）：Stealth Company／unnamed-company-30（TR，近 30 天 US$23,649、MRR US$22,195、464 訂閱、累計 US$580,221，但月收連 11 個月下滑）、Snap UGC（TR 反例，累計 US$2,193、MRR 與訂閱歸零、11 月起無收入）。歐美對照 3 筆（PL 1、CA 1、FR 1）：Visualizee.ai、CutUGC、Miria AI。
+- 去重：unnamed-company-30、snap-ugc、visualizee-ai、cutugc、miria-ai 在檔內均無舊列；nano-banana-pro／Z-Image.io（模型名 SEO 站群）、VirtualJK（金鑰過期且為高單價顧問分身）、GoStudio（金流停在 2026-06-30）、Video Any（停在 2026-01）、PngTuberMaker／ReelPigeon／SupWriter／Blog2Video／CYNCO／tinyScale 等維持前輪排除或待核，不重收。
+- 待核（查到但未入庫）：Speel.co（FR，MRR 與月收口徑差 7 倍）；recent 新掛牌多為 US$0 或金額過小；無新增可入庫台灣、大陸案例。
+- 方法面：本輪兩筆土耳其樣本一正一反都賣「量產短影音內容」：unnamed-company-30 靠 App 週訂閱與 464 訂閱撐出 US$22k MRR，但月收連 11 個月下滑；Snap UGC 從 6 月單月 US$165 掉到 11 月起 US$0，顯示同類 AI UGC 工具若沒接住續訂與流量，很快歸零。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；unnamed-company-30 匿名且月收趨勢向下、Snap UGC 已歸零、CutUGC 上線僅 3 個月、Miria AI 營收混合服務費與抽成且掛牌出售；獲利數據皆自填未核。
