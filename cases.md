@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 04:07（台北；第 70 輪）
+最後更新：2026-12-16 06:12（台北；第 71 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1472,3 +1472,22 @@
 - 待核（查到但未入庫）：Cormak（KZ，AI 全方位內容平台，近 30 天 US$375、累計 US$900，但 MRR／有效訂閱為 0，一次性銷售口徑）；Talkable（AM，IG／WhatsApp AI 客服，近 30 天 US$217、MRR US$237、3 訂閱）；AnyTest（GE，agentic 網頁測試，近 30 天 US$218、1 訂閱）；confidential-startup-60（MM，Whop 驗證 US$7,509／30 天、累計 US$81,379，但匿名無產品描述）；Qalta 與 blogr.ai 以外的 KZ／GE／AZ／AM 新掛牌多為 US$0 或小額。
 - 方法面：兩筆正例都賣「把一個垂直產業的日常紀錄變成 AI 語音或工作台」——Qalta 用語音記帳、595 訂閱撐出 US$2,547／30 天；Car Dealer Tracker 用 AI 語音＋照片把車商庫存 SaaS 做到 92 訂閱、近 30 天 +136%。兩筆反例 blogr.ai 與 XcutAI 都是內容／SEO 生成工具，曾在 9–10 月衝高後快速回落。
 - 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Car Dealer Tracker 的 AI 佔收入比重未拆分且多項數據自填；Qalta 總營收不可拆到單一語音功能；blogr.ai 與 XcutAI 未證明停業；XcutAI 僅 1 個有效訂閱。台灣與大陸本輪仍 0 筆。
+
+## 第 71 輪（2026-12-16）
+
+```tsv
+2026-12-16 06:12	FormNX（formnx.com；創辦人 HeyNikhila）	訂閱制 SaaS（免程式碼表單＋AI 表單產生）	印度（IN；TrustMRR 登記 IN；2023-09-12 成立）	拖拉式表單建構器，35+ 欄位、1,000+ 模板、付款、條件欄位、簽名與整合，內建 AI 表單產生；有免費方案	企業主、行銷、教育與自由工作者；買「不用自己刻表單也能快速收資料與收款」	TrustMRR 以 Stripe API 驗證：近 30 天 US$1,226（+34.4%）；MRR US$942（近 30 天 +6.0%）；64 個有效訂閱；近 3 個月 US$3,491；近 12 個月 US$9,517；累計 US$18,375；月收 2026-01 US$330 → 08 高峰 US$1,524 → 11 US$1,237，12 月前 14 天 US$442；30 天訪客 5,880；自填獲利 95%	2026-01 至 2026-12；2026-12-14 20:11 UTC 同步	A｜TrustMRR 串 Stripe API	AI 表單產生只是多項功能之一，AI 佔收入比重未拆分；免費用戶與付費轉換、churn、成本未核	7 天內用 5 張虛構報名表測 AI 產表單的欄位與條件邏輯，不購買	https://trustmrr.com/startup/formnx.md	formnx|2026-12
+2026-12-16 06:12	Sheeter.ai（反例；sheeter.ai；創辦人 Sunny Bundel）	訂閱＋買斷（AI Excel／Google Sheets 公式）	印度（IN；TrustMRR 登記 IN；2022-08-24 成立）	用自然語言描述需求，產生 Excel／Google Sheets 複雜公式；免費起用，終身方案 US$69.99 起	Excel／Google Sheets 使用者；買「不用記住公式語法，直接拿到可用公式」	TrustMRR 以 Stripe API 驗證：近 30 天 US$59.70（-7.7%）；MRR US$126（近 30 天 -4.5%）；30 個有效訂閱；近 3 個月 US$193；近 12 個月 US$1,079；累計 US$17,269；月收 2026-01 US$123 → 08 US$80.61 → 11 US$64.67，12 月前 14 天 US$28.84；自填獲利 95%	2026-01 至 2026-12；2026-12-14 21:06 UTC 同步	A｜TrustMRR 串 Stripe API	終身買斷為主，MRR 與近 30 天現金口徑不同；營收自年初持續下滑但未證明停業；churn、成本與 AI 佔比未核	7 天內拿 10 條自編的跨表條件公式需求，核對產出的公式與儲存格參照是否正確，不購買	https://trustmrr.com/startup/sheeter-ai.md	sheeter-ai|2026-12
+2026-12-16 06:12	Followr（followr.ai；創辦人帳號 Followr - SMM & Studio）	訂閱制 SaaS（AI 社群內容與分身影片）	美國（US；TrustMRR 登記 US；2023-03-10 成立）	一站式社群內容平台：AI Studio 產生貼文、圖片與影片，並可用 AI 分身照腳本產出無露臉影片；排程、發布與分析；Pro US$12／月、Team US$25／月、Agency US$65／月、Enterprise US$260／月	創作者、品牌與代理商；買「不用出鏡與分開用多個工具，也能穩定產出社群內容」	TrustMRR 以 Stripe API 驗證：近 30 天 US$14,195（+297.5%）；MRR US$4,734（近 30 天 -4.7%）；264 個有效訂閱；近 3 個月 US$21,370；近 12 個月 US$76,697；累計 US$444,028；月收 2026-01 US$6,659 → 07 高峰 US$7,978 → 10 US$3,810 → 11 US$5,055，12 月前 14 天 US$11,028；30 天訪客 24,872；自填獲利 70%	2026-01 至 2026-12；2026-12-14 20:29 UTC 同步	A｜TrustMRR 串 Stripe API	近 30 天現金大增但 MRR 微降，可能含年繳或一次性入帳，口徑未拆分；AI 佔收入比重、churn 與成本未核	7 天內用 5 篇既有貼文測它產出的分身影片與貼文是否符合品牌語氣，不購買	https://trustmrr.com/startup/followr.md	followr|2026-12
+2026-12-16 06:12	Vidgenie.ai（反例；vidgenie.ai；創辦人 Sourav Bhar）	訂閱制 SaaS（AI 影片生成）	美國（US；TrustMRR 登記 US；2024-07-17 成立）	為企業與創作者生成社群用 AI 影片；Free、Starter US$29／月、Creator US$59／月、Pro US$99／月	企業與創作者；買「不用剪輯技巧也能在幾分鐘內做出社群影片」	TrustMRR 以 Stripe API 驗證：近 30 天 US$3,031（-32.5%）；MRR US$4,232（近 30 天 -16.4%）；88 個有效訂閱；近 3 個月 US$13,024；近 12 個月 US$150,348；累計 US$604,201；月收 2026-01 高峰 US$21,903 → 04 US$17,388 → 08 US$5,947 → 11 US$3,360，12 月前 14 天 US$1,377；自填獲利 50%	2026-01 至 2026-12；2026-12-14 20:28 UTC 同步	A｜TrustMRR 串 Stripe API	月收自 1 月高點連跌近九成但未證明停業；MRR 與近 30 天現金走勢不一致；churn、成本與獲客未核	7 天內用 3 段自備腳本比較它輸出影片與現成工具的可用率與重生成成本，不購買	https://trustmrr.com/startup/vidgenie-ai.md	vidgenie-ai|2026-12
+2026-12-16 06:12	Solo Content Studio（solocontent.studio；創辦人 Jason Zook）	訂閱制 SaaS（AI 內容代寫）	美國（US；TrustMRR 登記 US；2026-04-20 成立）	主打保留教練個人語氣的 AI 寫作 App，批次產出內容；7 天試用，Standard US$99／月、Pro US$199／月	個人或小型教練事業；買「不用請團隊也能維持穩定內容量」	TrustMRR 以 Stripe API 驗證：近 30 天 US$3,080（-15.3%）；MRR US$3,045（近 30 天 -15.5%）；55 個有效訂閱；近 3 個月 US$10,037；近 12 個月 US$33,089；累計 US$33,089；月收 2026-04 US$3,540 → 05 高峰 US$8,971 → 06 US$595 → 08 US$5,323 → 11 US$3,604，12 月前 15 天 US$1,344	2026-04 至 2026-12；2026-12-15 16:33 UTC 同步	A｜TrustMRR 串 Stripe API	高單價訂閱、樣本僅 55 訂閱；月收波動大且年底回落；churn、成本與獲客未核	7 天內用一週教練貼文測它的產出是否保留口語風格與事實正確，不購買	https://trustmrr.com/startup/solo-content-studio.md	solo-content-studio|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW 5／CN 19／HK 96／SG 96／JP 25／KR 12／IN 96／TH 26／VN 58／ID 72／MY 51／PH 30／BD 68／PK 96／AE 96／SA 4／TR 96／IL 17／NP 32／LK 22／UZ 19／KZ 4／GE 7／AZ 14／AM 17 與 `/recent` 50 支新掛牌逐筆比對去重；繁中、36氪、小報童與 V2EX 搜尋仍無新增可驗證付款的台灣或大陸 AI 產品。
+- 台灣 0 筆：TrustMRR TW 仍同 5 家（bestskytools、halal-formosa、lineart-ink、renmory、sweetee），均已收或排除；繁中搜尋只查到數產署使用率調查與訂閱比較文。
+- 大陸 0 筆：CN 19 支仍為已收或前輪排除；36氪 12-12 文章為個人 AI 支出大盤，小報童專欄為內容付費而非 AI 產品。
+- 其他亞洲 2 筆（IN 2，含 1 反例）：FormNX 為正例（近 30 天 US$1,226、MRR US$942、64 訂閱、累計 US$18,375）；Sheeter.ai 為反例（月收自 2026-01 US$123 降至 11 月 US$64.67、12 月前 14 天 US$28.84，累計 US$17,269）。歐美對照 3 筆（US 3，含 1 反例）：Followr、Solo Content Studio 為正例，Vidgenie.ai 為自 1 月 US$21,903 滑落到 11 月 US$3,360 的反例。
+- 去重：formnx、sheeter-ai、followr、vidgenie-ai、solo-content-studio 在檔內均無 TSV 舊列；SheetAI.app（IN，前輪排除）、Looktara、Speechactors、Veo3 Gen、Pika.style（YC 支持且 AI 佔比不明）維持排除或待核，不重收；Flyrouter、Miria AI 等 recent 新掛牌已収。
+- 待核（查到但未入庫）：private-enterprise-77、private-venture-99、confidential-startup-82 等高流水挂牌為匿名且無產品描述，AI 與付款歸因不明；Pika.style（IN，累計 US$141,403、近 3 個月 US$0，但為 YC 支持且 AI 佔比不明）；Hasantavision SmartBlur（ID，30 天 US$421、7 訂閱）金額小。
+- 方法面：FormNX 與 Sheeter.ai 都賣「把表格工作變成一句話」：前者把 AI 表單生成包進免費表單工具，靠 64 訂閱與 SEO 撐出 US$942 MRR；後者用 US$69.99 終身買斷累積 US$17,269，但沒有訂閱續留，月收逐年走低。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；FormNX 與 Followr 的 AI 佔收入比重未拆分；Sheeter.ai 與 Vidgenie.ai 未證明停業；Followr 的 30 天現金大增與 MRR 下滑方向相反；Solo Content Studio 上線僅 8 個月且月收波動大。台灣與大陸本輪仍 0 筆。
