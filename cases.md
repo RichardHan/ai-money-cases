@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-15 11:05（台北；第 64 輪）
+最後更新：2026-12-15 21:32（台北；第 65 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1367,3 +1367,22 @@
 2026-12-15 11:05	Demokaze（反例）	產品導覽影片	瑞典	以產品網址生成 MP4 導覽影片（產品自述）。	希望省下錄製產品導覽時間的軟體團隊。	2026-04 實收 US$19（也是累計）；近 6 個月和近 30 天均 US$0；MRR US$0、0 個有效訂閱。	2026-04 至 2026-12；12-14 21:47 UTC 同步	A｜TrustMRR 串 Stripe API	歷史付款已逾三個月，金流同步仍新；未證明已關站、下滑原因、成本或淨利。	7 天內用自己的假產品頁做一段 60 秒導覽，記錄自動成稿後還需多少重錄時間。	https://trustmrr.com/startup/demokaze.md	demokaze|2026-04~2026-12
 2026-12-15 11:05	Bertha AI（反例）	AI 寫作工具	未核	替網站內容工作者提供 AI 寫作輔助，曾有瀏覽器擴充。	曾有付費訂戶購買寫作輔助服務。	公司公告關閉時稱有 13 位付費客戶、預告按比例退款；未公布金額、MRR 或退款入帳。	公告未標日期；2026-12 查閱，非關閉日	B｜公司共同創辦人公告	關閉日與地域未核；退款安排不等於已退款；成本及利潤未核。	7 天內用合成文章和範本測工具停用後可否匯出及讀回，不上傳私人內容。	https://bertha.ai/about-us/	bertha-ai|2026-12
 ```
+
+## 第 65 輪（2026-12-15）
+
+```tsv
+2026-12-15 21:32	Flyrouter（flyrouter.ai；創辦人 Ray）	用量計費 API 路由＋桌面 App（OpenAI 相容，整合多家 AI 模型）	香港（HK；TrustMRR 登記 HK；2025-06-28 成立，單人起家）	一個 OpenAI 相容的 API key 與桌面 App，把請求路由到各家 AI 模型，統一帳單與用量追蹤；模型單價依輸入／輸出／快取計、宣稱最高比官方便宜 90%，無訂閱、點數不過期	AI 開發者、agent 建構者與 Claude Code／Codex 使用者；買「不用管各家 API 金鑰與計費，一個入口拿到較低單價」	TrustMRR 以 Stripe API 驗證：近 30 天 US$7,817；近 3 個月 US$13,554；累計 US$13,567；近 30 天成長 0.0%；MRR US$1、有效訂閱 1（用量制，訂閱數不代表客戶數）；自填近 30 天 552 萬次請求	2026-12-15 12:50 UTC 同步（月收 10 月 US$711 → 11 月 US$7,984 → 12 月前 15 天 US$4,859）	A｜TrustMRR 串 Stripe API	用量制讓 MRR 與訂閱數幾乎無意義，不能拿 US$1 MRR 推論規模；552 萬請求是自填非付款資料；模型轉售毛利、成本、客戶數與留存未核	7 天內用同一組 10 個提示跑 Flyrouter 與官方 API，記錄實際帳單、延遲與失敗率，驗證「便宜 90%」是真的還是靠促銷	https://trustmrr.com/startup/flyrouter.md	flyrouter|2026-12
+2026-12-15 21:32	Yume AI（App Store id6502190809；創辦人未列）	iOS App 週訂閱（AI 文字生成圖像）	土耳其（TR；TrustMRR 登記 TR）	輸入文字提示生成插畫／視覺圖像，免費試用 3 天後每週自動續訂；iOS App Store 上架	想快速做社群圖或插畫的消費者與學生；買「不用學設計，打字就有圖」	TrustMRR 以 RevenueCat API 驗證：近 30 天 US$2,927；MRR US$254（近 30 天 -48.0%）；有效訂閱 10；累計 US$7,398；月收 8 月 US$194 → 9 月 US$597 → 10 月 US$1,621 → 11 月 US$2,878 → 12 月前 15 天 US$1,431	2026-12-15 10:32 UTC 同步	A｜TrustMRR 串 RevenueCat	週訂閱高流動：30 天實收 US$2,927 但期末 MRR 僅 US$254、10 訂閱，表示多為短期試用後流失；週費金額未在公開頁列；團隊、獲客成本與利潤未核	7 天內用 10 個繁體中文提示實測出圖可用率與浮水印，再拿每週定價對照土耳其市場付費意願	https://trustmrr.com/startup/yume-ai.md	yume-ai|2026-12
+2026-12-15 21:32	Posterly（poster.ly；創辦人 Alex）	訂閱制 SaaS（AI 社群排程與內容生成）	阿聯（AE；TrustMRR 登記 AE；2025-09-14 成立）	在同一個日曆用品牌語氣產生貼文並排程到 18 個平台，提供 API 與 MCP 接入；Starter US$7／月、Pro US$15／月、Power User US$25／月、Agency US$49／月	個人創作者、小型團隊與代理商；買「不用在六個平台切換，AI 寫完直接排程」	TrustMRR 以 Stripe API 驗證：近 30 天 US$1,297；MRR US$985（近 30 天 +14.4%）；有效訂閱 66；近 3 個月 US$3,279；累計 US$6,431；月收 1 月 US$15 → 8 月 US$1,267 → 11 月 US$1,478 → 12 月前 15 天 US$694	2026-12-15 08:08 UTC 同步	A｜TrustMRR 串 Stripe API	金額屬整個產品，無法拆 AI 生成與純排程收入；均客單 US$15／月符合 Pro 檔；churn、成本與利潤未核	7 天內用同一週內容測在 3 個平台排程，對照人工切換時間與 AI 草稿採納率	https://trustmrr.com/startup/posterly-ai-powered-social-media-scheduling.md	posterly|2026-12
+2026-12-15 21:32	Lautus.ai（lautus.ai；創辦人 Ethan Business）	訂閱制 SaaS（長影片轉直式短影音）	阿聯（AE；TrustMRR 登記 AE；2026-10-25 成立）	上傳長影片或從雲端硬碟匯入，自動找亮點、裁成直式、上字幕、清音訊，輸出可發 TikTok／Reels／Shorts／LinkedIn 的短片；Starter US$49／月（50 支，現折 US$39.20）、Pro US$199／月（250 支）、Scale US$499／月（750 支）	創作者、Podcast 主持人、講師與小型媒體團隊；買「不用剪片，把長片自動拆成可發的短影音」	TrustMRR 以 Stripe API 驗證：近 30 天 US$1,018；MRR US$1,378（近 30 天 +97.7%）；有效訂閱 9；累計 US$1,576；月收 11 月 US$1,098 → 12 月前 15 天 US$478	2026-12-15 12:18 UTC 同步	A｜TrustMRR 串 Stripe API	成立僅約 2 個月、仍在 private beta，樣本太小；近 30 天實收 US$1,018 但 MRR US$1,378 代表含預付／年繳或期末新訂；留存、成本與交付品質未核	7 天內拿一段 20 分鐘自錄影片，記錄自動切出的片段有幾支可直接發、要重剪幾支	https://trustmrr.com/startup/lautus-ai.md	lautus-ai|2026-12
+2026-12-15 21:32	Chatrevia（反例；chatrevia.com；創辦人 Bilal Haider）	訂閱制 SaaS（AI 客服對話與下一步建議）	阿聯（AE；TrustMRR 登記 AE；2024-03-23 成立）	AI 依企業資料回覆客戶對話並給下一步建議，主打客服與電商團隊	想用 AI 分擔客服的企業；曾有付費訂戶按月訂閱	TrustMRR 以 Stripe API 驗證：近 30 天 US$838；MRR US$0、有效訂閱 0；累計 US$5,008；月收 2026-09 US$266 → 10 月 US$1,101 → 11 月 US$1,080 → 12 月前 15 天 US$133，最後一筆付款 12-08	2026-12-15 11:38 UTC 同步	A｜TrustMRR 串 Stripe API	下滑原因、是否停售或關站未核；金流仍同步且 12 月前 15 天仍有 US$133，不等於已關閉；成本與利潤未核	7 天內用 20 則假客服對話對照 AI 回覆，檢查能不能省下多少人工回覆，再評估為何訂閱會歸零	https://trustmrr.com/startup/chatrevia.md	chatrevia|2026-12
+```
+
+- 本輪掃描：TrustMRR 21 個國別頁（TW 5／CN 19／HK 96／SG 96／JP 25／KR 12／IN 96／TH 26／VN 58／ID 72／MY 51／PH 30／BD 68／PK 96／AE 96／SA 4／TR 96／IL 17／NP 32／LK 22／UZ 19）共 1,036 個 slug，比對既有 299 筆後先抓 77 份 `.md`，再依國別頁卡片金額排序補抓 38 支高金額或 AI 類候選；另掃 SoloBiz 12-14～12-15 新故事（熠輝 Yihui／Skillry 已於第六輪收錄）、36氪 11～12 月 AI 頻道、嘖嘖 11～12 月成功案與繁中搜尋。
+- 台灣 0 筆（連續第 26 輪）：TrustMRR TW 仍同 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa，均已收或排除）；嘖嘖 11～12 月 AI 新案仍為硬體或大廠（人因 SAYU AI 錄音秘書、Loona、AeroSight 眼鏡、PHILIPS AI 小智囊、meekee、KoKonna 均已收或排除）；繁中搜尋只回到 AI 工具使用率調查與訂閱比較文，無新付款後台。
+- 大陸 0 筆：TrustMRR CN 19 支仍為已收（Skillry 本輪同步累計 US$34,001、近 30 天 US$14,150、MRR 等高於第六輪但同產品不重收；GeFei 三站已收）或金額過小（HuntifyAI 目錄站 US$1,300／30 天、MRR 0）；SoloBiz 12-15 熠輝 Yihui 故事與 Skillry 同一產品，僅提供信任受眾與月循環收入下滑的補充背景；36氪 11～12 月仍以騰訊 WorkBuddy、Character.AI 破產、AI 六小龍 ARR 等公司口徑為主（D 級或非個人可複製）。
+- 其他亞洲 5 筆（HK 1、TR 1、AE 3；含 1 反例）：Flyrouter（HK，30 天 US$7,817、累計 US$13,567、用量制 MRR US$1）、Yume AI（TR，US$2,927、MRR US$254、10 訂閱）、Posterly（AE，US$1,297、MRR US$985、66 訂閱）、Lautus.ai（AE，US$1,018、MRR US$1,378、9 訂閱）、Chatrevia（AE 反例，10 月 US$1,101 → 12 月前 15 天 US$133、MRR 與有效訂閱歸零）。歐美對照 0 筆（本輪名額由其他亞洲占滿）。
+- 去重：flyrouter、yume-ai、posterly、lautus-ai、chatrevia 在檔內均無 TSV 舊列；jewelryai（IN，Dodo，US$6,523）已於前輪以「AI 創意代理商、收入是服務費不是產品」排除，同口徑不重收；MailCheap／Hairdoo／Artkit／billionverify／FileOctopus／Larpr／japanese-education-app 非 AI 或已排除；Skillry 已於第六輪收錄，僅新增 12-15 同步數據不重收。
+- 待核（查到但未入庫）：tinyScale AI（AE，近 30 天 US$4,499、MRR US$4,499，但僅 2 個有效訂閱、30 天入帳為整數月費，產品描述仍只有「We shrink the elephant in the room」，未見明確生成式 AI 功能）；CYNCO（MY，US$1,569／30 天，記帳自動化，AI 佔比不明）；Hana AI（IN，US$485／30 天、累計 US$9,600，金額過小）；李飛飛／其他 AI 陪伴公司口徑（媒體報導、無個人後台）；微信／小紅書匿名虛擬資料店（只有自述，未見支付後台）。
+- 方法面：本輪 4 筆正向案例都在賣「別人的算力或內容再加工」——Flyrouter 轉售模型路由、Posterly 把 AI 草稿接進排程、Yume 把生圖包成週訂閱、Lautus 把長片自動拆短；反例 Chatrevia 則是 B2B 客服 AI，靠月訂閱但 12 月幾乎歸零，顯示「AI 客服」若沒有綁進客戶流程，續訂最脆弱。
+- 風險面：五筆皆 TrustMRR 單一平台口徑，無 churn、留存與獲客成本；Yume 為週訂閱高流失、Lautus 上線僅 2 個月、Flyrouter 為用量制無訂閱基礎；Chatrevia 已歸零不宜當模板。台灣與大陸本輪仍 0 筆，所有金額與結論僅代表其他亞洲抽樣。
