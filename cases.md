@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 22:05（台北；第 80 輪）
+最後更新：2026-12-16 23:00（台北；第 81 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1651,3 +1651,12 @@
 - 去重：walletgpt、teleexpense-tracker、vidpilot、axis、pingpolls 在 cases.md 均無舊列或舊提及；其餘亞洲 AI 名單多為既收、已排除或金額過小（如 HK ImgEditor AI 累計 US$394、AIFlowMusic US$257，VN GPT Breeze／WhisperBuddy 的 LemonSqueezy 同步停在 2026-05／06 已過時 >3 個月，TR QuickStaging 僅累計 US$446 且 0 有效訂閱）。
 - 方法面：把重複性高的個人工作流（語音記帳、Telegram 收據記帳、YouTube 字幕摘要配音、自架 AI 代理）包成低價訂閱或內購，由單人／小團隊以支付平台 API 驗證收入；反例 PingPolls 顯示 AI 表單若沒有持續獲客，單月收入後可長期歸零。
 - 風險面：五筆均為 TrustMRR 單一平台自填國別／團隊並以支付 API 驗證，無 churn、退款與模型成本；WalletGPT 僅 20 訂閱、TeleExpense 近 30 天 −62.6%、VidPilot 僅 4 訂閱、Axis 上線 4 個月且單月波動大、PingPolls 為反例（2026-01 後無新收入）；TrustMRR 頁面與 `.md` 以 r.jina.ai 讀取，資料時區為頁面標示 UTC。
+
+## 第 81 輪（2026-12-16）
+
+```tsv
+2026-12-16 23:00	AutoSubtitles	影音字幕	英國	AI 轉錄影音並輸出可編輯字幕；可燒錄 MP4 或匯出 SRT／VTT	創作者、教學與行銷團隊為長片及可交付字幕檔付費	近30天區間 US$2,718（另一快照 US$2,727）；累計 US$24,037；MRR US$2,876；374 個有效訂閱	2026-12-16 09:58 UTC	A｜TrustMRR Stripe 連線	兩個近30天欄數字不同，不混算；全站收入，團隊、人均成本及毛利未核	7 天內拿自錄的 60 秒中英短片測試字幕與時間軸，記錄人手修正時間，不需付費	https://trustmrr.com/startup/autosubtitles.md	autosubtitles|2026-12
+2026-12-16 23:00	Recommended	AI 搜尋曝光觀測	美國	以固定問題重跑 AI 搜尋，整理商家有沒有被答案提到	當地商家為追蹤自身與競品在 AI 回答的能見度付費	近30天 US$78（+59.2%）；累計 US$176；MRR US$99；1 個有效訂閱	2026-12-16 11:28 UTC	A｜TrustMRR Stripe 連線	同期 MRR 下滑 50% 不等於實收下滑；團隊、毛利、客戶成交變化未核	7 天內對虛構或公開品牌的 10 道問題在兩個引擎固定重跑三天，量化提及率波動	https://trustmrr.com/startup/recommended.md	recommended|2026-12
+2026-12-16 23:00	DecorlyAI（反例）	室內設計圖生成	美國	依房間照片與風格生成重新布置的預覽	住戶為購買家具或改造前比較風格付費	完整月：9 月 US$42.88、10 月 US$14.99、11 月 US$3.94；近30天 US$0.99（-91%）；累計 US$1,815；MRR US$0；0 有效訂閱	2026-09~2026-11；快照 2026-12-16 11:31 UTC	A｜TrustMRR Stripe 連線	收入下滑，未核是否關閉、付款品項及成本；不採平台顯示的利潤率	7 天內用三張自有或合成室內圖核對門窗、尺度與可實現性，不發佈或購買家具	https://trustmrr.com/startup/decorlyai.md	decorlyai|2026-09~2026-11
+2026-12-16 23:00	AI PDF STUDIO（反例）	AI PDF 草擬與改寫	比利時	從提示或版型產出、改寫可交付 PDF	需要標準化文件的個人或小型作業團隊為格式化交付付費	完整月：9 月 US$286、10 月 US$247、11 月 US$195；近30天 US$195；累計 US$3,529；MRR US$199；16 個有效訂閱	2026-09~2026-11；快照 2026-12-16 11:32 UTC	A｜TrustMRR Stripe 連線	三個完整月連降，但仍有有效訂閱；未核團隊規模、成本與利潤，不拿未完月比較	7 天內用三份合成請款文件比較任意文字改寫與可覆核欄位輸出，記錄更正時間	https://trustmrr.com/startup/ai-pdf-studio.md	ai-pdf-studio|2026-09~2026-11
+```
