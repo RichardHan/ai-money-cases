@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 23:00（台北；第 81 輪）
+最後更新：2026-12-17 00:20（台北；第 82 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1660,3 +1660,21 @@
 2026-12-16 23:00	DecorlyAI（反例）	室內設計圖生成	美國	依房間照片與風格生成重新布置的預覽	住戶為購買家具或改造前比較風格付費	完整月：9 月 US$42.88、10 月 US$14.99、11 月 US$3.94；近30天 US$0.99（-91%）；累計 US$1,815；MRR US$0；0 有效訂閱	2026-09~2026-11；快照 2026-12-16 11:31 UTC	A｜TrustMRR Stripe 連線	收入下滑，未核是否關閉、付款品項及成本；不採平台顯示的利潤率	7 天內用三張自有或合成室內圖核對門窗、尺度與可實現性，不發佈或購買家具	https://trustmrr.com/startup/decorlyai.md	decorlyai|2026-09~2026-11
 2026-12-16 23:00	AI PDF STUDIO（反例）	AI PDF 草擬與改寫	比利時	從提示或版型產出、改寫可交付 PDF	需要標準化文件的個人或小型作業團隊為格式化交付付費	完整月：9 月 US$286、10 月 US$247、11 月 US$195；近30天 US$195；累計 US$3,529；MRR US$199；16 個有效訂閱	2026-09~2026-11；快照 2026-12-16 11:32 UTC	A｜TrustMRR Stripe 連線	三個完整月連降，但仍有有效訂閱；未核團隊規模、成本與利潤，不拿未完月比較	7 天內用三份合成請款文件比較任意文字改寫與可覆核欄位輸出，記錄更正時間	https://trustmrr.com/startup/ai-pdf-studio.md	ai-pdf-studio|2026-09~2026-11
 ```
+
+## 第 82 輪（2026-12-17）
+
+```tsv
+2026-12-17 00:20	Monveo（monveo.app；App Store id6769458156；創辦人 Shobrun Bagastio／shobrunjb）	iOS／Android App 訂閱（語音與收據記帳＋AI 財務助理）	印尼（ID；TrustMRR 國別欄；2026-08-17 成立）	隱私優先記帳 App：用語音、拍收據或分享截圖記收支，整理預算與儲蓄目標；可選 AI 助理回答消費問題，官網稱可用自己的 AI 助理經 MCP 連接；不需連銀行或登入網銀	想快速記帳、不想手動輸入或連網銀的個人（官網稱 36k+ 使用者；頁面估 20,000）；買「講一句話或拍一張收據就能整理收支」	TrustMRR 以 RevenueCat API 驗證（2026-12-16 12:12 UTC 同步）：累計 US$2,384；MRR US$388（30 天 +32.4%）；314 個有效訂閱；近 30 天 US$836（較前 30 天 −5.4%）；近 3 個月 US$2,062；近 6 個月 US$2,384	2026-12-16 12:12 UTC	A｜TrustMRR 串 RevenueCat	上線約 4 個月；官網稱語音與收據功能部分用裝置端 Apple 技術、AI 助理為選用；TrustMRR 分類為 Fintech／Productivity 非 AI；未核 churn、退款、模型成本與收入是否全為訂閱	7 天內用 20 筆自編的語音與收據紀錄測試分類與 AI 助理回答正確率，先不購買	https://trustmrr.com/startup/monveo.md	monveo|2026-12
+2026-12-17 00:20	Stealth Company（TrustMRR 代號 skillora-ai；產品名與網域未公開；創辦人 Malay／softwaredev01）	SaaS 訂閱（AI 面試官／自動化候選人篩選）	印度（IN；TrustMRR 國別欄；2024-03-24 成立）	AI 面試官做自動化候選人篩選與招募初篩；頁面列價 US$8、15、20、40／月與 US$80、270、340 方案；Lemon Squeezy 收款	需要大量初篩候選人的招募團隊與 HR；買「不用先人工面完所有應徵者，先由 AI 篩選」	TrustMRR 以 Lemon Squeezy API 驗證（2026-12-16 15:41 UTC 同步）：累計 US$12,979；MRR US$211（30 天 −11.7%）；11 個有效訂閱；近 30 天 US$529（較前 30 天 −11.3%）；近 3 個月 US$2,204；近 6 個月 US$3,788；近 12 個月 US$7,052	2026-12-16 15:41 UTC	A｜TrustMRR 串 Lemon Squeezy	匿名 Stealth listing，產品名、網域與實際交付未公開；頁面估使用者數 0 與 11 訂閱口徑不一致；近 30 天與 MRR 均下滑；無 churn、退款、成本	7 天內用 5 份虛構履歷＋1 份職缺說明測篩選理由是否可覆核；產品未公開，先以公開替代工具或直接洽談試用	https://trustmrr.com/startup/skillora-ai.md	skillora-ai|2026-12
+2026-12-17 00:20	Yovid（yovid.ai；TrustMRR）	SaaS 訂閱＋點數包（多模型 AI 影片／圖像工作室）	香港（HK；TrustMRR 國別欄；2026-10-18 成立）	在單一工作室用 Seedance 2.5、Kling 4.0、Veo 3.1 等多模型做文字／圖片／參考轉影片與圖像生成，部分模型支援聲音；免費點數起用，付費方案與一次性點數包	想快速做短影音與商品／社群內容的創作者與行銷人員；買「不用逐個模型平台切換與管理額度」	TrustMRR 以 Stripe API 驗證（2026-12-16 12:00 UTC 同步）：累計 US$594；MRR US$146（30 天 +232.1%）；6 個有效訂閱；近 30 天表格 US$266、快照 US$295（較前 30 天 −1.2%）；近 3 個月 US$594	2026-12-16 12:00 UTC	A｜TrustMRR 串 Stripe	上線約 2 個月、累計僅 US$594；近 30 天表格與快照口徑不同不混算；模型 API 成本未核、無 churn；X 追蹤 0	7 天內用同一段 15 秒商品短片腳本在 Yovid 與其他模型平台各生成一次，比較可用率與實際點數成本	https://trustmrr.com/startup/yovid-ai.md	yovid|2026-12
+2026-12-17 00:20	ChatTempMail（chat-tempmail.com；創辦人 Selenium39／yuxing39）	SaaS 免費增值（AI 臨時信箱與郵件助理）	香港（HK；TrustMRR 國別欄；2025-04-25 成立）	提供拋棄式臨時信箱收驗證碼，並加 AI 摘要、即時翻譯、依郵件內容問答與郵件管理；免費公開網域信箱，付費解鎖永久地址與寄出郵件	注重隱私、要大量註冊或隔離垃圾信的個人（頁面估 1,000 使用者）；買「臨時信箱之外，還能把收到的信摘要、翻譯與問答」	TrustMRR 以 Stripe API 驗證（2026-12-16 16:05 UTC 同步）：累計 US$950；MRR US$0；0 個有效訂閱；近 30 天 US$231（較前 30 天 +17.4%）；近 3 個月 US$613；近 6 個月 US$934；近 12 個月 US$950；近 30 天流量約 2,057 訪客、Google 搜尋曝光 27,409	2026-12-16 16:05 UTC	A｜TrustMRR 串 Stripe	累計僅 US$950、MRR 與有效訂閱均 0（收入可能為一次性方案，未核明細）；AI 處理是加值功能、主需求是臨時信箱；未核 churn、廣告與模型成本	7 天內用 3 封自編的中英混雜測試信測 AI 摘要與翻譯，檢查是否會上傳敏感內容再決定是否付費	https://trustmrr.com/startup/chattempmail.md	chattempmail|2026-12
+2026-12-17 00:20	Phở Chat（反例；pho.chat；創辦人 Tom Tran；1 人）	SaaS 訂閱（AI 醫學文獻研究助理）／反例	越南（VN；TrustMRR 國別欄；2025-10-31 成立；1 人）	面向醫師、藥師與研究者的文獻助理：連 PubMed 查論文、附 DOI 引用、GRADE 證據分級、可畫森林圖與 Kaplan-Meier 等期刊圖，並支援自帶 OpenAI／Anthropic／Gemini 金鑰零加成；免費、Pro US$10／月、Founder Lifetime US$59	需要可追溯引用與期刊級圖表的臨床與研究者；買「不用自己查 PubMed 與怕 AI 編造引用」	TrustMRR 以 Polar API 驗證（2026-12-16 10:57 UTC 同步）：累計 US$430；MRR US$0.42；1 個有效訂閱；近 30 天 US$0（較前 30 天 −100.0%）；近 3 個月 US$100；近 6 個月 US$100；近 12 個月 US$430	2026-12-16 10:57 UTC	A｜TrustMRR 串 Polar（反例）	反例：累計僅 US$430、近 30 天收入歸零、只剩 1 個有效訂閱與 MRR US$0.42；提供自帶 API key 零加成模式可能降低付費誘因；未核是否關閉、成本與團隊規模	7 天內拿 3 篇已知有撤回或年份錯誤的引用文獻測試它能否正確標錯，不需先付費	https://trustmrr.com/startup/pho-chat.md	pho-chat|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 TW／CN／HK／SG／JP／KR／IN／TH／VN／ID／MY／PH／AE／TR／PK／BD／KZ／UZ／SA／IL／NP／LK／KH／QA／KW／EG／AM／AZ 與 `/feed`、嘖嘖、36氪、繁體與簡體搜尋，逐筆對 cases.md 去重。
+- 台灣 0 筆：TrustMRR TW 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa）仍為已收或排除；嘖嘖 12 月未見新的可驗證付款台灣小團隊 AI 產品，搜尋多回 MindThread（已收）、大廠或硬體集資。
+- 大陸 0 筆：TrustMRR CN 仍為已收（Skillry、哥飛三站、GPTImage.ai）或金額過小／歸零（HuntifyAI 目錄站、StarVeil US$32、ThreadWave US$100 等）；36氪 12 月文章為大廠 ARR／行業報導，未見個別小團隊可驗證付款新案。
+- 其他亞洲 5 筆（HK 2、ID 1、IN 1、VN 1，含 1 反例）：Monveo（ID；RevenueCat A；累計 US$2,384、MRR US$388、314 訂閱、近 30 天 US$836 −5.4%）、Stealth Company／skillora-ai（IN；Lemon Squeezy A；累計 US$12,979、MRR US$211、11 訂閱、近 30 天 US$529 −11.3%）、Yovid（HK；Stripe A；累計 US$594、MRR US$146、6 訂閱、近 30 天 US$266／快照 US$295）、ChatTempMail（HK；Stripe A；累計 US$950、MRR US$0、0 訂閱、近 30 天 US$231 +17.4%）、Phở Chat（VN 反例；Polar A；累計 US$430、MRR US$0.42、1 訂閱、近 30 天 US$0 −100%）。歐美對照 0 筆。
+- 去重：monveo、skillora-ai、yovid、chattempmail、pho-chat 在 cases.md 均無舊列或舊提及；前輪已列待核／排除或已收不重收：SheetAI.app、Hana AI（同步已過時）、PngTuberMaker（待核且官網 thumb-free.com 現顯示 Thumb-Free 縮圖工具，與 TrustMRR 描述不一致）、artkit.cc（非 AI）、SaasPrompter、GoStudio、Veo3 Gen、Pika.style、VirtualJK、CYNCO。
+- 方法面：三筆正例都可見「單人小團隊用低價 AI 助手切入既有日常動作」：記帳改成語音／拍收據、招募初篩改成 AI 面試、內容生成整合多模型；ChatTempMail 則是在免費工具上加 AI 摘要翻譯收費。反例 Phở Chat 顯示高度專業（醫學文獻）的 AI 若提供自帶金鑰零加成，單靠低價訂閱很難維持收入。
+- 風險面：五筆均為 TrustMRR 單一平台自填國別／團隊並以支付 API 驗證，無 churn、退款與模型成本；Monveo 上線 4 個月且 AI 助理僅選用功能、分類非 AI；skillora-ai 為匿名掛牌、產品名與網域未公開且收入連降；Yovid 僅 6 訂閱且近 30 天表格與快照口徑不同；ChatTempMail 0 有效訂閱、MRR 0；Phở Chat 近 30 天歸零且僅 1 訂閱；TrustMRR 頁面與 `.md` 以 r.jina.ai 讀取，資料時區為頁面標示 UTC。
