@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-16 10:20（台北；第 73 輪）
+最後更新：2026-12-16 11:03（台北；第 74 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1529,3 +1529,14 @@
 - 待核（查到但未入庫）：WorkValue（大陸 葉水水；App Store Connect 2 週 100 下載、18 筆內購、12 個有效訂閱，但首月免費、後台收入「資料不足」）；TTS For Free（越南 Thai Nguyen，已有人付費但無金額）；Vibe3D AI（印度，Dodo Payments 2026-06-02 案例 US$20,000／月且獲利，但已 6 個月、實為一次性點數包，列已過時待核）；GoMarble（印度，Starter Story 同頁標題 US$50k／月、頁首 US$150k／月，互相矛盾，3 創辦人＋10 員工）；AudioPen（印度，2026-02 自述 US$15–20k／月，已過時）；The Multiverse AI（新加坡，2025-07 售出、Stripe 累計 US$348,517，歷史出場但已逾一年）；Moniit（台灣，無金額）。
 - 方法面：本輪台灣與亞洲四位都是「把單一工作流壓成一鍵」——VocalLedger 語音記帳、Nutree 拍照算營養、Halo 把 coding agent 狀態放進瀏海、AI Toolbox 替四個 AI 聊天加資料夾與匯出；付費理由都來自降低每天重複操作，而非模型能力。
 - 風險面：VocalLedger 金額小（NT$50,173）且為預購兌換碼；Nutree 平均每訂閱僅 US$2.16、越南本地支付未入 TrustMRR；Halo 兩款 App 共用 Lemon Squeezy 帳戶無法拆分且改 Polar 後未接入；AI Toolbox 九成收入為一次性買斷且已掛售；Echoes 全為創辦人自述無支付 API；台灣與大陸以外的國別資料受 TrustMRR 連線逾時影響，未能重掃國別頁。
+
+## 第 74 輪（2026-12-16）
+
+```tsv
+2026-12-16 11:03	PhotoCV	AI 肖像／按套一次付費	馬爾他	把自拍轉成求職頁面與個人品牌用的職業肖像	求職者或小團隊付費取得可直接使用的照片套組	累計 $31；有效訂閱 0；MRR 未列	2026-12-15 21:01（來源未標時區）	A｜TrustMRR 串 Stripe	來源只標 $；官網以歐元標價，不能由價格推成交件數。一次性付款不看訂閱數；成本與利潤未核。	以合成頭像測三種職業風格，檢查身份一致、背景瑕疵與單組處理時間。	https://trustmrr.com/startup/photocv ; https://photocv.fr/	photocv|2026-12
+2026-12-16 11:03	Klausi	AI 複習工具／App 訂閱	德國	把講義和學習材料轉成主動回想測驗	德語區學生為省去手工出題和整理題卡而訂閱	累計 $292；MRR $21；6 個有效訂閱	2026-12-15 17:48（來源未標時區）	A｜TrustMRR 串 RevenueCat	平台自述 2–5 人；App 自述只在德國、奧地利及瑞士推出；近 30 日金額未核，來源只標 $，未核毛利。	用自編兩份講義各出十題，確認答案能逐題指回原文，再測隔日回想。	https://trustmrr.com/startup/klausi	klausi|2026-12
+2026-12-16 11:03	IsReady.AI	AI 網站可讀性診斷／訂閱	義大利	測試網站內容能否被 AI 擷取，付費版用瀏覽器代理查渲染後內容並提供報告問答	網站管理者付費找出造成頁面讀取不全的技術原因	近 30 日 $20.78；累計 $63.56；MRR $20.45；1 個有效訂閱	2026-12-15 22:32 UTC（近 30 日及當期快照）	A｜TrustMRR 串 Stripe	來源只標 $，不混同官網歐元標價；整體實收不等於單一功能，成本與留存未核。	用自有靜態和 JavaScript 渲染示例各一頁，對照必要欄位是否被讀到。	https://trustmrr.com/startup/isready-ai.md ; https://isready.ai/	isready-ai|2026-12
+2026-12-16 11:03	Citemark	品牌 AI 引用監測／訂閱	未核	定期用同一組買家問題檢查 AI 是否提及產品、競品及引用網頁	SaaS 團隊為追蹤產品在 AI 答案中的相對能見度而訂閱	累計 $19；MRR $19；1 個有效訂閱	2026-12-15 16:51（來源未標時區）	A｜TrustMRR 串 Dodo Payments	平台自述單人；來源只標 $，近 30 日和留存未核；報告不代表搜尋排名或成交。	用自己的公開產品頁和固定十題抽查兩輪，逐筆核對引用連結，先不做外聯。	https://trustmrr.com/startup/citemark ; https://citemark.io/	citemark|2026-12
+2026-12-16 11:03	Sentrive（反例）	AI 行銷助理／訂閱	瑞典	以代理執行小企業的排程行銷工作，串接多種工具	小商家付費換取維持行銷的自動化支援	A：MRR $147、近 30 日 $147、累計 $1,401、3 個有效訂閱；B：創辦人自述 MRR 高峰約 $700	Stripe 2026-12-15 23:36 UTC；歷史高峰日期未核	A｜TrustMRR 串 Stripe；B｜創辦人自述歷史高峰	金額沿用來源 $；較自述高峰下降不等於近月再跌，平台近 30 日營收增長為 0%；仍有訂閱，未關閉。原因及獲利未獨立驗證。	只離線交付一份對固定樣本的內容清單與草稿，驗證人審時間而不是自動發文。	https://trustmrr.com/startup/sentrive ; https://trustmrr.com/startup/sentrive.md	sentrive|2026-12
+2026-12-16 11:03	ResuMax AI（反例）	AI 履歷與求職工具／訂閱	加拿大	用職缺要求對照履歷、改寫重點和練習面試，提供 ATS 相容度檢查	求職者為加速調整履歷和準備面試而付費	累計 $23,241；MRR $530；26 個有效訂閱；平台近 30 日營收增長欄為 −77.0%	2026-12-15 22:00 UTC	A｜TrustMRR 串 Stripe	來源只標 $；近 30 日營收標題 $425 與同期資料表 $376 打架，不選一值，也不把 -77.0% 當 MRR 或獲利降幅。仍有訂閱，未關閉。	用兩份虛構履歷對三個公開職缺測試，逐句核對沒有編造技能、公司或年資。	https://trustmrr.com/startup/resumax-ai ; https://trustmrr.com/startup/resumax-ai.md	resumax-ai|2026-12
+```
