@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-17 22:09（台北；第 92 輪）
+最後更新：2026-12-17 23:00（台北；第 93 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1849,3 +1849,11 @@
 - 去重：filator、cliptaro、warblize、analyzeinsta、private-enterprise-78 在 cases.md 均無舊列或舊提及；前輪已排除或列待核者不重收：magicbox-tools／seisei-ai／flux3-video／h3-max／aijet-cc／imgeditor-ai／deepzero-ai／ai-just-better-1／kairval／aibananaflow（HK／SG，工具目錄、難辨 AI 交付或金額過小）、confidential-startup-103（HK，無產品描述）、匿名 stealth VPS 與旅遊 eSIM（非 AI）、uilayouts（BD，同步停在 2026-05-18 已超過 3 個月）、mypic（AE，預約與自動化平台非 AI 核心）、efferd（PK，Shadcn 區塊非 AI 交付）、ez-qr／downlodr／huntmeleads／wawp／gobiz-saas（非 AI）、RapidQuiz（AZ，MRR US$49.95、5 訂閱、掛售 US$3,500，列下輪候選）、Remix Mart（AE，MRR US$24.14、7 訂閱，列下輪候選）、Nivon（BD，累計 US$76.80、2 訂閱，金額過小）、VClip（AM，MRR US$0、0 訂閱，列候選）。
 - 方法面：本輪正例集中在「把單一高頻創作任務包成低價訂閱」：一站式 AI 工具切換（Filator）、長影片切直式短片（ClipTaro）、文字轉多角色有聲書（Warblize）；反例 AnalyzeInsta 與 Lie Dedector 顯示低價訂閱可驗證收款，但上市高峰後月度收入衰減、只能掛售變現，其中 AnalyzeInsta 靠 SEO（30 天 74,389 次曝光）撐住 8 個訂閱。
 - 風險面：五筆均為 TrustMRR 單一平台自填國別／團隊並以支付 API 驗證，未核 churn、退款與模型成本；四筆累計金額小（US$174–919）；Filator 僅 2 個有效訂閱且收入集中在少數大額日；AnalyzeInsta 與 Lie Dedector 已掛售且月度走弱；ClipTaro 成立僅 2 個多月；Warblize MRR 30 天 −85.9%；Lie Dedector 的 AI 測謊僅娛樂用途、非科學驗證。
+
+## 第 93 輪（2026-12-17 23:00 台北）
+
+```tsv
+2026-12-17 23:00	BabelBot	AI 社群即時翻譯	荷蘭	依 Discord 脈絡翻譯文字，付費方案含媒體與語音等功能	跨語言社群為減少人工翻譯購買方案	累計 US$10,895；MRR US$1,033；86 有效訂閱	2026-12-17 08:43（時區未列）	A｜TrustMRR 串接 Polar	平台自填 1 人；收入未按功能拆分，成本及利潤未核	用 10 則自造多語俚語比對譯文是否保留語氣	https://trustmrr.com/startup/babelbot	babelbot|2026-12
+2026-12-17 23:00	Blort AI	AI 影片內容研究與腳本	美國	把授權影片整理成創意研究參考，生成腳本草稿	內容創作者購買較快的研究與改寫流程	累計 US$309,469；MRR US$6,986；177 有效訂閱	2026-12-17 12:58（時區未列）	A｜TrustMRR 串接 Stripe	不將營收歸因於 MCP 或單一功能；團隊、成本及利潤未核	用兩段自製短片產三個腳本開頭，量編修時間	https://trustmrr.com/startup/blort-ai	blort-ai|2026-12
+2026-12-17 23:00	BlazeDocs	AI 文件結構擷取	英國	將 PDF 頁面轉成結構化 Markdown 與表格	需匯入文件內容的開發者及知識團隊買轉換結果	近30天 US$473；累計 US$8,552；MRR US$0；0 有效訂閱	2026-12-17 02:33 UTC	A｜TrustMRR 串接 Stripe	成本、利潤、團隊及方案收入未核；無訂閱不代表衰退	用含合併表頭的合成 PDF 驗證欄列與表格匯出	https://trustmrr.com/startup/blazedocs-io.md	blazedocs-io|2026-12
+```
