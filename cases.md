@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-17 10:30（台北；第 85 輪）
+最後更新：2026-12-17 11:04（台北；第 86 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1732,3 +1732,12 @@
 - 去重：checkform-gymnastics、trade-hunterr、open-claw-hq、motionvideo、landkit 在 cases.md 均無舊列或舊提及；Open Claw HQ、Trade Hunterr、Landkit 前輪僅列下輪候選未入庫，本輪以 2026-12 新證據補收；CheckForm Gymnastics 首次入庫。已排除或待核不重收：NOMZ Studios（核心訊號處理、AI 引擎需自帶金鑰，未見明確生成式 AI 交付）、SeiSei AI／FLUX3 video／H3 Max（金額過小）、tinyScale AI（產品描述不清）、Hana AI／Orchly.ai（同步停在 8 月已過時）、Supamaus／GoStudio（同步已過時）、zocialcomment（非生成式 AI）、bytemail／Digital Natives DownConvert／LaunchPact（非 AI 或非 AI 交付）。
 - 方法面：本輪正例都是「把 AI 放進明確判讀或部署工作流」：體操影片動作評分、股票圖表判讀、託管 OpenClaw 代理、程式化動態影片技能包、GEO 能見度行銷；CheckForm 以 1 人 App 做到 189 訂閱、MRR 近 US$1,400；反例 Trade Hunterr 顯示同類 AI 圖表 App 從單月 US$2,228 跌到 US$467，仍有 82 訂閱但獲客難以持續。
 - 風險面：五筆均為 TrustMRR 單一平台自填國別／團隊並以支付 API 驗證，無 churn、退款與模型成本；CheckForm 掛牌出售且收入含多個 App 平台但不計姊妹 App；Trade Hunterr 與 Landkit 月收走勢下滑且近 30 天表格與快照口徑不同；Open Claw HQ 僅 5 訂閱、12 月無入帳；MotionVideo 為匿名掛牌、上線 2 個月、名稱網域未公開；TrustMRR 頁面以 `.md` 直接讀取，資料時區為頁面標示 UTC。
+
+## 第 86 輪｜2026-12-17 11:04（台灣；Mia 11:00 批次）
+
+```tsv
+2026-12-17 11:04	CaptureFlow	AI 內容再製 SaaS	波蘭	將語音、影片、檔案轉成多平台貼文草稿	創作者付費省去逐渠道重寫	近30天 US$5,865；累計 US$34,298；MRR US$4,868；7 有效訂閱	2026-12-16 20:55 UTC	A｜TrustMRR 串接 Stripe	單人為平台自填；成本與利潤未核；11/20 收入是日總額	用一段合成講稿產三種貼文，核時間、事實保留與重寫量	https://trustmrr.com/startup/captureflow.md	captureflow|2026-12
+2026-12-17 11:04	Rewebly	網站改版與 HTML 匯出	加拿大	由 URL 生成新版頁面，先預覽再付費匯出 HTML	站長為可部署的改版檔支付	近30天 US$250；近7天 US$49.99；累計 US$4,863；0 有效訂閱	2026-12-16 21:35 UTC	A｜TrustMRR 串接 Stripe	團隊人數、利潤未核；未把單日金額當單筆付款	用自有測試頁比對手機版、無障礙與匯出可部署性	https://trustmrr.com/startup/rewebly.md	rewebly|2026-12
+2026-12-17 11:04	Scan Receipt	AI 收據擷取 App	未核	將收據圖片擷取成結構化品項與表格	使用者付費減少記帳的手工輸入	近30天 US$92.95；累計 US$1,165；MRR US$91.36；13 有效訂閱	2026-12-17 02:42 UTC	A｜TrustMRR 串接 RevenueCat	地區、團隊與利潤未核；不以商店地區推斷團隊地區	用三張合成收據比對品項、稅額與表格匯出	https://trustmrr.com/startup/scan-receipt.md	scan-receipt|2026-12
+2026-12-17 11:04	LockIn（反例）	AI 專注阻擋工具	比利時	透過付費 MCP 讓助理調用專注與阻擋設定	個人付費減少分心與切換工具	近30天 US$2.99（較前期 −96.7%）；累計 US$343；MRR US$5.49；2 有效訂閱	2026-12-16 22:20 UTC	A｜TrustMRR 串接 Stripe	收入下滑但仍營運；MRR 另為 +9.8%，成本與付費歸因未核	用合成專注規則對比手動計時器，驗證暫停與復原	https://trustmrr.com/startup/lockin.md	lockin|2026-12
+```
