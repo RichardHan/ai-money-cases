@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-18 10:08（台北；第 99 輪）
+最後更新：2026-12-18 11:00（台北；第 100 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1967,3 +1967,12 @@
 - 去重：bizpeel、layersplit、buildpress、bulk-gemini-watermark-remover-for-image-video、clawdi 在 cases.md 均無舊 TSV 列；Clawdi 前輪列待核，本輪以 2026-12 完整月度／訂閱作反例收錄；其餘前輪已排除或待核者不重收：Veo3 Gen（前輪多次排除且金額走弱）、Looktara／SheetAI.app／Speechactors／GoStudio AI、GPT Breeze（同步停在 2026-05）、OpenLLM（US，本輪列下輪候選，累計 US$750、MRR US$480、16 訂閱）、Luce／Subgrow.ai（行銷顧問服務非產品）、dubs／unnamed-company-96（匿名無產品識別）、OpenClaw Launcher（頁面描述與市場矛盾）。
 - 方法面：本輪正例集中在「把既有 AI 流程包成可交付檔案或代理資料」：平面圖拆層輸出可編輯 PSD（LayerSplit）、對話式直接改 WordPress（BuildPress）、把營收與流量資料接 MCP 餵給代理（BizPeel）；反例顯示高流量不等於付費：去浮水印擴充 10,000+ 使用者只有 7 訂閱（Bulk Gemini Watermark Remover），以及單月異常尖峰會讓近 30 天儀表板嚴重失真（Clawdi 11 月 US$439,453 vs 12 月 US$916）。
 - 風險面：五筆均為 TrustMRR 單一平台以支付 API 驗證，未核 churn、退款與模型成本；四筆累計低於 US$2,700；BizPeel 營收依賴創辦人受眾且 MRR 月減 15.5%；LayerSplit 上線 1 個月僅 US$180；BuildPress 一次性買斷且月度歸零；Bulk Gemini Watermark Remover 僅 7 訂閱、掛售 0 出價且有平台條款風險；Clawdi 11 月尖峰原因未明、12 月已回落。
+
+## 第 100 輪｜2026-12-18 11:00（台灣；Mia 11:00 批次）
+
+```tsv
+2026-12-18 11:00	Leelo	AI 多角色配音	英國	拆分腳本角色、配音與混音，匯出聲音	創作者為減少配音重工購買產品	近 30 天 US$5,992；累計 US$10,276；MRR US$513；24 有效訂閱	2026-12-17 21:55 UTC	A｜TrustMRR 串接 Stripe	不拆單次與訂閱收入；團隊與利潤未核	用 30 秒自寫雙人稿，比對校稿後重做時間；不複製真人聲紋	https://trustmrr.com/startup/leelo-ltd.md	leelo-ltd|2026-12
+2026-12-18 11:00	Beap.app	AI 憑證配對	美國	按信心配對收據與銀行交易並可回查憑證	小商家為減少交接會計師時的人工對帳而付費	近 30 天 US$20（頁題）；累計 US$120；MRR US$20；1 有效訂閱	2026-12-17 22:02（來源時區未列）	A｜TrustMRR 串接 Stripe	團隊、成本與金流筆數未核；不推定單項 AI 功能收入	用十張合成收據和十筆模擬交易，量相同金額誤配及能否回到原件	https://trustmrr.com/startup/beap-app	beap-app|2026-12
+2026-12-18 11:00	SafeRender	AI 草稿品質核對	法國	比對題目要求、草稿與引文，輸出核對報告	使用者為少漏要求及引用問題而付費	近 30 天 $14.76；累計 $76.84；MRR $10.61；1 有效訂閱	2026-12-17 17:18 UTC	A｜TrustMRR 串接 Stripe	原頁僅標 $；團隊、利潤、學術品質未核	用兩份合成作業核對遺漏要求與錯引，不依賴模型代判正確性	https://trustmrr.com/startup/saferender.md	saferender|2026-12
+2026-12-18 11:00	Viasibility（反例）	AI 搜尋提及追蹤	法國	記錄生成式搜尋的品牌提及及引用	網站團隊為追蹤能見度而購買	2026-02、03 各 $35；累計 $70；近 30 天 $0；MRR $0；0 有效訂閱	2026-02~2026-12；2026-12-17 21:22 UTC 同步	A｜TrustMRR 串接 Stripe	原頁僅標 $；早期月份已過三月。近期未入帳，不代表停運；成本與利潤未核	以四個公開產品問題做對照，保存原始答案及實際引用	https://trustmrr.com/startup/viasibility.md	viasibility|2026-02~2026-12
+```
