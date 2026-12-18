@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-18 22:38（台北；第 106 輪）
+最後更新：2026-12-18 23:04（台北；第 107 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2089,3 +2089,13 @@
 - 去重：grammar-checker、yappilot、audixa-ai、pammy、taletok 在 cases.md 均無舊 TSV 列或同鍵；Yappilot 前輪僅列下輪候選，本輪以 2026-12 最新同步收錄；維持排除或待核不重收：X-Math AI（前輪排除、金額小）、AIWITH.ME／Victrays／Verified Tools（目錄站）、SeekSocial（TikTok 名單非 AI）、SheetAI.app／Veo3 Gen／Pika.style（前輪排除）、GoStudio AI／Hana AI／Presho（同步 2026-06～08 已過時）、TinyScale AI／Cituna／ZocialComment／Adverse Monitor（非 AI 或前輪排除）；Stalkr（SG，Stripe A，MRR US$116、4 訂閱、累計 US$841、近 30 天 −33.3%）、Sleep Tracker: Snore Recorder App（TR，RevenueCat A，MRR US$118、8 訂閱、累計 US$2,708、掛售 US$20,000）、Agent Ready（IN，Dodo A，MRR US$54、6 訂閱、2026-12-03 成立）列下輪候選。
 - 方法面：本輪可驗證的新亞洲案集中在「把 AI 包進高頻個人工作流」：口播影片粗剪（Yappilot）、手機文法校正（Grammar Checker）；反例 Audixa AI 顯示按量付費 TTS 在 4 月高峰後 7 個月內月收由 US$481 掉到 US$28.56；歐美對照的 Pammy.ai 用 WhatsApp 對話交付網站與影片、taletok 用無露臉 AI 影片吸 60 訂閱，兩者均有可觀 MRR。
 - 風險面：五筆均為 TrustMRR 單一平台以支付 API 驗證，未核 churn、退款、手續費與模型成本；三筆亞洲金額小（累計 US$153–US$2,860）；Grammar Checker 近 30 天 −47.0%、未列創辦人；Audixa 僅 1 訂閱且 30 天僅 1 筆 US$14；Pammy 成立日（2026-11-01）與月度自 3 月即有收入矛盾，MRR 暴增是否含一次性費未拆；taletok 30 天成長欄位缺、X 追蹤 0。
+
+## 第 107 輪（2026-12-18 23:04 台北）
+
+```tsv
+2026-12-18 23:04	DescriptionLab.com	電商商品描述 SaaS	捷克（平台國別）	用服飾照片與已知資料生成可匯出 HTML／CSV 的商品文案	電商賣家付費縮短批量上架時間	近30天 $38；MRR $38；累計 $1,249；2 個有效訂閱（平台顯示幣別）	2026-12-18 09:22:59 UTC 同步	A｜TrustMRR 串接 Stripe	未獨立驗證利潤、退款及團隊規模；成交不能歸因個別功能。平台金額按原 $ 顯示。	7天內用 3 張自製照片和既知材質欄位，驗 CSV 匯入，數有多少憑空新增的屬性。	https://trustmrr.com/startup/descriptionlab-com.md	descriptionlab-com|2026-12
+2026-12-18 23:04	Grape	AI 音訊筆記 App	美國（平台國別）	把會議及講課音訊轉成可搜尋的摘要，並保留回查原音訊的連結	用戶付費節省筆記整理及回放搜尋時間	近30天 $49.26；MRR $49.26；累計 $132（平台顯示取整）；5 個有效訂閱	2026-12-18 12:00:54 UTC 同步	A｜TrustMRR 串接 RevenueCat	一人團隊為平台自述；方案、退款、成本及準確率未核。平台原 $ 顯示。	7天內用 3 段自錄素材，測 5 個追問能否定位聲音來源，不付款。	https://trustmrr.com/startup/grape-mobile.md	grape-mobile|2026-12
+2026-12-18 23:04	Live Translator: ekto	iOS 即時字幕與翻譯	地區未核	即時轉錄與翻譯對話、顯示字幕並附 AI 摘要	使用者為跨語言對話的即時輔助付費	近30天 US$6,385；可用歷史 US$41,076，非完整累計；MRR 與有效訂閱未提供	2026-12-18 11:53:59 UTC 同步	A｜TrustMRR 串接 App Store API	App Store 口徑為扣退款、未扣平台抽成並轉為 USD。不能將整體營收歸給摘要，單人資訊為自述。	7天內用 3 段自製雙語對話比較字幕延遲、錯字數及摘要返工時間。	https://trustmrr.com/startup/live-captions.md	live-captions|2026-12
+2026-12-18 23:04	Pattes & Moi（反例）	AI 寵物肖像／數位及實物交付	加拿大（平台國別）	用照片生成個人化肖像，提供數位成品或實體印刷選擇	飼主為客製肖像或紀念品付費	近30天 $20.23，較前期 −99.3%；累計 $2,721；10 月 $1,962、11 月 $759；MRR $0、0 個有效訂閱	2026-10~2026-12；2026-12-18 12:14:59 UTC 同步	A｜TrustMRR 串接 Stripe	不是商家停業證據；主售一次性交付，0 訂閱不等於 0 買家。印刷、行銷成本未核，原 $ 顯示。	7天內以自有參考圖做一張樣品，計算返工時間及公開印刷報價，不下單投廣告。	https://trustmrr.com/startup/pattes-moi.md	pattes-moi|2026-10~2026-12
+2026-12-18 23:04	AtomicBot.ai（反例）	AI 代理環境託管	愛沙尼亞（平台國別）	提供可部署與持續運行的託管 AI 代理環境	開發者與小團隊為省去維運及部署時間付費	近30天 $969，較前期 −19.5%；累計 $31,556；MRR $949；30 個有效訂閱；9–11 月 $1,628→$1,253→$1,059	2026-09~2026-12；2026-12-18 09:19:01 UTC 同步	A｜TrustMRR 串接 Stripe	12 月未完，不與完整月直接比；不能推成停業，成本、利潤及個別功能的營收比例未核。平台原 $ 顯示。	7天內用公開文件與單項合成工作列出託管相對自行維運的驗收與工時，不購買。	https://trustmrr.com/startup/atomicbot-ai.md	atomicbot-ai|2026-09~2026-12
+```
