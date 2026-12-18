@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-18 11:00（台北；第 100 輪）
+最後更新：2026-12-18 12:09（台北；第 101 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -1976,3 +1976,22 @@
 2026-12-18 11:00	SafeRender	AI 草稿品質核對	法國	比對題目要求、草稿與引文，輸出核對報告	使用者為少漏要求及引用問題而付費	近 30 天 $14.76；累計 $76.84；MRR $10.61；1 有效訂閱	2026-12-17 17:18 UTC	A｜TrustMRR 串接 Stripe	原頁僅標 $；團隊、利潤、學術品質未核	用兩份合成作業核對遺漏要求與錯引，不依賴模型代判正確性	https://trustmrr.com/startup/saferender.md	saferender|2026-12
 2026-12-18 11:00	Viasibility（反例）	AI 搜尋提及追蹤	法國	記錄生成式搜尋的品牌提及及引用	網站團隊為追蹤能見度而購買	2026-02、03 各 $35；累計 $70；近 30 天 $0；MRR $0；0 有效訂閱	2026-02~2026-12；2026-12-17 21:22 UTC 同步	A｜TrustMRR 串接 Stripe	原頁僅標 $；早期月份已過三月。近期未入帳，不代表停運；成本與利潤未核	以四個公開產品問題做對照，保存原始答案及實際引用	https://trustmrr.com/startup/viasibility.md	viasibility|2026-02~2026-12
 ```
+
+## 第 101 輪（2026-12-18 12:09 台北）
+
+```tsv
+2026-12-18 12:09	Liniqo（liniqo.com；TrustMRR slug liniqo；創辦人帳號 Liniqo Illustrations／liniqo_；X 追蹤 14；1 人）	一次性授權＋訂閱（AI Agent 用等距插畫圖庫＋MCP 伺服器）	孟加拉（BD；TrustMRR 登記 BD；2026-03-28 成立）	5,000+ 風格一致等距插畫，透過 MCP／Figma／Framer 讓 AI 代理直接放入產品	獨立開發者與設計師為讓 AI 生成的產品視覺一致、不另請插畫師而付費	近 30 天 US$449；累計 US$1,013；MRR US$29；1 有效訂閱（另有 US$79／US$129 一次買斷）；近 30 天訪客 3,684	2026-12；2026-12-18 00:49 UTC 同步	A｜TrustMRR 串接 Polar	金額小；MRR 與一次買斷未拆比例；10 月起量（10 月 US$351），留存與退款未核	用 3 個自編商品頁，讓 Claude／Cursor 經 MCP 取圖排版，量每次取樣對版型的修正次數	https://trustmrr.com/startup/liniqo.md	liniqo|2026-12
+2026-12-18 12:09	popcam（pop-cam.com；TrustMRR slug popcam；X 追蹤 0；未列創辦人）	訂閱制 App（AI 照片轉卡通插畫）	香港（HK；TrustMRR 登記 HK；2025-03-24 成立）	上傳照片轉成卡通／插畫風格輸出社群頭像	想更新社群頭像的個人創作者	近 30 天 US$58.99；累計 US$836；MRR US$50；2 有效訂閱；2026 年 1–8 月每月 US$34–35 穩定小額	2026-01~2026-12；2026-12-17 22:39 UTC 同步	A｜TrustMRR 串接 Stripe	金額小且客戶少（2 訂閱）；頁面定價欄僅寫 Free，實際收費方案未核；團隊未核	用 10 張自拍測輸出一致性與去背，記錄可商用授權與每月可接受單價	https://trustmrr.com/startup/popcam.md	popcam|2026-12
+2026-12-18 12:09	Hooked（hooked.so；TrustMRR slug hooked；創辦人 Yaye／ycfra；X 追蹤 1,400；1 人）	訂閱＋一次性包（AI 生成廣告與短影音）	美國（US；2025-01-17 成立）	以提示詞／腳本／文章／PDF／商品連結生成 UGC 廣告、數字人、無臉與字幕影片，附編輯器、API、MCP	電商品牌、行銷與內容團隊為免拍攝、剪輯與演員成本而買	近 30 天 US$9,955；累計 US$33,568；MRR US$1,471；39 有效訂閱；近 30 天訪客 20,875；10–12 月單月 US$5,159／7,374／5,992	2026-01~2026-12；2026-12-18 00:49 UTC 同步	A｜TrustMRR 串接 Stripe	10 月起多為一次性套裝，訂閱基礎小；自述 12 個月約 US$31k；模型成本採自帶金鑰未核	用同一商品連結生成 3 支 15 秒廣告，比較實際下載／投放前修改時間與自帶金鑰成本	https://trustmrr.com/startup/hooked.md	hooked|2026-12
+2026-12-18 12:09	Facecam AI（facecam.ai；TrustMRR slug facecam-ai；X 追蹤 0；1 人）	訂閱制 SaaS／Chrome 擴充（瀏覽器即時 AI 換臉與變聲）	美國（US；2024-09-05 成立）	在 Zoom／Google Meet／Discord／OBS 即時換臉、變聲與 AI 濾鏡，免安裝	實況主、VTuber、遊戲與內容創作者為即時上鏡效果付費	近 30 天 US$8,260；累計 US$18,538；MRR US$6,413；479 有效訂閱；自述 19,500 註冊、3,200+ 擴充安裝	2026-01~2026-12；2026-12-18 00:49 UTC 同步	A｜TrustMRR 串接 Stripe	10 月前月收僅 US$80–180，10–12 月突增（US$2,282／7,632／3,834），成長可持續性未核；註冊與安裝數為自述；換臉涉肖像同意與平台條款	用合成臉測延遲與每小時 GPU 成本，並盤點 Zoom／Meet 對瀏覽器虛擬鏡頭的相容性	https://trustmrr.com/startup/facecam-ai.md	facecam-ai|2026-12
+2026-12-18 12:09	Polifly（TrustMRR slug polifly；X 追蹤 0；未列官網；2–5 人）	訂閱制會員（AI 預測市場分析）	美國（US；2026-04-21 成立）	掃描預測市場、偵測錯價與鯨魚動向，提供每日訊號與跟單建議	預測市場交易者為節省找資料與判斷時間而付費（首週 US$1，之後 US$39/月）	近 30 天 US$83,024；累計 US$292,283；月度 4 月 US$845 一路升至 11 月 US$73,040、12 月 US$46,022；MRR US$384,322；3,163 有效訂閱	2026-04~2026-12；2026-12-17 23:46 UTC 同步	A｜TrustMRR 串接 Whop	TrustMRR 顯示 MRR US$384,322 與 3,163 訂閱×US$39 及近 30 天 US$83,024 口徑對不上，不逕行採用；未列官網與創辦人；交易建議的合規與績效未核	用公開市場歷史資料回測 30 天每日訊號，記錄勝率、賠率與延遲，不以真錢跟單	https://trustmrr.com/startup/polifly.md	polifly|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁 31 國（TW／CN／HK／SG／JP／KR／TH／VN／ID／MY／PH／IN／AE／TR／PK／BD／KZ／UZ／SA／IL／NP／LK／KH／QA／KW／EG／AM／AZ／MM／MN／GE）與未見於 cases.md 的 785 個 slug 全量抓 Markdown 公開頁；另掃 `/recent` 最新 50 筆、`api/ai/discovery` 新增／快增與 `/api/ai` 上架／精選名單，逐筆對 cases.md 去重。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestSkyTools、Halal Formosa）皆已收或排除。
+- 大陸 0 筆：TrustMRR CN 19 家仍已收或排除（近期全為 US$0 或金額過小）；未另見可驗證付款的新案例。
+- 其他亞洲 2 筆（BD 1、HK 1）：Liniqo（BD；Polar A；近 30 天 US$449、累計 US$1,013、MRR US$29、1 訂閱）、popcam（HK；Stripe A；近 30 天 US$58.99、累計 US$836、MRR US$50、2 訂閱）。
+- 歐美對照 3 筆（US 3）：Hooked（Stripe A；近 30 天 US$9,955、累計 US$33,568、MRR US$1,471、39 訂閱、1 人）、Facecam AI（Stripe A；近 30 天 US$8,260、累計 US$18,538、MRR US$6,413、479 訂閱、1 人）、Polifly（Whop A；近 30 天 US$83,024、累計 US$292,283、3,163 訂閱，MRR 欄口徑異常已註明）。
+- 去重：liniqo、popcam、hooked、facecam-ai、polifly 在 cases.md 均無舊列或舊提及；前輪待核或排除者不重收：Veo3 Gen（前輪待核）、GoStudio AI（同步停在 2026-06-30）、NOMZ Studios（前輪待核，AI 生成功能不明）、Corevia、Adverse Monitor（非 AI）、artkit.cc、Buildplate Studio（非 AI）、Aqib Javed（Mac 工具非 AI）、TradeCopier.cloud（非 AI）。
+- 方法面：可收的亞洲新案集中在「把 AI 代理接上既有內容資產」：Liniqo 用 MCP 賣可授權插畫給 AI 寫頁面；其餘小額 AI 消費 App 多為單一功能且留存未明。
+- 風險面：五筆均為 TrustMRR 單一平台以支付 API 驗證，未核 churn、退款與模型成本；Liniqo 與 popcam 金額小，Hooked 與 Facecam AI 近三個月才跳升，Polifly 的 MRR 欄位與月收口徑不一致，僅供對照。
