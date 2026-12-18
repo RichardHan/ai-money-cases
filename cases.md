@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-19 03:13（台北；第 109 輪）
+最後更新：2026-12-19 04:20（台北；第 110 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2137,3 +2137,23 @@
 - 去重：intactshot、snip-farm、idea-to-motion、plugkit、czat-ai 在 cases.md 均無舊 TSV 列或舊提及；維持排除或待核不重收：PhotoCraft（前輪已列）、Mentions.so（待核）、Blog2Video（待核）、tinyScale AI（待核）、RomeoSEO／Pishi（已收）、Vsub／MagicSlides／Apiframe（已收）、AI Designer／Local SEO Bot／Low Content AI／NotFair（前輪排除）、Mirage、Qoest、Presho（同步過時）、DevCredits（非 AI 產品）等。
 - 方法面：新的亞洲可驗證產品仍集中在單人生成影片／廣告小工具，金額 US$34–70／30 天；相對地歐美對照的 PlugKit 把 AI 代理接進既有社群平台、Czat.ai 賣本地語言 GPT 包裝，都靠既有工作流或語言介面收費，不靠新模型。
 - 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與成本；三筆亞洲合計近 30 天 <US$170；PlugKit 國別與團隊未列且為 Whop 口徑；Czat.ai 月度波動且 12 月未完。
+
+## 第 110 輪（2026-12-19 04:20 台北）
+
+```tsv
+2026-12-19 04:20	AudioRefine（getaudiorefine.com；TrustMRR slug audiorefine；創辦人 Prashant Kumar；X 追蹤 2；國別未填）	買斷制桌面軟體（本機 AI 語音降噪，音訊與影片）	地區未列（TrustMRR 國別欄未填；僅列創辦人 Prashant Kumar）	在 Mac 本機一鍵去背景噪音、強化人聲（音訊／影片），不上傳、不連網、無按分鐘收費；US$14.99 終身授權；Dodo Payments 收款；B2C	播客、配音員、Vlogger、課程創作者、記者；買「敏感錄音不上雲、免按分鐘付費、可離線大量處理」	近30天 US$655（+11973.1%）；MRR US$0；累計 US$660；0 個有效訂閱（買斷）；月度 2026-11 US$484、2026-12 US$176	2026-11~2026-12；2026-12-18 18:40:41 UTC 同步	A｜TrustMRR 串接 Dodo Payments	國別、團隊人數未填；平台自算近 30 天利潤率 86% 未獨立核；買斷 0 訂閱不等於 0 買家；不從總營收推論單一功能；11 月高峰後 12 月未完。	7 天內用 3 段自錄含背景噪音的音檔（訪談／街錄／辦公室）在本機測去噪前後人聲清晰度與處理時間，不購買。	https://trustmrr.com/startup/audiorefine.md	audiorefine|2026-12
+2026-12-19 04:20	DamnEdits（damnedits.com；TrustMRR slug damnedits；創辦人 Yatin；X 追蹤 1,111；1 人；國別未填）	買斷制本機 AI 影片剪輯（Claude 外掛）	地區未列（TrustMRR 國別欄未填；2026-12-17 成立；1 人）	接進 Claude Code／Claude Desktop，把原始口播片段自動切成短影音（自動剪接、字幕、動態圖卡、音效），本機執行、可逐一審閱；一次買斷 US$11 上市價（原價 US$16），AI 與選配影片生成費用另計	做 Reels／Shorts／TikTok 的口播創作者與產品示範影片製作者；買「不用自己剪，直接產出可發短片」	近30天 US$202；MRR US$0；累計 US$202；0 個有效訂閱（買斷）；月度 2026-12 US$202	2026-12；2026-12-18 18:51:31 UTC 同步	A｜TrustMRR 串接 Dodo Payments	成立日 2026-12-17、收入集中上線頭兩日；國別未填；交易筆數與退款未列；買斷 0 訂閱不等於 0 買家；模型與生成成本未扣。	7 天內用 1 段 60 秒自錄口播，接 Claude 測試粗剪可用率、字幕錯字與返工時間，不付款。	https://trustmrr.com/startup/damnedits.md	damnedits|2026-12
+2026-12-19 04:20	Glyph（TrustMRR slug glyph；創辦人 sumit／sumitdotme；X 追蹤 297）	訂閱＋買斷制 B2B AI 品牌識別生成	印度（IN；TrustMRR 國別欄；2026-02-09 成立）	生成品牌識別系統（Logo、字體、配色）並可直接帶進 AI builder；免費試用，US$19／月或 US$99 一次買斷；Polar 收款；B2B	AI builder、設計師與小型產品團隊；買「快速產出可上線的一致品牌素材」	近30天 US$123（+191.0%）；MRR US$38；累計 US$867；2 個有效訂閱；月度 2026-04 US$248、09 US$188、10 US$68.21、11 US$19（1 月 US$96、2 月 US$38 後多在 US$19–23）	2026-02~2026-12；2026-12-18 15:03:58 UTC 同步	A｜TrustMRR 串接 Polar	團隊人數未填；月收長期在 US$19–US$248 間波動、11 月回落；交易筆數與退款未列；2 訂閱不能代表留存。	7 天內用 1 個自編品牌題目生成 Logo／字體／色票，檢查能否直接放進 Figma 或程式碼並數需手修項目。	https://trustmrr.com/startup/glyph.md	glyph|2026-12
+2026-12-19 04:20	TypeMyVibe（TrustMRR slug typemyvibe；創辦人 hritik／ai_bhaiiii；X 追蹤 185；自述 1 人）	一次性方案 B2C AI 人格分析報告	印度（IN；TrustMRR 國別欄；自述 1 人、自籌）	貼一段聊天內容，AI 依說話方式回推 MBTI、九型、Big Five 與道德陣營報告，免 80 題測驗；免費見解，Insight Drop €5.99、Full Identity Pack €19.99；Dodo Payments 收款；B2C	對人格測驗與聊天分析有興趣的個人；買「不用做長問卷就看自己的性格解析」	近30天 US$118（−28.9%）；MRR US$0；累計 US$604；0 個有效訂閱；月度 2026-08 US$74.30、10 US$12.28、11 US$214、12 月（未完）US$66.35	2026-01~2026-12；2026-12-18 14:17:56 UTC 同步	A｜TrustMRR 串接 Dodo Payments	平台自填 1 人與 2,000 使用者未獨立核；一次性報告 0 訂閱不等於 0 買家；月度起伏大（2／7 月為 0）；分析準確度未核。	7 天內用 3 段自編對話各跑 1 次免費見解，檢查四種標籤是否互相矛盾與價格揭露位置，不付款。	https://trustmrr.com/startup/typemyvibe.md	typemyvibe|2026-12
+2026-12-19 04:20	Momentiz（TrustMRR slug momentiz；創辦人 Kimi Nguyen／kimindiehacker；X 追蹤 3,887；1 人）	訂閱制 B2C SaaS（X 排程發文＋AI 回覆草稿）	越南（VN；TrustMRR 國別欄；2026-08-14 成立；1 人）	寫貼文時 Post Coach 即時 0–100 評分並標出可改句子、排入每週時段自動發到 X；Chrome 擴充在任意貼文下用你的語氣一鍵生成回覆草稿（不自動送出）；首年 US$15／月或 US$144／年，之後 US$19／月或 US$179／年，無免費層、7 天退款；Dodo Payments 收款	想靠 X 穩定發文與互動成長的創作者；買「不用整天刷 X 也能保持發文與回覆」	近30天 US$23.43（+29.1%）；MRR US$19（+31.2%）；累計 US$102（可用歷史）；1 個有效訂閱；月度 2026-09 US$37、10 US$41.47、11 US$23.43	2026-09~2026-12；2026-12-18 17:26:29 UTC 同步	A｜TrustMRR 串接 Dodo Payments	金額小（累計 US$102、1 訂閱）；國別與 1 人為平台自填；近 7 天 US$0；AI 回覆品質與退款未核；不從營收推論 Post Coach 與回覆草稿各自貢獻。	7 天內用 5 篇自編貼文測 Post Coach 評分與 10 則回覆草稿，統計需改寫比例，不付款。	https://trustmrr.com/startup/momentiz.md	momentiz|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁（TW／CN 全量；HK／SG／IN／TR／ID／MY／PH／TH／VN／JP／KR／AE／PK／BD／SA 含 page 2 以後共 15 頁）＋`api/ai/discovery` 新增／快增清單，候選再抓 `.md` 公開頁；逐筆對 cases.md 以 slug、產品名與舊提及去重，前輪已排除或待核者不重收；嘖嘖與中文網路搜尋另查。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestSkyTools、Halal Formosa）皆已收或排除；嘖嘖近期 AI 案為硬體或大廠（SAYU AI 拾語 AI 已列為排除、meekee 已收），未見小型軟體新付款案。
+- 大陸 0 筆：TrustMRR CN 18 家皆已收或排除；中文搜尋多為媒體或自述口徑（Skillry 等已收），未見新增支付平台驗證案。
+- 其他亞洲 3 筆（IN 2、VN 1）：Glyph（IN；Polar A；近30天 US$123、MRR US$38、累計 US$867、2 訂閱）、TypeMyVibe（IN；Dodo A；近30天 US$118、累計 US$604、MRR US$0、0 訂閱、11 月 US$214 後 12 月未完 US$66.35）、Momentiz（VN；Dodo A；近30天 US$23.43、MRR US$19、累計 US$102、1 訂閱）。
+- 地區未列 2 筆：AudioRefine（Dodo A；近30天 US$655、累計 US$660、MRR US$0、0 訂閱、買斷 US$14.99、11 月 US$484／12 月 US$176、平台自算利潤率 86%）、DamnEdits（Dodo A；近30天與累計 US$202、MRR US$0、0 訂閱、買斷 US$11 上線價、2026-12-17 成立）。
+- 去重：audiorefine、damnedits、glyph、typemyvibe、momentiz 在 cases.md 均無舊 TSV 列或舊提及；維持排除不重收：AgentPlanners（HK，累計 US$93.90）、AIFlowMusic（HK，累計 US$257）、Outclass（IN，金額過小）、Jobhuntify（SG，工具站未見 AI 交付）、Lumenfeng（HK，前輪已排除）、vynzio（MY，服務商）、private-venture-139／stealth-company-132／anonymous-startup-110／corebuilder（匿名或無產品描述）、Murmur（已收第 19 輪）。
+- 方法面：新亞洲可驗證案仍集中在單人一次性／低單價 AI 工具（本機降噪買斷、Claude 剪輯外掛、品牌識別生成、聊天人格報告、X 回覆草稿），月收多在 US$23–655；AudioRefine 賣「不上雲、免按分鐘」的本機處理，Glyph 賣可帶進 AI builder 的品牌素材，皆以既有工作流痛點收費而非新模型。
+- 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與模型成本；三筆累計低於 US$1,050；兩筆國別未填；DamnEdits 成立僅兩天且收入集中上線期；TypeMyVibe 月度為 0 的月份存在且近 30 天 −28.9%；AudioRefine 利潤率為平台自算未核。
+
