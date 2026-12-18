@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-19 04:20（台北；第 110 輪）
+最後更新：2026-12-19 06:08（台北；第 111 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2156,4 +2156,23 @@
 - 去重：audiorefine、damnedits、glyph、typemyvibe、momentiz 在 cases.md 均無舊 TSV 列或舊提及；維持排除不重收：AgentPlanners（HK，累計 US$93.90）、AIFlowMusic（HK，累計 US$257）、Outclass（IN，金額過小）、Jobhuntify（SG，工具站未見 AI 交付）、Lumenfeng（HK，前輪已排除）、vynzio（MY，服務商）、private-venture-139／stealth-company-132／anonymous-startup-110／corebuilder（匿名或無產品描述）、Murmur（已收第 19 輪）。
 - 方法面：新亞洲可驗證案仍集中在單人一次性／低單價 AI 工具（本機降噪買斷、Claude 剪輯外掛、品牌識別生成、聊天人格報告、X 回覆草稿），月收多在 US$23–655；AudioRefine 賣「不上雲、免按分鐘」的本機處理，Glyph 賣可帶進 AI builder 的品牌素材，皆以既有工作流痛點收費而非新模型。
 - 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與模型成本；三筆累計低於 US$1,050；兩筆國別未填；DamnEdits 成立僅兩天且收入集中上線期；TypeMyVibe 月度為 0 的月份存在且近 30 天 −28.9%；AudioRefine 利潤率為平台自算未核。
+
+## 第 111 輪（2026-12-19 06:08 台北）
+
+```tsv
+2026-12-19 06:08	WearThatFit（wearthat.fit；TrustMRR slug wearthatfit；創辦人 Jansen Cadorna／buildwithjansen；X 追蹤 1；1 人）	訂閱制 B2C SaaS（上傳穿搭照拆分上下身、AI 重組衣櫃穿搭）	菲律賓（PH；TrustMRR 國別欄；2026-11-30 成立；1 人；自籌）	上傳一張穿搭照→AI 把上衣與褲子拆成單件，可重新混搭、儲存與分享；免費方案，Pro ₱249／月（國際 US$4.99／月）、Influencer ₱649／月（US$12.99／月），Pro 加每週穿搭規劃與穿著紀錄，Influencer 加公開 lookbook 與被收藏次數；Next.js＋Supabase＋Polar 收款；B2C	街頭穿搭愛好者與分享每日穿搭的創作者（B2C）；買「用自己已有的衣服試出更多搭配」	近30天 US$6.21；MRR US$6.21；累計 US$6.21；2 個有效訂閱；月度 2026-12 US$6.21（12-03 單筆）；30 天訪客 10；平台自填用戶 100	2026-12；2026-12-18 18:33:44 UTC 同步	A｜TrustMRR 串接 Polar	金額極小且上線僅 3 週，無法判斷留存；國別與團隊為平台自填；平台自填用戶數未獨立核；不從總營收推論單一功能。	7 天內用 3 張自有衣櫃穿搭照測上衣／褲子拆分準確度與重組搭配合理度，不購買。	https://trustmrr.com/startup/wearthatfit.md	wearthatfit|2026-12
+2026-12-19 06:08	Recappy（App Store id6756555824；TrustMRR slug recappy；創辦人 Miles／milesvo_；X 追蹤 156；iOS App）	訂閱制 B2C App（AI 把筆記與文件轉成互動測驗與複習）	越南（VN；TrustMRR 國別欄；iOS App）	上傳原始筆記或文件→AI 生成互動學習材料與每日複習佇列，找出正在淡忘的內容；App Store 內購 US$4.99／月、US$39.99／年、US$2.99／週；RevenueCat 收款；B2C	想記住所學的學生（B2C）；買「不用重讀筆記也能複習」	近30天 US$4.99；MRR US$4.99；累計 US$83.86；1 個有效訂閱；月度 2026-03 US$4.99、04 US$14、05–10 各 US$9.98、11 US$4.99、12 月 US$0；App Store 評分 3.0／5（2 則）	2026-03~2026-12；2026-12-18 21:41:55 UTC 同步	A｜TrustMRR 串接 RevenueCat	單一訂閱，月收長期在 US$5–14；12 月（截至 18 日）為 0；評分數少；不從總營收推論單一功能。	7 天內用 3 份 10 頁課程筆記生成測驗並比對出題正確率，不訂閱。	https://trustmrr.com/startup/recappy.md	recappy|2026-12
+2026-12-19 06:08	nordiva.ai（nordiva.ai/quick；TrustMRR slug cleartone-research-lab-inc；創辦人 Ask／askbuildss；X 追蹤 708；1 人）	訂閱制 B2C AI（上傳兩張照片做外貌比較與臉部分析）／歐美對照	挪威（NO；TrustMRR 國別欄；2026-05-26 成立；1 人；自籌）	上傳兩張照片→AI 即時判定誰較好看並給臉部特徵分析拆解；US$9／月或 US$19.99／年；Stripe 收款；TikTok 與口碑導流；平台自填 11,332 使用者；已於 2026-08-14 掛售，開價 US$500，收到 7 個出價	Gen Z 個人用戶（B2C）；買「不用問朋友就能得到直接的外貌比較」	近30天 US$4,436（+17651.0%）；MRR US$55.03；累計 US$4,849；4 個有效訂閱；月度 2026-05 US$22.99、06 US$130、07 US$91.98、08 US$105、09 US$28、10 無、11 US$734、12 月（未完）US$3,727；近 7 天 US$1,733；平台自算利潤率 90%	2026-05~2026-12；2026-12-18 16:48:38 UTC 同步	A｜TrustMRR 串接 Stripe	近 30 天 US$4,436 與 MRR US$55、4 訂閱落差大，可能有非訂閱或一次性付款未拆；10 月為 0 後 11–12 月暴增，是否短暫病毒流量未核；掛售開價僅 US$500；不從總營收推論單一功能。	7 天內用 3 組自選照片測試比較理由是否可重現且一致，並確認是否強制付費才看完整結果，不付費。	https://trustmrr.com/startup/cleartone-research-lab-inc.md	cleartone-research-lab-inc|2026-12
+2026-12-19 06:08	Ciny（ciny.io；TrustMRR slug ciny；創辦人 nexis／nexissis；X 追蹤 17；1 人）	訂閱制 B2B SaaS（錄一次產品操作→AI 生成示範影片）／歐美對照	西班牙（ES；TrustMRR 國別欄；2026-11-10 成立；1 人）	錄一次產品操作後由 CinyAI 製作產品 demo 影片，可用約 100 個 MCP 工具從 Claude Code／Cursor／Codex 錄製與編輯，本機執行不上傳 Mac，匯出 1080p MP4 或 GIF、無浮水印；免費錄製與匯出，Pro 自 US$9.99／月；Stripe 收款；B2B	創辦人、獨立開發者與產品行銷（B2B）；買「不用剪輯就能產出可發的產品示範」	近30天 US$120（+11899.0%）；MRR US$10；累計 US$121；1 個有效訂閱；月度 2026-11 US$121（11-25 單筆 US$120）；12 月（截至 18 日）US$0	2026-11~2026-12；2026-12-18 18:09:51 UTC 同步	A｜TrustMRR 串接 Stripe	上線約 5 週，僅 1 訂閱與 1 筆 US$120 收入；MRR US$10 與單筆金額不符（可能年繳或一次方案未拆）；不從總營收推論單一功能。	7 天內錄 1 段 60 秒自有產品操作，測自動剪出的 demo 是否可直接上線並比較手剪工時，不訂閱。	https://trustmrr.com/startup/ciny.md	ciny|2026-12
+2026-12-19 06:08	HolyShot.ai（holyshot.ai；TrustMRR slug holyshot-ai；創辦人 Marcos F.／frangoaguiar；X 追蹤 511；國別欄 PT）	點數制 B2C AI（照片轉 60+ 風格肖像）／反例（收入斷續、MRR 0）	葡萄牙（PT；TrustMRR 國別欄；2025-11-28 成立；自籌）	上傳照片→AI 轉成 60+ 種藝術風格肖像（Cyberpunk、Dragon Ball、情人節主題等），免費點數後賣點數包 Small US$6／20 點、Medium US$12／50 點、Large US$20／100 點、XL US$50／300 點；Stripe 收款；B2C	想將個人或寵物照變成風格肖像的一般用戶（B2C）；買「低價試幾種風格肖像」	近30天 US$77（+12733.3%）；MRR US$0；累計 US$166；0 個有效訂閱（點數制）；月度 2026-01 US$32、02 US$6、03–10 無、11 US$0.60、12 US$77（12-13 US$48、12-14 US$29）	2026-01~2026-12；2026-12-18 21:02:02 UTC 同步	A｜TrustMRR 串接 Stripe	收入高度集中 12 月中兩天，3–10 月為 0；MRR US$0 不等於無付款；團隊人數未填；不從總營收推論單一功能。	7 天內用 3 張自有人像測風格多樣性與臉部保留度，與免費工具對照，不買點數。	https://trustmrr.com/startup/holyshot-ai.md	holyshot-ai|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁（TW／CN 全量；HK／SG／JP／KR／IN／TR／TH／VN／AE／ID／MY／PH／PK／BD／SA／UZ／KZ／GE／IL／LK／NP／KH／MM／QA／KW／BH／OM／JO／LB／AM／AZ／CY 共 956 個新 slug 逐一抓 `.md` 篩 AI 與營收）＋`api/ai/discovery` 新增／快增清單＋`/recent`＋`category/ai`＋Solo100K／WhyItEarns／36氪／嘖嘖／小紅書搜尋。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestSkyTools、Halal Formosa）皆已收或排除；嘖嘖近期 AI 案為硬體或大廠（PHILIPS AI 小智囊、SAYU AI 已排除、meekee 已收），未見小型軟體新付款案。
+- 大陸 0 筆：TrustMRR CN 18 家除 PhotoPrompt（累計 US$320，前輪已排除）外皆 US$0 或已排除；36氪〈第一波賺到錢的 OPC〉為公司／接單口徑，小紅書小工具 12-15 全量開放變現但無具名產品後台金額，列待核不入庫。
+- 其他亞洲 2 筆（PH 1、VN 1）：WearThatFit（PH；Polar A；近 30 天與累計 US$6.21、MRR US$6.21、2 訂閱、12-03 單筆）、Recappy（VN；RevenueCat A；近 30 天 US$4.99、MRR US$4.99、累計 US$83.86、1 訂閱、3–12 月每月 US$0–14）。
+- 歐美對照 3 筆（NO 1、ES 1、PT 1）：nordiva.ai（NO；Stripe A；近 30 天 US$4,436、MRR US$55.03、累計 US$4,849、4 訂閱、11–12 月暴增、掛售 US$500）、Ciny（ES；Stripe A；近 30 天 US$120、MRR US$10、累計 US$121、1 訂閱）、HolyShot.ai（PT 反例；Stripe A；近 30 天 US$77、MRR US$0、累計 US$166、3–10 月無收入）。
+- 去重：wearthatfit、recappy、cleartone-research-lab-inc、ciny、holyshot-ai 在 cases.md 均無舊 TSV 列或同鍵；維持排除或待核不重收：Outclass（IN，前輪金額過小）、Coreyes／Corey Chiu（HK，個人多產品彙總）、Muvon（HK，外包服務）、Twigest（TR，同步 2026-06-23 已過時）、Belink（MY，AI 交付不明）、CreatorsKit（AM，非 AI 核心）、PingRoom／Holdoff／Secde／ReleaseLink（非 AI）、Superscribe.io（前輪金額過小）、Mirage／AgentPlanners／Talent Tech Global／PhotoPrompt（已收或已排除）、匿名 stealth 掛牌（無產品識別）等。
+- 方法面：亞洲可驗證的新增量仍稀少且金額極小（PH US$6、VN US$84 累計），顯示新掛牌的亞洲 AI 產品多未形成月收；歐美對照反而出現 nordiva 以單一低價外貌比較靠短影片導流，在 2 個月內把 30 天營收推到 US$4,436，但 MRR 僅 US$55 且開價 US$500，屬於流量型而非訂閱型收入。
+- 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與模型成本；亞洲兩筆近 30 天合計 US$11.20；nordiva 營收與 MRR 口徑落差大且掛售；Ciny 與 HolyShot 收入皆集中在單日或兩日。
 
