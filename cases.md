@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-18 23:04（台北；第 107 輪）
+最後更新：2026-12-19 00:20（台北；第 108 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2099,3 +2099,22 @@
 2026-12-18 23:04	Pattes & Moi（反例）	AI 寵物肖像／數位及實物交付	加拿大（平台國別）	用照片生成個人化肖像，提供數位成品或實體印刷選擇	飼主為客製肖像或紀念品付費	近30天 $20.23，較前期 −99.3%；累計 $2,721；10 月 $1,962、11 月 $759；MRR $0、0 個有效訂閱	2026-10~2026-12；2026-12-18 12:14:59 UTC 同步	A｜TrustMRR 串接 Stripe	不是商家停業證據；主售一次性交付，0 訂閱不等於 0 買家。印刷、行銷成本未核，原 $ 顯示。	7天內以自有參考圖做一張樣品，計算返工時間及公開印刷報價，不下單投廣告。	https://trustmrr.com/startup/pattes-moi.md	pattes-moi|2026-10~2026-12
 2026-12-18 23:04	AtomicBot.ai（反例）	AI 代理環境託管	愛沙尼亞（平台國別）	提供可部署與持續運行的託管 AI 代理環境	開發者與小團隊為省去維運及部署時間付費	近30天 $969，較前期 −19.5%；累計 $31,556；MRR $949；30 個有效訂閱；9–11 月 $1,628→$1,253→$1,059	2026-09~2026-12；2026-12-18 09:19:01 UTC 同步	A｜TrustMRR 串接 Stripe	12 月未完，不與完整月直接比；不能推成停業，成本、利潤及個別功能的營收比例未核。平台原 $ 顯示。	7天內用公開文件與單項合成工作列出託管相對自行維運的驗收與工時，不購買。	https://trustmrr.com/startup/atomicbot-ai.md	atomicbot-ai|2026-09~2026-12
 ```
+
+## 第 108 輪（2026-12-19 00:20 台北）
+
+```tsv
+2026-12-19 00:20	KOMIKAI（komikai.my；TrustMRR slug komikai；未列創辦人；X 追蹤 0）	點數／方案制 SaaS（AI 漫畫、海報與 3D 場景，角色一致）	馬來西亞（MY；TrustMRR 國別欄；2025-12-30 成立）	用文字或參考圖生成角色一致的漫畫、海報與 3D 場景，自述 120 秒內出圖；方案 Starter US$1.19、Value US$2.99、Popular US$5.99、Pro US$12.99、Premium US$29.99、Ultimate US$59.99；Stripe 收款；B2C	新進創作者（B2C）；買「快速做出角色一致的漫畫與貼文素材」	近30天 US$0；MRR US$0；累計 US$414；0 個有效訂閱；2026-03 單月 US$357 後 9 月只剩 US$2.45	2026-12-18 15:59 UTC 同步	A｜TrustMRR 串接 Stripe	非停業證據；一次性小額方案為主，0 訂閱不等於 0 買家；成本、退款、利潤未核。平台原 US$ 顯示。	7天內用 3 個原創角色設定，用免費額度測 5 張圖的角色一致性與返工率，對照現有工具。	https://trustmrr.com/startup/komikai.md	komikai|2026-12
+2026-12-19 00:20	Dream Prewedding AI（dreamprewedding.com；TrustMRR slug dream-prewedding-ai；創辦人 Mgs M Rizqi Fadhlurrahman／rizqirizqi；X 追蹤 2,237）	一次性方案（AI 婚紗照生成）／反例（有歷史付款、近 30 天歸零）	印尼（ID；TrustMRR 國別欄；2023-10-25 成立）	上傳雙人照片選方案生成 AI 婚紗照，主打省下出國、禮服與攝影師費用；方案 Quick Dream US$9、Trained Dream Basic US$18、Standard US$27、Premium US$36；Nuxt＋Lemon Squeezy；B2C	準備結婚的伴侶（B2C）；買「省下出國、禮服與攝影師的婚紗照成本」	近30天 US$0；MRR US$0；累計 US$746；0 個有效訂閱；2026-02 US$32.13、03 US$6.54、04 US$23.22、05 US$6.74、09 US$29.46；10 月後無紀錄	2026-12-01 02:16 UTC 同步（Lemon Squeezy 金鑰已於 2026-12-01 到期）	A｜TrustMRR 串接 Lemon Squeezy	金鑰已到期，12 月後收入可能未更新；0 訂閱為一次性交付；成本、流量品質未核。	7天內用 3 組自拍測 4 檔方案的人臉保留度與手部錯誤率，記錄需重生成次數再決定是否投廣告。	https://trustmrr.com/startup/dream-prewedding-ai.md	dream-prewedding-ai|2026-12
+2026-12-19 00:20	Hookply（hookply.com；TrustMRR slug hookply；創辦人 hookply；X 追蹤 0）	訂閱制 B2B SaaS（X 帳號監控＋AI 語氣回覆草稿）／反例（首月高峰後歸零）	印尼（ID；TrustMRR 國別欄；2026-05-21 成立）	監控指定創辦人、投資人與創作者帳號，對方發文 2 分鐘內用你的語氣產出回覆草稿；方案 Starter US$19／月、Pro US$49／月、Enterprise US$199／月，3 天試用；Polar 收款；B2B	想在 X 大帳號早期回覆蹭流量的創辦人與創作者（B2B）；買「不用整天刷 X 也能擠進熱門串」	近30天 US$0（−100%）；MRR US$0；累計 US$201；0 個有效訂閱；2026-05 US$136、06 US$19、07 US$27.23、08 US$19；9 月後無收入	2026-10-22 04:37 UTC 同步（Polar 金鑰已於 2026-10-22 到期）	A｜TrustMRR 串接 Polar	金鑰已到期，此後同步可能不完整；上線首月即高峰，之後 3 個月歸零；成本與退款未核。	7天內用 2 個帳號追蹤 20 個目標，人工比對 AI 草稿可用率與實際回覆互動，不付款。	https://trustmrr.com/startup/hookply.md	hookply|2026-10
+2026-12-19 00:20	OpenLLM（TrustMRR stealth 掛牌 startup-39f0d39896e0；創辦人 Jonathan Archer／apewithllm、Memo；X 追蹤 274；2–5 人）	訂閱制 B2B SaaS（把 AI 訂閱、本地模型與 API key 匯成單一 API，自動切換模型）／歐美對照	美國（US；TrustMRR 國別欄；2026-07-09 成立；2–5 人；自籌）	把 Claude、ChatGPT、Gemini、Cursor 等訂閱、本地模型與 API key 接成單一 API，用量到頂自動切換模型與供應商，讓代理不中斷；US$30／月；Stripe 收款；stealth 掛牌，網域與介面不可見	開發者、行銷與 AI 重度使用者（B2B/B2C）；買「已付的 AI 訂閱不再撞額度，代理可持續跑」	近30天 US$390（+85.7%）；MRR US$480（30 天 −5.9%）；累計 US$810；16 個有效訂閱；月度 2026-08 US$60→10 US$180→11 US$285→12 US$225（12 月未完）	2026-12-18 12:58 UTC 同步	A｜TrustMRR 串接 Stripe	stealth 掛牌，產品名取自描述，網域、定價細節與介面不可見；MRR 與近 30 天實收口徑不同需分開看；轉接訂閱可能受各供應商條款限制，成本與 churn 未核。	7天內用 2 個既有訂閱搭配 1 個本地模型，測撞額度時切換成功率與延遲，再算是否省得比 US$30 多。	https://trustmrr.com/startup/startup-39f0d39896e0.md	startup-39f0d39896e0|2026-12
+2026-12-19 00:20	匿名 AI 個人化歌曲禮品站（TrustMRR stealth 掛牌 unnamed-company-97；未列創辦人；X 追蹤 0）	一次性點數（依回憶生成個人化歌曲 MP3）／歐美對照	美國（US；TrustMRR 國別欄；2026-10-27 成立；stealth 掛牌）	回答幾個回憶問題→AI 寫歌、提供免費試聽與歌詞編輯→付費解鎖完整 MP3；單次 US$6.99／1 首、US$11.99／2 首、US$24.99／5 首，無訂閱；Stripe 收款；全自動交付，已於 2026-12-18 掛售 US$9,900	買禮物的伴侶、家人與朋友（B2C）；買「把共同回憶變成可播的專屬歌曲」	近30天 US$795（+236.3%）；MRR US$0；累計 US$1,031；0 個有效訂閱（一次性）；月度 2026-10 US$30.02、11 US$371、12 US$630；賣家自述近 30 天 74 位買家、91 筆訂單、無退款爭議，其中 41 筆來自 ChatGPT	2026-12-18 11:58 UTC 同步	A｜TrustMRR 串接 Stripe（訂單數與 ChatGPT 來源為賣家自述 B 級）	stealth 無品牌、網域與商品頁可查；一次性禮品需求有季節性；成本、churn 與 AI 生成品質未核。	8天內用 3 段真人回憶做免費試聽樣品，測從試聽到付費的轉換與 ChatGPT 導流文案能否複製。	https://trustmrr.com/startup/unnamed-company-97.md	unnamed-company-97|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁（TW／CN／HK／SG／JP／KR／IN／TR／TH／VN／AE／ID／MY／PH／PK／BD／SA 及 page=2）＋`api/ai/discovery` 新增／快增清單＋`/recent`，候選再抓 `.md` 公開頁；逐筆對 cases.md 以 slug 與產品名去重，前輪已排除或待核者不重收。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestSkyTools、Halal Formosa）皆已收或排除，未見新掛牌或新同步可驗證付款案。
+- 大陸 0 筆：TrustMRR CN 18 家皆已收或排除（近期多為 US$0 或過小，Skillry、GeFei 三站、GPTImage.ai 皆已收）；未另見可驗證付款的新案例。
+- 其他亞洲 3 筆（ID 2、MY 1，皆反例）：Dream Prewedding AI（ID；Lemon Squeezy A；累計 US$746、近 30 天與 MRR US$0、0 訂閱、9 月後無收入）、Hookply（ID；Polar A；累計 US$201、MRR US$0、0 訂閱、5 月 US$136 後歸零）、KOMIKAI（MY；Stripe A；累計 US$414、近 30 天與 MRR US$0、0 訂閱、3 月 US$357 後走弱）。
+- 歐美對照 2 筆（US 2）：OpenLLM（US；Stripe A；近 30 天 US$390、MRR US$480、累計 US$810、16 訂閱、＋85.7%）、匿名 AI 個人化歌曲禮品站（US 反例／季節性一次性；Stripe A；近 30 天 US$795、累計 US$1,031、MRR US$0、0 訂閱、91 筆訂單、掛售 US$9,900）。
+- 去重：komikai、dream-prewedding-ai、hookply、startup-39f0d39896e0、unnamed-company-97 在 cases.md 均無舊 TSV 列或同鍵；OpenLLM 前輪僅列下輪候選，本輪以 2026-12 最新同步收錄。維持排除或待核不重收：My Dev Agents（前輪已排除，近 30 天 US$0）、Canvasvid（ID，累計 US$135 金額過小，8 月後無收入）、BrokenTube AI（BD，累計 US$119 金額過小）、Buildplate Studio／Nullface AI／Depost AI／Velisto／WalletGPT／Monveo／Tarsi／Quiz Maker AI／Asikaso AI（已收或前輪排除／待核）、Deframer／Expirel／Synccup／InstiKit／Unsection／Applausible／DomiSol／OxygenPDF／SandyWP／Nurpay（非 AI 或服務）；Seesby、Cardinal、Acebox、Midmap、Toon Style AI、Vessay、NotchPanel 等（US$0 或金額過小）。
+- 方法面：本輪亞洲可驗證的「新」產品集中在小型垂直 AI 生成（婚紗照、X 回覆、漫畫／3D 場景），但三個都已停止收費或歸零，顯示單一低頻場景＋一次性小額方案難撐訂閱；歐美對照的 OpenLLM 賣「把已付訂閱變成可用 API」的省錢基礎設施，匿名歌曲禮品站則靠免費試聽＋一次性 MP3 與 ChatGPT 導流，兩者皆非訂閱。
+- 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款與成本；四筆累計低於 US$1,050；Dream Prewedding 與 Hookply 的支付金鑰分別於 12-01／10-22 到期；OpenLLM 與歌曲禮品站為 stealth 掛牌，產品識別與介面不完整；歌曲禮品站已掛售且需求季節性強。
