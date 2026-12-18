@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-19 00:20（台北；第 108 輪）
+最後更新：2026-12-19 03:13（台北；第 109 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2118,3 +2118,22 @@
 - 去重：komikai、dream-prewedding-ai、hookply、startup-39f0d39896e0、unnamed-company-97 在 cases.md 均無舊 TSV 列或同鍵；OpenLLM 前輪僅列下輪候選，本輪以 2026-12 最新同步收錄。維持排除或待核不重收：My Dev Agents（前輪已排除，近 30 天 US$0）、Canvasvid（ID，累計 US$135 金額過小，8 月後無收入）、BrokenTube AI（BD，累計 US$119 金額過小）、Buildplate Studio／Nullface AI／Depost AI／Velisto／WalletGPT／Monveo／Tarsi／Quiz Maker AI／Asikaso AI（已收或前輪排除／待核）、Deframer／Expirel／Synccup／InstiKit／Unsection／Applausible／DomiSol／OxygenPDF／SandyWP／Nurpay（非 AI 或服務）；Seesby、Cardinal、Acebox、Midmap、Toon Style AI、Vessay、NotchPanel 等（US$0 或金額過小）。
 - 方法面：本輪亞洲可驗證的「新」產品集中在小型垂直 AI 生成（婚紗照、X 回覆、漫畫／3D 場景），但三個都已停止收費或歸零，顯示單一低頻場景＋一次性小額方案難撐訂閱；歐美對照的 OpenLLM 賣「把已付訂閱變成可用 API」的省錢基礎設施，匿名歌曲禮品站則靠免費試聽＋一次性 MP3 與 ChatGPT 導流，兩者皆非訂閱。
 - 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款與成本；四筆累計低於 US$1,050；Dream Prewedding 與 Hookply 的支付金鑰分別於 12-01／10-22 到期；OpenLLM 與歌曲禮品站為 stealth 掛牌，產品識別與介面不完整；歌曲禮品站已掛售且需求季節性強。
+
+## 第 109 輪（2026-12-19 03:13 台北）
+
+```tsv
+2026-12-19 03:13	IntactShot（intactshot.com；TrustMRR slug intactshot；創辦人 semih sancar；X 追蹤 2；1 人）	訂閱＋點數制 SaaS（商品照轉 AI 口播 UGC 廣告影片）	土耳其（TR；TrustMRR 國別欄；2026-06-02 成立；1 人）	上傳商品照、選 AI 頭像與聲音、比例，自動生成口播帶貨 UGC 影片；方案 US$29／月（200 點）、US$69／月（600 點）、US$149／月（1,600 點）、US$349／月（4,000 點），另有 US$5 試用包；Dodo Payments 收款；B2B	DTC 電商品牌、SaaS 與投放團隊；買「不用找真人創作者也能持續產出 UGC 廣告素材」	近30天 US$34.50；MRR US$34.50；累計 US$40.50；1 個有效訂閱；月度 2026-09 US$6、2026-12 US$34.50	2026-09~2026-12；2026-12-18 17:10:22 UTC 同步	A｜TrustMRR 串接 Dodo Payments	金額極小（僅 1 訂閱、30 天 19 訪客）；未核退款、成本與留存；10–11 月無收入，不能推論成長；AI 頭像／聲音授權與平台規範未核。	7天內用 3 張自有商品照各出 1 支 15 秒廣告，檢查口型、商品還原與可投廣告比例，再問 2 家同類報價，不出貨。	https://trustmrr.com/startup/intactshot.md	intactshot|2026-12
+2026-12-19 03:13	Snip Farm（snip.farm；TrustMRR slug snip-farm；未列創辦人；X 追蹤 0；1 人）	訂閱制 SaaS（AI 主題調研＋旁白插畫短片）	印度（IN；TrustMRR 國別欄；1 人）	輸入主題或方向→AI 做資料查找、腳本、插畫、旁白與剪輯，輸出可下載 Shorts；方案 7 天試用 US$5，Starter US$29／月（約 12 支）、Daily US$49／月（約 30 支）、Studio US$99／月（約 60 支）；Dodo Payments 收款	歷史、科學、太空與教育類 Shorts 頻道經營者；買「省下選題、查證與剪輯時間」	近30天 US$60.54；MRR US$49；累計 US$66.67；1 個有效訂閱；月度 2026-11 US$66.67；30 天訪客 12	2026-11~2026-12；2026-12-18 16:49:04 UTC 同步	A｜TrustMRR 串接 Dodo Payments	金額極小（僅 1 訂閱、30 天 12 訪客）；平台僅 11 月一個完整月；未核事實查核品質、版權與成本；不能當成長樣本。	7天內挑 3 個教育題材各產 1 支 60 秒短片，人工抽查事實與錯字率，記錄從選題到輸出的時間，不公布。	https://trustmrr.com/startup/snip-farm.md	snip-farm|2026-12
+2026-12-19 03:13	Idea to Motion（ideatomotion.com；TrustMRR slug idea-to-motion；創辦人 Jeet Soni；X 追蹤 14；1 人）	按量預付 SaaS（AI 動畫解說影片生成）	印度（IN；TrustMRR 國別欄；2026-04-17 成立；1 人）	輸入主題或既有錄音→AI 寫腳本、生成旁白、安排場景並輸出 MP4，也可接 Claude／Cursor／MCP；免費預覽，匯出 1080p 每分鐘 US$1、720p 免費，預付餘額、無訂閱；Dodo Payments 收款	獨立開發者、自媒體與小型團隊；買「做產品解釋或發表短片不用找剪輯師」	近30天 US$70；可用歷史 US$108（非完整累計）；MRR US$0、0 個有效訂閱；月度 2026-11 US$52.84、12 月 US$55；30 天訪客 860	2026-11~2026-12；2026-12-18 17:09:03 UTC 同步	A｜TrustMRR 串接 Dodo Payments	僅一筆按量付費小額樣本、無訂閱；未核退款與單筆金額；不能將整體營收歸給特定功能；免費預覽到付費轉換率未提供。	7天內用 3 段 30 秒自製講稿測輸出流程，記腳本錯字、旁白自然度與匯出耗時，不購買。	https://trustmrr.com/startup/idea-to-motion.md	idea-to-motion|2026-12
+2026-12-19 03:13	PlugKit（plugkit.co；TrustMRR slug plugkit；創辦人 Antoine Blanco；X 追蹤 6,736；地區未列）	訂閱制 SaaS（用 MCP 讓 ChatGPT／Claude 代操社群發文與回覆）	地區未列（TrustMRR 未填國別；2026-08-01 成立）	把 IG、TikTok、YouTube、Facebook、X、LinkedIn 等帳號接上，讓支援 MCP 的 AI 代理剪 Reels、排程發文、回覆留言與 DM、讀數據；7 天試用，Creator US$49／月、Pro US$97／月（年繳 10 個月價）；Whop 收款	自媒體創作者、品牌與代操代理商；買「不用學新後台，直接用自己的 AI 對話操作多平台社群」	近30天 US$19,559（+108.6%）；MRR US$19,836（+108.3%）；累計 US$32,078；396 個有效訂閱；月度 2026-09 US$629、10 US$4,883、11 US$14,103、12 月（未完）US$12,463	2026-09~2026-12；2026-12-18 18:02:28 UTC 同步	A｜TrustMRR 串接 Whop	平台未填國別與團隊規模；Whop 可能混有非訂閱付款；未核 churn、退款、模型成本與各平台 API 限制；12 月未完，不與完整月直接比。	7天內用 1 個測試 IG 帳號接 Claude MCP，測排程 3 篇＋回 5 則留言的流程與出錯率，不購買。	https://trustmrr.com/startup/plugkit.md	plugkit|2026-12
+2026-12-19 03:13	Czat.ai（czat.ai；TrustMRR slug czat-ai；創辦人 Michał Jaskólski；X 追蹤 3,588）	訂閱／預付制 B2C SaaS（波蘭語 GPT 聊天助理）	波蘭（PL；TrustMRR 國別欄；2023-05-18 成立）	波蘭語介面的 ChatGPT 式助手，支援文件理解、草擬文字、學習與圖像編輯；免費試用數次後 19 PLN／週、39 PLN／月或 348 PLN／年；Stripe 收款；B2C	波蘭語學生、教師與上班族；買「不必用英文也能直接問 AI 處理文件與寫作」	近30天 US$11,022（快照欄另列 US$11,069，+13.2%）；MRR US$9,723（+0.4%）；累計 US$375,273；1,051 個有效訂閱；月度 2026-01 US$13,373 → 2026-11 US$10,406、12 月（未完）US$6,795	2026-01~2026-12；2026-12-18 15:14:50 UTC 同步	A｜TrustMRR 串接 Stripe	兩欄近 30 天數字略有差異；未核 churn、退款與模型成本；月度自 1 月起上下波動，未回到年初高點；國別為平台自填。	7天內用 10 題台灣日常文件問題，測波蘭語同類產品的本地化切法與定價，評估繁中版題庫，不投放。	https://trustmrr.com/startup/czat-ai.md	czat-ai|2026-12
+```
+
+- 本輪掃描：TrustMRR 國別頁（TW／CN／HK／SG／JP／KR／IN 全 13 頁／TR／TH／VN／AE／ID／MY／PH／PK／BD／SA／UZ／KZ／GE／IL／LK／NP／KH／MM／QA／KW／BH／OM／JO／LB／AM／AZ／CY，HK／SG／TR／AE／PK 含 page=2）＋`api/ai/discovery` 新增／快增清單＋category/ai＋The AI Receipts 排行榜與 Shipped & Paid 名單交叉比對＋嘖嘖與中文網路搜尋。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory、Sweetee、Lineart.Ink、BestSkyTools、Halal Formosa）皆已收或排除；嘖嘖本輪新查為大廠或硬體（PHILIPS AI 小智囊、Loona、Vurbo Cake、iFLYTEK、meekee 已收、VocalLedger 已收），未見小型軟體 AI 新付款案。
+- 大陸 0 筆：TrustMRR CN 18 家已收或排除；中文搜尋結果多為公司 ARR／媒體口徑（C/D 級）或無支付平台驗證，未收新案。
+- 其他亞洲 3 筆（TR 1、IN 2）：IntactShot（TR；Dodo Payments A；近30天 US$34.50、MRR US$34.50、累計 US$40.50、1 訂閱）、Snip Farm（IN；Dodo Payments A；近30天 US$60.54、MRR US$49、累計 US$66.67、1 訂閱）、Idea to Motion（IN；Dodo Payments A；近30天 US$70、可用歷史 US$108、MRR US$0、0 訂閱、按量匯出）；三筆皆 2026-12-18 新鮮同步、單人、金額小。
+- 歐美對照 2 筆：PlugKit（地區未列；Whop A；近30天 US$19,559、MRR US$19,836、396 訂閱、累計 US$32,078、3 個月 $629→$4,883→$14,103 快增）、Czat.ai（PL；Stripe A；近30天 US$11,022、MRR US$9,723、1,051 訂閱、累計 US$375,273、2026 年月收多在 US$7.8k–14.8k）。
+- 去重：intactshot、snip-farm、idea-to-motion、plugkit、czat-ai 在 cases.md 均無舊 TSV 列或舊提及；維持排除或待核不重收：PhotoCraft（前輪已列）、Mentions.so（待核）、Blog2Video（待核）、tinyScale AI（待核）、RomeoSEO／Pishi（已收）、Vsub／MagicSlides／Apiframe（已收）、AI Designer／Local SEO Bot／Low Content AI／NotFair（前輪排除）、Mirage、Qoest、Presho（同步過時）、DevCredits（非 AI 產品）等。
+- 方法面：新的亞洲可驗證產品仍集中在單人生成影片／廣告小工具，金額 US$34–70／30 天；相對地歐美對照的 PlugKit 把 AI 代理接進既有社群平台、Czat.ai 賣本地語言 GPT 包裝，都靠既有工作流或語言介面收費，不靠新模型。
+- 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與成本；三筆亞洲合計近 30 天 <US$170；PlugKit 國別與團隊未列且為 Whop 口徑；Czat.ai 月度波動且 12 月未完。
