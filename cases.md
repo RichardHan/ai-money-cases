@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-19 10:48（台北；第 113 輪）
+最後更新：2026-12-19 11:00（台北；第 114 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2214,3 +2214,11 @@
 - 方法面：國別頁與新上架名單的新增 AI 多已收完，本輪缺口主要在 TrustMRR 國別欄空白的 AI 產品（ScaleMock、TrueSearch、search-visibility.ai），以及 category/ai 的長尾；另 MakerGain 12-18 新增多為歐美大型或公司口徑（Letterly、StackAI、Eigen AI、Portkey、Base44），小型可驗證者已由 TrustMRR 頁面交叉確認。
 - 風險面：五筆均為 TrustMRR 自填國別／團隊並以支付 API 驗證，未核 churn、退款、手續費與模型成本；亞洲僅 1 筆且累計 US$914、0 訂閱；Formato 僅 1 筆付款、TrueSearch 國別與網頁 Stripe 收入未驗證、search-visibility.ai 國別空白且僅 4 訂閱；Superpower for AI 收入自 2026-04 才開始且近 30 天下滑。
 
+## 第 114 輪（2026-12-19 11:00 台北）
+
+```tsv
+2026-12-19 10:59	Lumail	AI 電郵行銷 SaaS	美國	AI 草擬、分眾及排程電子郵件活動	小型 SaaS 與創作者付費管理受眾和發送活動	近30天 US$970（平台列 +48.6%）；累計約 US$3,006；MRR US$760；32 有效訂閱	2026-12-19 02:02 UTC 同步	A｜TrustMRR 連 Stripe API	平台自填一人；官網計價與平台描述口徑有異，利潤及 AI 單功能收入未核	七天內用合成名單和虛構活動比較兩版分眾及文案，不實際寄送	https://trustmrr.com/startup/lumail.md	lumail|2026-12
+2026-12-19 10:59	Convert Bank Statement	AI 文件轉檔 SaaS	英國	把 PDF 銀行明細或發票轉成可核對的 CSV／Excel	對帳人員為減少重打及清理格式付費	近30天 US$35.50；累計約 US$789；MRR US$35.50；4 有效訂閱	2026-12-19 02:17 UTC 同步	A｜TrustMRR 連 Stripe API	營運公司依官網 Crux AI Ltd. 與英國公司登記；團隊、毛利和單功能貢獻未核	七天內用三份合成 PDF 測日期、金額與借貸欄位，逐筆對帳	https://trustmrr.com/startup/convert-bank-statement.md	convert-bank-statement|2026-12
+2026-12-19 10:59	SAM AI Crew Member（反例）	AI 手冊問答與交接	波蘭	從遊艇設備手冊及班組紀錄找答案與交接資訊	遊艇船長或班組為減少查找及交接工時付費	2026-05／06／07／08 各 US$25.00／25.00／60.96／25.00；累計約 US$136；近30天 US$0；MRR US$0；0 有效訂閱	2026-05～2026-12；2026-12-18 21:12 UTC 同步	A｜TrustMRR 連 Polar API	歷史款項已過時／未核目前可重現；不證停業或其他收款，不能當安全操作指引，利潤未核	七天內用公開非關鍵設備手冊測五題引文頁碼及無資料時是否拒答	https://trustmrr.com/startup/sam-ai-crew-member.md	sam-ai-crew-member|2026-05~2026-12
+2026-12-19 10:59	Invoala（反例）	AI 文件與發票 SaaS	未核	把自然語言加工為可編輯發票、報價或收據草稿	小企業與自由工作者為文件與付款管理付費	2026-09 US$52.80、10 月 US$92.44；累計約 US$145；近30天 US$0；MRR US$0；0 有效訂閱	2026-09～2026-12；2026-12-18 23:12 UTC 同步	A｜TrustMRR 連 Polar API	九月資料部分逾三月，標已過時／未核；非停業證據，不能把整體營收歸 AI；利潤未核	七天內用三組虛構服務描述測漏填金額、稅別及 PDF 匯出，不寄送	https://trustmrr.com/startup/invoala.md	invoala|2026-09~2026-12
+```
