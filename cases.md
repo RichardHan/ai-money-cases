@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-20 04:06（台北；第 124 輪）
+最後更新：2026-12-20 06:06（台北；第 125 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2401,4 +2401,23 @@
 - 去重：pully-saju、tellus-tellers、michael-four-jp-apps、wechat-fde-moments、shuaiying-ai-logistics-quote 在 cases.md 均無舊 TSV 列或同鍵；前輪已收或排除不重收：Easy Cut（아티룸 이지컷，第 121 輪已收）、Raphael AI（第 123 輪待核）、James 每日名畫（前輪排除）、阿追 AI 影片站（第 122 輪已收）、叁柒 AI 技能包（第 122 輪已收）、燕云依／藍子魚／山芋（第 123 輪已收）、Vsub／Hirevire／MagicSlides／Apiframe／PlugKit（前輪已收或排除）。
 - 方法面：Pully 把命理報告做成 30 頁客製化文件並用 47 位命理師訓練檢查器，賣「比算命便宜且可追問」；Tellers 用固定時段預付券打破傳統電話占卜按秒計費，並以 AI Agent 3 週完成三平台；日本四 App 反例證明「做得出來」與「賣得出去」是兩個問題；大陸兩筆服務案例展示 FDE 的兩端——朋友圈私域可直接成交 50 萬，行業內行的小工具也能先收 5,000 元。
 - 風險面：5 筆皆為媒體引述或付費牆後作者自述（C／C+），無支付後台截圖；Pully 累計營收與月活為公司自述、未拆定價與付費轉換；Tellers 未公布回購率、獲客成本與 AI 成本；日本反例收入極小且未公開 App 名；大陸 FDE 與帥穎未具名、無發票或後台截圖，營業額與實收款非利潤。
+```
+
+## 第 125 輪（2026-12-20 06:06 台北）
+
+```tsv
+2026-12-20 06:06	阮克 AI 服裝換裝工作台（產品名未公開；作者「阮克」／原帖帳號「少年克」）	企業定制交付（服裝店 AI 換裝工作台與樣圖）／大陸	中國大陸（城市未揭露；1 人；FDE 航海學員）	受朋友介紹認識服裝店老闆，先用手機生成樣圖，再針對面料、褲長等細節反覆調整，交付換裝工作台與成圖，讓店家減少每天反覆換裝拍攝。	服裝店老闆；買「少掉重複換裝拍攝、直接用 AI 生成商品穿搭圖」	作者自述（生財有術精華帖 2026-12-06，經 yilearnai 摘要）：項目款人民幣 4,000 元已收到，已交付工作台和樣圖；未公布成本、後續維護費與長期使用效果	2026-12（原帖 2026-12-06）	C+：作者自述經第三方摘要；原文在付費牆、產品未具名、無金流截圖	一次性交付非訂閱，長期效果待驗證；未拆成本與退款；無發票或後台截圖	先用 3–5 張店內既有商品照做換裝小樣，當面給老闆看差異，再報一個可驗收的單店小單；交付含「面料／褲長」檢查表	https://yilearnai.com/ai-money/ruanke-ai-clothing-store-fde-4000	ruanke-ai-clothing-store-fde|2026-12
+2026-12-20 06:06	Allen 企業 AI 陪跑整包（產品名未公開；作者 Allen，16 年軟體開發與專案管理）	服務制 FDE／企業 AI 陪跑整包合約／大陸	中國大陸（城市未揭露；1 人；做過 16 年軟體開發與專案管理）	對跨境電商老客戶先做三輪 MVP、約 10 個業務工作台，前後三四個月，再談成每年幾十萬人民幣量級的多年期 AI 陪跑整包，按里程碑分期收款。	跨境電商企業主；買「由熟悉業務的顧問持續把 AI 落進日常流程」	作者自述（生財有術精華帖 2026-12-08，經 yilearnai 摘要）：簽下多年期企業 AI 陪跑合同，每年幾十萬人民幣量級、按里程碑分期收款；未公布實收進度、成本與客戶名	2026-12（原帖 2026-12-08）	C+：作者自述經第三方摘要；原文在付費牆、產品與客戶未具名、無合約或發票截圖	「每年幾十萬量級」是合約規模非已入帳，多年期不等於已收全額；未拆成本與回款進度	找一位有預算的老客戶先做 2–3 個兩週內可驗收的小工作台，用「先 MVP 再談年度陪跑」報價，而不是只按人天報	https://yilearnai.com/ai-money/allen-enterprise-ai-fde-annual-contract	allen-enterprise-ai-fde|2026-12
+2026-12-20 06:06	楊十八 AI 課件店自動產線（店名與產品名未公開；作者「楊十八」）	虛擬商品電商＋AI 內容生產自動化（小紅書課件店）／大陸	中國大陸（城市未揭露；1 人）	此前用一個多月跑通小紅書虛擬課件店；後花不到一個月把後端課件生產升級成基本自動化產線：定調與最終發布留給自己，中間環節交給 AI，一節課可穩定產出多類成品。	買課件的老師／家長／學生；買「拿來就能用的 AI 製作課件」	作者自述（生財有術精華帖 2026-12-06，經 yilearnai 摘要）：跑通課件店期間日入人民幣 100–300 元；自動化產線後未公布日收入、單價與成本	2026-11 至 2026-12（原帖 2026-12-06）	C+：作者自述經第三方摘要；原文在付費牆、店名與產品未具名、無後台截圖	日入區間非淨利；自動化後是否增收未揭露；未計流量與平台成本	挑一個自己熟的學科做 2–3 份樣張，掛小紅書／閑魚賣，先控制「定調—生成—人工檢查」三步，檢查過關才上架	https://yilearnai.com/ai-money/yang-wenxue-ai-courseware-production-line	yang-wenxue-ai-courseware-line|2026-12
+2026-12-20 06:06	Shaadi Movie（shaadimovie.com；創辦人 Praveen／X @veenonx；1 人）	一次性 AI 婚禮影片與寫真（印度婚禮場景，多語言）／其他亞洲	印度（TrustMRR 未列國別；以盧比定價、整合 Razorpay、網站支援 English／Hindi／Marathi／Bengali／Tamil；1 人）	上傳 2 張新人照片＋回答 4 個問題→生成 3D 動畫婚禮影片（30 秒至 3 分鐘，₹1,599–₹5,999）與 AI 婚紗／寫真照（₹70–₹699）；2026-12-12 上線，行動優先，7 天退款保證	印度結婚或紀念日新人；買「不用請動畫師等幾週，就能在 sangeet／reception 播放的客製婚禮影片」	TrustMRR 串 Razorpay API 核驗（同步 2026-12-19 17:20 UTC）：累計 US$77.01、近 30 天 US$77.01、近 7 天 US$59.69、MRR US$0；0 有效訂閱；估計 8 位使用者；一次性付款無訂閱	2026-12-12 至 2026-12-19（Razorpay 同步 2026-12-19）	A｜TrustMRR 串接 Razorpay	上線僅 7 天、金額小；0 訂閱與 MRR 是因為一次性付款；印度區與盧比計價，跨區需求未驗證；同時在 TrustMRR 掛售（開價 US$10,000）	用自己或朋友婚紗照做 1 張免費樣片，投印度婚禮 Instagram／Reels，先試 ₹1,599 的 30 秒影片單價是否願意買	https://trustmrr.com/startup/shaadimovie.md	shaadimovie|2026-12
+2026-12-20 06:06	SillyHost（sillyhost.cloud；創辦人未具名；1 人）	訂閱制託管（SillyTavern AI 角色扮演前端托管）／其他亞洲	泰國（TH；2026-02-17 成立；1 人；X 追蹤 0）	替用戶托管 SillyTavern（AI 角色扮演前端）：免自己裝 Termux／Node.js／Git，30 秒完成設定；方案 Wanderer US$9／月、Adventurer US$19／月	想在手機或平板上用 SillyTavern 但不願自己架環境的 AI 角色扮演玩家；買「安裝時間」	TrustMRR 串 Stripe API 核驗（同步 2026-12-19 21:21 UTC）：累計 US$582（近 12 個月 US$582、近 3 個月 US$282）、近 30 天 US$9（−93.8%）、MRR US$9、1 有效訂閱、近 30 天訪客 26、毛利率 80%	2026-02 至 2026-12（Stripe 同步 2026-12-19）	A｜TrustMRR 串接 Stripe	金額很小、近 30 天只剩 1 訂閱與 −93.8%；託管的是第三方程式（SillyTavern），非自研 AI 模型，受上游與合規變動影響；訪客來源未揭露	挑一個自己熟的開源 AI 工具，先賣「代架在雲端＋30 秒開通」月費，用免費額度引流到低價托管	https://trustmrr.com/startup/sillyhost.md	sillyhost|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals 全量）、`/api/ai/discovery`、國別頁（TW 5／CN 18／HK／SG／JP／KR／IN／TR／MY／TH／VN／ID／PH／AE／PK／BD）、各國國別頁新項 `.md` 核對、MakerGain 12-19（Gain 240–259）、OPC Report 12-19、The AI Receipts 非美榜 12-19、Antheia 12-19 十三案、1k.com.cn OPC、36氪 12-15～12-19、Neodrop 12-08、yilearnai AI 變現榜 12-05～12-16、阿里雲 OPC 12-17～12-18、Threads、嘖嘖、日本 note、中文網路搜尋。
+- 台灣 0 筆：TrustMRR TW 5 家（Renmory、Sweetee、Lineart.Ink、BestskyTools、Halal Formosa）仍為已收或排除；嘖嘖與台灣新聞仍為硬體／大廠或無金額；Threads @ella.ai.create.tw 12-19 重貼「每月約 7.3 萬台幣」與先前口徑矛盾、無後台截圖，維持待核；MindThread 僅方案價無付費人數，維持待核。
+- 大陸 3 筆：阮克 AI 服裝換裝工作台（C+；生財有術 12-06 經 yilearnai；首單實收人民幣 4,000 元）、Allen 企業 AI 陪跑整包（C+；生財有術 12-08 經 yilearnai；多年期每年幾十萬人民幣量級、按里程碑分期）、楊十八 AI 課件店自動產線（C+；生財有術 12-06 經 yilearnai；跑通期日入人民幣 100–300 元）；孫策 GEO 企業服務（12-07 自述累計七位數以上）未拆金額與客戶、列下輪候選不重收。
+- 其他亞洲 2 筆：Shaadi Movie（印度；Razorpay 經 TrustMRR 核驗 A；2026-12-12 上線，累計／近 30 天 US$77.01、近 7 天 US$59.69、MRR US$0、0 訂閱、估 8 位使用者、一次性付款；掛售 US$10,000）、SillyHost（泰國；Stripe A；累計 US$582、近 30 天 US$9 −93.8%、MRR US$9、1 訂閱、近 30 天訪客 26；小額下滑反例）。
+- 去重：ruanke-ai-clothing-store-fde、allen-enterprise-ai-fde、yang-wenxue-ai-courseware-line、shaadimovie、sillyhost 在 cases.md 均無舊 TSV 列或同鍵；前輪已收或排除不重收：Laper／Postiz／Apiframe／Vsub／MagicSlides／SoundBoost／ClaudeKit（AgentKit）／Advanced GSC MCP（12 月同步頁已下線，前輪 MakerGain 已見）等；Rocco Works（同為 Praveen／Veen 作品，Dodo 驗證 US$77.05 但賣家自述「尚無真實營收」、已掛售 US$30,000，列下輪反例候選）；Qoest（同步 2026-03 已過時）、Outclass（前輪金額過小）、Jobhuntify（非 AI）、Mediaboost（PR／外鏈服務非 AI 核心）、hiFlatmate／ReviewLabs（非 AI）。
+- 方法面：阮克與 Allen 示範 FDE 的兩種開單路徑——從實體店老闆的日常動作做小樣收 4,000 元，以及從老客戶先做 MVP 再談多年期整包；楊十八示範「店跑通後先把生產線自動化」而不是急著擴店；Shaadi Movie 把婚禮動畫拆成 ₹1,599 起的一次性數位商品並用 5 種印度語言＋Razorpay 降低付款摩擦；SillyHost 則是「替人托管開源 AI 前端」的微型訂閱，驗證有人付但天花板極低。
+- 風險面：大陸 3 筆皆為付費牆後作者自述經 yilearnai 摘要（C+），無後台截圖、產品未具名，金額為項目款、合約規模或日收入區間而非淨利；Shaadi Movie 上線僅 7 天、US$77 且 0 訂閱為一次性付款設計，不能外推；SillyHost 近 30 天 −93.8%、僅 1 訂閱，且依賴第三方程式；TrustMRR 國別欄為自行填寫，Shaadi Movie 未列國別。
 ```
