@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-19 22:17（台北；第 120 輪）
+最後更新：2026-12-19 23:04（台北；第 121 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2335,3 +2335,12 @@
 - 去重：leadmore-ai、pengqingyun-ai-drama、liblibai-lovart、li-yizhou-ai-course、dealrun 在 cases.md 均無舊 TSV 列或舊提及；維持排除／待核不重收：tinyScale AI、PngTuberMaker、Looktara、Veo3 Gen、SheetAI.app、MoeMail、ZocialComment、Blog2Video、Tanlearn、X-Math AI、SeekSocial、Adverse Monitor、Hokai、DirectRoles、Postiz、Laper、Skillry、VirtualJK 等（已收、前輪排除或金額過小）。
 - 方法面：本輪補上中文 AI 實戰平台的三種層級：Leadmore 是「單人 SaaS 先建社群後做產品、0 投流」；彭青雲是「失業後轉 AI 承製、一人公司接海外短劇」；LiblibAI 是「公司規模化 ARR 對照」；李一舟是「低價課爆賣後口碑與平台合規崩壞的關停反例」；Deal Run 是「垂直行業 AI 工具靠 ChatGPT／Claude 分發並用照片估修繕費」。
 - 風險面：4 筆大陸均無支付 API 後台（B／B／D／C），ARR 與銷售額為自述或第三方估算；兩筆主數據逾 3 個月（2024-02～2026-08），全數標「已過時」；LiblibAI 為公司口徑且非小團隊；李一舟已關停不可直接複製其模式；僅 Deal Run 為 Stripe 支付 API 驗證（A），但僅 23 訂閱且近 30 天營收 −17.3%。
+
+## 第 121 輪（2026-12-19 23:04 台北）
+
+```tsv
+2026-12-19 23:04	EbookStudio	訂閱制｜電子書寫作與排版	德國	AI 擬稿、產封面及排版，輸出 EPUB、PDF 或 DOCX。	創作者或小型商家為縮短從題材到可編輯電子書的時間付費。	US$29 近30天；US$29 累計；US$29 MRR；1 有效訂閱。	近30天及快照；Stripe 同步 2026-12-19 20:54 台北	A｜TrustMRR 串接 Stripe	單人為產品資料自述；不等於讀者購書或創作者獲利，成本、利潤未核。	7 天內用合成素材做五頁指南，分別匯出 PDF／EPUB，比較錯頁、引用及人工修訂時間。	https://trustmrr.com/startup/ebookstudioai.md	ebookstudioai|2026-12
+2026-12-19 23:04	SwiftCut	訂閱制｜短影音自動剪輯	美國	將長影片轉為可編輯短片；辨識候選片段及關鍵畫面並輔助重構鏡頭。	創作者或剪輯團隊為先拿到可校對的片段候選、減少走查時間付費。	US$1,036 近30天；US$18,635 累計；US$991 MRR；40 有效訂閱。	近30天及快照；Stripe 同步 2026-12-19 22:58 台北	A｜TrustMRR 串接 Stripe	平台的本次摘要快照會隨重同步改變；非單一剪輯功能營收，利潤及團隊規模未核。	7 天內用同一支合成錄影比較人工與工具選出的三段，記漏剪及修訂分鐘。	https://trustmrr.com/startup/swiftcut.md	swiftcut|2026-12
+2026-12-19 23:04	Transcrip	訂閱與按量｜錄音逐字稿	尼加拉瓜	將麥克風或瀏覽器錄音轉為可搜尋逐字稿與 AI 摘要。	記錄會議或研究的使用者為較長用量、查找與整理付費。	US$22.93 近30天；US$113 累計；US$20.93 MRR；7 有效訂閱。	近30天及快照；Stripe 同步 2026-12-19 18:05 台北	A｜TrustMRR 串接 Stripe	平台國別，非客戶國別；付費來源未按功能拆，利潤、團隊規模未核。	7 天內以同一段合成語音比對麥克風與分頁收音，記漏字及整理分鐘。	https://trustmrr.com/startup/transcrip.md	transcrip|2026-12
+2026-12-19 23:04	Transcribe Video to Text（反例）	字幕與逐字稿工具｜歷史付款、近30天歸零	羅馬尼亞	將影片音訊轉成可複製逐字稿與字幕。	創作者或整理者為少做手動打字與字幕對齊付費。	US$26.66 累計（2026-06 US$14.66；2026-09 US$12）；近30天 US$0，MRR US$0、0 有效訂閱。	2026-06～2026-12；Polar 同步 2026-12-19 18:15 台北	A｜TrustMRR 串接 Polar	近30天無入帳不等於歇業；產品頁仍可讀。歷史收入、成本及轉換不能外推。	7 天內用三段合成影片比較文字準確度、字幕時間軸及真正可交付的修正量。	https://trustmrr.com/startup/transcribe-video-to-text.md	transcribe-video-to-text|2026-06~2026-12
+```
