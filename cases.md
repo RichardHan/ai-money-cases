@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-20 00:11（台北；第 122 輪）
+最後更新：2026-12-20 02:04（台北；第 123 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2362,4 +2362,24 @@
 - 去重：mirr-mirra、sanqi-ai-skill-pack、pei-ai-courseware-store、zeyan-ai-teaching-workbench、yideng-ai-drawing-miniapp 在 cases.md 均無舊 TSV 列或同鍵；辰風 AI Agent 工具（1,000+ 付費用戶）前輪已列排除不重收；館長／Ncurator 第二月無金額、微信商戶被封，維持待核；ReplyAgent.ai 為美國水牛城公司（Tracxn），不列大陸；TrustMRR CN 18 全為已收或排除。
 - 方法面：Mirr 是「把產品當自己第一個使用者、每篇貼文即 demo」的內容行銷自銷循環，且在 5 個月停滯後靠加 1 名成員與 Stripe 年繳方案重新拉高；叁柒與裴同學示範低價技能包／教輔先用小額訂單驗證，再把買家導私域或擴店；澤言與一登示範「砍功能到單一垂直交付」與「C 端小程序轉企業服務」的兩條路。
 - 風險面：4 筆大陸均為付費牆後作者自述經 yilearnai 摘要（C+），無後台截圖、產品未具名且其中 2 筆僅付費人數無金額；Mirr 的 Stripe 數字經二手引述，合計收款含年繳預收、不可當 MRR，Polar MRR 近 30 天 −24.5%、Polar 月收連 10 個月下滑，且團隊已非 1 人。
+```
+
+## 第 123 輪（2026-12-20 02:04 台北）
+
+```tsv
+2026-12-20 02:04	阿金 AI 短視頻代運營（愛復盤聯合創始人@阿金；客戶為財經博主 IP）	服務制代運營（數字人＋AI 剪輯：財經博主短視頻）／大陸	中國大陸（城市未揭露；團隊探索約 3 個多月）	數字人＋AI 剪輯替財經博主做短視頻代運營：每客戶每月交付 25 條約 3 分鐘影片；客戶只需配合拍 3–4 組訓練數字人的素材；選題、文案、口播剪輯由 AI 主導（剪輯約 80% 自動化），一名編導可服務 6–7 個 IP；報價沿革 7,980 元不包效果 → 統一 12,800 元／月＋10% 分潤	財經博主／IP；買「穩定產出且比自己做得好」的短視頻，並用後端分潤綁定成長	媒體引述創作者自述（運營研究社 2026-12-18，經網易轉載）：探索 3 個多月已月入人民幣 10 萬元+；單客戶月費人民幣 12,800 元＋10% 佣金；一編導服務 6 個 IP 月收 7–8 萬、扣剪輯與算力成本 2–3 萬；後端分潤在一名泛財經 IP 客戶得到驗證（9 條片 3 條爆款，新帳號半個月營收 20 多萬元）	2026-09 至 2026-12（報導 2026-12-18）	C：媒體引述創作者自述；無店鋪／支付後台截圖	月入 10 萬+ 為服務費收入非利潤；單客戶成本 2–3 萬使服務費利潤不高，真正看後端分潤但僅一例；客戶數、續約與分潤實收未公開	用同一財經博主 10 條舊片做對照：AI 數字人重製 3 條、計每條製作時間與人工修正，先談 1 個月試單	https://www.163.com/dy/article/LEEK761F0511DBV1.html	ajin-ai-shortvideo-agency|2026-12
+2026-12-20 02:04	Aesty（aesty.ai；共同創辦人 Nadia Zueva（CEO）與 Andrei Rychkov（CTO），夫妻檔工程師）	iOS 訂閱（AI 衣櫥／虛擬試衣與穿搭規劃）／其他亞洲	阿拉伯聯合大公國杜拜（夫妻 2 人；公司 2025-06 註冊於新加坡；獲 Antler 未披露金額投資）	對鏡自拍生成替身與色彩分析；拍舊衣或掃手機相簿建數位衣櫥；把穿搭截圖轉成貼身試穿圖；週計畫器與 AI 造型師；缺單品才導購；iPhone App 內購週／月／年，另有 aesty.ai/quiz 網頁測試直接賣 1／4／12 週訂閱與客製 PDF	想整理衣櫥、先看試穿再買衣的 iPhone 女性用戶；買「用舊衣與截圖先試穿、只補缺口」	RevenueCat 經 TrustMRR 核驗（同步至 2026-09-22）：MRR US$10,064（688 有效訂閱）；近 30 天 US$6,778；累計 US$67,971；月收 2026-01 峰值 US$8,953、07 低點 US$4,771 後回升；介面金鑰於 2026-09-22 後過期停更	2026-01 至 2026-09-22（已過時逾 3 個月）	A｜TrustMRR 串接 RevenueCat（已過時）	主資料停在 2026-09-22 且金鑰過期，非現況；MRR 與近 30 天現金口徑不同；買量、模型成本、利潤未披露；商店評分 73 個 4.4 星、官網自稱 60k+ 下載未核	用 10 張自己衣櫃與穿搭截圖跑一次替身＋試穿，量「淡水洗」與合身誤判；再測網頁 quiz 的倒數付費牆轉換	https://makergain.com/zh-tw/reports/aesty-profile/	aesty|2026-09
+2026-12-20 02:04	AllthingsPM（allthingspm.app；TrustMRR slug allthingspm；創辦人 Arpit Ranjan／heyarpit；X 追蹤 42；1 人）	訂閱制 B2C（AI 產品經理課程與面試準備）／其他亞洲	印度（IN；2026-08-08 成立；1 人自籌）	AI PM 課程（16 章、109 課、約 34 小時；以 604 個 AI PM 職缺、95 家公司校準）＋語音／視訊 mock interview＋履歷配對 PM 職缺；免費、US$12／月、US$108／年、5 天 Pro 試用與推薦計畫；App 建於 Expo／React Native	轉職或想進 AI PM 的產品經理與求職者；買「跟上 AI PM 課程與按需面試練習」	Dodo Payments 經 TrustMRR 核驗（同步 2026-12-19 12:59 UTC）：近 30 天 US$445（+283.0%）；MRR US$153（+42.5%）；15 有效訂閱；累計 US$791（2026-10 US$237、11 月 US$195、12 月 US$359）	2026-10 至 2026-12-19（即時）	A｜TrustMRR 串接 Dodo Payments	金額小；平台自填國別／團隊；無 churn、退款、模型成本；官網稱 3,619 使用者為自述	用一份 AI PM 職缺 JD 跑 3 題 mock interview，比較回饋與真人練習的差距；再測免費轉 Pro 的卡點	https://trustmrr.com/startup/allthingspm.md	allthingspm|2026-12
+2026-12-20 02:04	ChatGPT Pro Tools（gptprotools.com；TrustMRR slug chatgpt-pro-tools；創辦人 Nikita Suiazov；1 人）	瀏覽器擴充訂閱＋買斷（整理 ChatGPT 對話紀錄）／歐美對照	烏克蘭（UA；2025-08-19 成立；1 人自籌；支援 Chrome／Edge／Firefox、7 語言）	在 ChatGPT 網頁內加全螢幕工作區：搜尋、日期與標籤篩選、批次操作、AI Tags 自動分類整個歷史；私有筆記、儲存回覆、螢光筆、提示詞範本、匯出 PDF／DOCX／Markdown／TXT／JSON；免費安裝，Pro US$4.99／月、US$49.99／年或 US$99.99 買斷；Chrome 商店 4.7／5、約 3,000 使用者	對話累積數百至數千則的重度 ChatGPT 使用者；買「找得回舊對話、批次整理與匯出」	Paddle 經 TrustMRR 核驗（同步 2026-12-19 17:28 UTC）：近 30 天 US$1,466（+14.1%）；MRR US$589（+9.7%）；110 有效訂閱；累計 US$4,938；月收 2026-07 US$280 逐月升至 11 月 US$1,415	2026-06 至 2026-12-19（即時）	A｜TrustMRR 串接 Paddle	平台風險：OpenAI 任何一季都能原生加入歷史管理；金額小；成本與退款未列；單一創辦人自填資料	裝擴充後拿自己 200 則以上對話測 AI 標籤準確度與匯出格式，估省下的搜尋時間再決定是否付 US$4.99	https://trustmrr.com/startup/chatgpt-pro-tools.md	chatgpt-pro-tools|2026-12
+2026-12-20 02:04	Synta（synta.io；創辦人 Vik；Flippa 掛牌中）	訂閱＋AI 點數制（n8n 工作流生成／除錯 MCP）／歐美對照	德國（GitHub 與業務標示 DE；公開僅列創辦人 Vik，姓氏與團隊人數未揭露）	在網頁端用自然語言生成 n8n 工作流原型，再以 Synta MCP 接入 Cursor／Claude Code 等 9 類客戶端，直接寫入用戶自己的 n8n、代按手動觸發器、讀回節點即時輸出並重寫報錯配置；Standard US$34／月（150 credits、10 個 AI 工作流）、Pro US$67／月（450 credits、團隊協作）、3 天試用 40 credits；GitHub 僅開源提示詞規則	用 n8n 搭自動化的開發者與團隊；買「不用手動觸發、貼 500 行報錯 JSON，就能把 AI 生成的流程改到跑通」	歷史 Stripe 核驗快照（Aiolum 留存／TrustMRR）：截至 2026-08-06 累計 US$122,329、MRR US$11,019、230 訂閱；2026-06-01 MRR 峰值近 US$15,000；Flippa 掛牌 2026-12-19：MRR US$8,532（−逾 40%）、整體流失率 12%、要價 US$300,000；官網稱 16,374+ 用戶	2025-12 至 2026-12-19（主數據 2026-08-06，部分已過時）	B+：歷史 Stripe 核驗快照經 Aiolum／MakerGain 保存；現況 MRR 與流失率為 Flippa 賣家自述	自 2025-12 掛牌後多次調價仍未成交；收入回落原因未證實（官方 n8n Assistant 7 月下場、流失或競品分流）；MCP 效果僅官網與社群帖自述；成本、退款、利潤未披露	用一個含手動觸發器的 n8n 流程，比較「手動貼報錯給 Claude」與 Synta MCP 自動試跑改錯，計來回次數與時間	https://makergain.com/zh-tw/reports/synta-profile/	synta|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals 全量）、`/recent`、國別頁（TW 5／CN／HK／SG／JP／KR／IN／TR／MY／TH／VN／ID／PH／AE 等）、OPC Report 12-19 四篇、MakerGain 12-19（Gain 250–259）、VAQIRA 12-19、Solo100K、AI Bacon、阿里雲開發者社區 12-18、運營研究社 12-18（網易）、36氪 12-18、V2EX／linux.do、嘖嘖、Threads、CubeLV 12-19、日本 note、中文網路搜尋。
+- 台灣 0 筆：TrustMRR TW 5 家仍為已收或排除；嘖嘖 12 月新案仍為硬體或大廠（PHILIPS AI 小智囊 12-18 募資成功、SHARP Poketomo、BodyPark ATOM 等）；Threads／新聞未見具名新金額；MindThread 僅方案價無付費人數，維持待核。
+- 大陸 1 筆：阿金 AI 短視頻代運營（C；運營研究社 2026-12-18；財經博主短視頻代運營人民幣 12,800 元／月＋10% 佣金，探索 3 個多月月入 10 萬+；後端分潤僅一例，收入非利潤）。
+- 其他亞洲 2 筆：Aesty（杜拜／新加坡；RevenueCat A；MRR US$10,064、688 訂閱、累計 US$67,971、近 30 天 US$6,778；同步停在 2026-09-22 金鑰過期，已過時）、AllthingsPM（IN；Dodo Payments A；MRR US$153、15 訂閱、近 30 天 US$445 +283%、累計 US$791）。
+- 歐美 2 筆（對照）：ChatGPT Pro Tools（UA；Paddle A；MRR US$589、110 訂閱、近 30 天 US$1,466 +14.1%、累計 US$4,938）、Synta（DE；B+；歷史 Stripe 累計 US$122,329、MRR 6 月近 US$15k 回落至 12-19 Flippa 自述 US$8,532、流失 12%、掛牌 US$300k）。
+- 去重：ajin-ai-shortvideo-agency、aesty、allthingspm、chatgpt-pro-tools、synta 在 cases.md 均無舊 TSV 列或同鍵；前輪已收／排除不重收：Blort AI（12-17 已收 blort-ai|2026-12）、AskStanley AI（12-19 已收）、Car Dealer Tracker（12-16 已收）、Morphy／Productsfarm（第 117 輪）、Stateshift（第 44 輪，阿里雲 12-18 為同一案）、Speel／Livity（口徑矛盾維持待核）、館長／Ncurator（仍無金額）。
+- 方法面：阿金示範「賣結果＋後端分潤」的服務層，AI 只取代剪輯與數字人；Aesty 是夫妻檔用高頻短片與網頁 quiz 倒數付費牆在免費試衣紅海中收訂閱，卻在掃相簿功能上線 9 天後金鑰過期斷更；AllthingsPM 把職缺 JD 當課程更新來源、以模擬面試收低價訂閱；ChatGPT Pro Tools 專吃巨頭產品歷史管理的盲點且零模型成本（只整理不生成）；Synta 則示範寄居平台（n8n）的 MCP 工具被宿主原生功能擠壓後掛牌求售。
+- 風險面：大陸 1 筆為媒體引述創作者自述（C），無支付後台截圖，月入 10 萬+ 非利潤；Aesty 主資料已過時逾 3 個月且金鑰過期；AllthingsPM 金額小（累計 US$791）；ChatGPT Pro Tools 與 Synta 均依賴宿主平台（OpenAI／n8n）功能變動；Synta 現況 MRR 與流失率為 Flippa 賣家自述，累計營收為歷史 Stripe 快照非現況。
 ```
