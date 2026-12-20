@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-20 14:10（台北；第 130 輪）
+最後更新：2026-12-20 16:16（台北；第 131 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2508,3 +2508,19 @@
 - 去重：hori-ai、unser-weihnachtsfilm、ai-tandian-video-service、ai-corporate-video、monochrome-collage-app 在 cases.md 均無舊 TSV 列或同鍵；前輪已收／排除不重收：Stateshift（第 44 輪；阿里雲 12-18 為同一案）、Heyron（第 27 輪；阿里雲 12-08 為同一案）、Nordpolgruß（第 44 輪／12-14；同為 AI 聖誕影片）、Frontrun（已收；阿里雲 12-09 為同一案）、TonePerfect（無國別、前輪待核）、Pika.style／SheetAI／Veo3 Gen／GoStudio／SiteGPT（前輪排除或待核）、18 歲腹肌打分 App（前輪待核）、館長／Ncurator（V2EX 12-18 第二月仍無金額，待核）、AI 圖轉 3D 打印（阿里雲第 80 篇，數據停在 2026-05 已過時，未占額度）、AI 手抄報（第 83 篇，單連結累計 1.2 萬份×5 元，金額小）、TrustMRR 新項 Carpi／Maybole.ai／PuckBrain／Glance／webuildresume／Built with Muse／Hokai／Storeradar／InstaDM／Field Bend（非 AI 或金額小，未收）。
 - 方法面：Hori AI 把「排盤計算」與「LLM 說話」拆開，賣的不是算命而是「不會前後矛盾地陪你追問」；Unser Weihnachtsfilm 證明 AI 讓製作變便宜後，護城河移到「有截止日期的送禮＋逐國小額廣告＋付款前先送海報」；兩個大陸服務案都把 AI 放在懂行的人後面（探店靠每週進店拍空鏡與逐幀挑錯，宣傳片靠 10 年客戶名單與抽卡篩片）；單色拼貼反例說明下載量、月活與付費是三層漏斗，玩法型產品供給一斷就掉。
 - 風險面：Hori AI 為公司媒體口徑、9 人非一人、無支付後台；Unser Weihnachtsfilm 是營收非淨利、無訂閱、12/22 截單、利潤待審、個人頁不公開；大陸 2 個服務案皆為媒體轉述公開報道（C），無後台截圖，峰值不等於月均；單色拼貼 App 的 US$5,000 是第三方估算、產品未具名、收購價未公開；所有金額皆非淨利。
+
+## 第 131 輪（2026-12-20 16:16 台北）
+
+```tsv
+2026-12-20 16:16	蔥花投研（徐翀；非凡產研 2026-12-07 圓桌訪談；公司名與城市未揭露）	B2B 訂閱制（REITs 金融數據庫＋API＋金融領域 Agent）／大陸	中國大陸（城市未揭露；徐翀 1 人；公司成立約 2 年；自稱從寫程式、工程化、運維到硬件採購全一人）	只切基礎設施公募基金（REITs）細分賽道、只做 To B：提供 REITs 金融數據庫、API 接口與金融領域 Agent，客戶為國企與大行（點名中信、國泰君安這類，共 40–50 家）；運維多容器化、數據檢查與策略修正高度自動化；主動放棄私有化部署、定製開發與諮詢案，避免鋪人與長賬期；只有 5,000–6,000 粉絲，專寫最難的內容沉澱圈內有支付能力的讀者	國企、銀行等金融機構（To B）；買「REITs 細分數據、API 與拿來就用的領域 Agent」	媒體訪談創辦人（非凡產研 2026-12-07）：年營收「接近 500 萬元」，自稱「離千萬營收還有距離，但一半可能是接近的」；訂閱制，一家公司一年收 10 萬元，也有客戶開到七八十萬元、接近 100 萬元一年；上手先拿現金；公司成立約 2 年、首年盈利；40–50 家 B 端客戶；無 MRR／訂閱數／後台截圖	2026-12（訪談 2026-12-07；口徑為成立約 2 年至今的年營收）	B：創辦人於媒體圓桌自述、非凡產研整理；無支付後台或截圖	營收為訪談自述未經第三方核；只給年營收與客單區間，無 MRR、訂閱數、續約率與淨利；AI Agent 佔營收比重未拆（數據庫與 API 可能佔多數，不可推論單一功能）；團隊是否始終一人未核（文內另提到兼職與互助夥伴）；客戶名稱僅以「中信、國泰君安這類」舉例	挑一個自己待過的窄產業（如 REITs、集裝箱運價、地方債），先做一份只有公開數據的查詢頁＋API 試用，向 5 家圈內機構報年費（先賣再寫）；不接定製開發	https://ffcap.cn/research/20261207a0bm3o00	conghua-touyan|2026-12
+2026-12-20 16:16	Ride FX（共同創辦人 Evan Coxon 16 歲、Jack Heuser 17 歲；CNBC Make It 2026-12-12；反例：熱潮快速消退）	訂閱制 Web App（上傳電動自行車影片→AI 換背景成冰湖、雪山、遊戲場景）／歐美對照	美國（US；愛達荷州 Boise；2 名高中生；2026-09-10 起念、09-27 熬夜建站、09-28 發 TikTok）	用 Higgsfield AI 換背景，自己以 vibe coding 做網頁應用，讓不懂 AI 的人上傳影片、下載生成結果；TikTok 發 17 秒示範片（車庫拍的電動單車放進冰湖、雪山、Fortnite 類場景）爆紅導流；月費 US$5–69，主要收入來自 TikTok 上的電動自行車騎士	想拍炫酷騎行短片的電動自行車玩家；買「一鍵把自家影片換到去不了的地點與遊戲場景」	CNBC Make It 2026-12-12：CNBC 查閱的文件顯示 2026-10-01 單日銷售逾 US$22,700；Coxon 自述累計（受訪前週日）US$94,400、約 65% 利潤率、與 Heuser 50/50 分帳；訂閱 US$5–69／月；目前每日銷售降至約 US$400 且可能繼續減少；無支付 API 驗證	2026-09-27～2026-12（報導 2026-12-12）	B：CNBC 查閱文件支持單日數字；累計、利潤率與分帳為創辦人自述；無支付平台直連	2 名高中生小團隊（非一人）；累計與利潤率為自述未經第三方核；US$94,400 為累計營業額非淨利，Higgsfield AI、TikTok 抽成與其他成本未公開；無自研模型，賣點是場景與爆紅時機；單日 US$22,700 為尖峰不可當月均；非亞洲，僅作對照與反例	找一個已有付費玩家但成品一成不變的社群（單車、釣魚、健身），用現成圖生 video API 做 3 支場景示範片先測點擊，有單再包訂閱頁；不先寫完整 App	https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html	ride-fx|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals）與 `/api/ai/discovery`（recentlyAdded／fastestGrowing）、21 個國別頁新 slug 批次 `.md`（篩 Dec 同步且累計 ≥US$200）、Antheia RSS 12-18～12-20、Solo100K、The AI Receipts、MissumAI、OPC Report 12-17～12-19、MakerGain 12-18～12-19、非凡產研 12-03／12-07／12-17、36氪 12-15 OPC 與 12-20、阿里雲 OPC 第 94–96 篇、今日女報、AI創業之家、DBD APP 12-19～12-20、eopla 50504／50510、note.com 12-19～12-20、Threads、VAQIRA 12-19／12-20、NeewP RSS 12-20、嘖嘖週報 12-18。
+- 台灣 0 筆：TrustMRR TW 5 家仍為已收或排除；嘖嘖 12/12～12/18 新案與破百萬名單 AI 僅硬體／家電（LARMI Ai7 手錶、BodyPark ATOM、Poketomo 等）；Threads @dev_anywhere（月收六位數、未具名、無截圖）與 @compoundwater（12 款 App、僅榜名與 1,000+ 用戶）皆無可去重產品名與付款證據，維持待核。
+- 大陸 1 筆：蔥花投研（B；非凡產研 12-07；年營收接近 500 萬元、40–50 家 B 端客戶、單客 10–100 萬元／年、首年盈利；AI 佔比未拆）。
+- 其他亞洲 0 筆：TrustMRR KR／JP／SG／IN／TR／MY／TH／VN／AE 等國別頁新 slug 多為 US$0–數百或已排除（AgentPlanners HK 累計 US$93.90、Outclass IN 累計 US$45、Mediaboost SG 非 AI）；DBD 12-20 알크퀘스트 15 App 11 月僅 ₩3 萬；eopla 50504／50510 無營收金額。
+- 歐美對照 1 筆（反例）：Ride FX（US；B；CNBC 12-12；10-01 單日 US$22,700、累計 US$94,400、約 65% 利潤率、現每日約 US$400）。
+- 去重：conghua-touyan、ride-fx 在 cases.md 均無舊 TSV 列或同鍵；阿里雲 OPC 第 96 篇長沙 AI 旗袍店已於第 128 輪以 changsha-ai-qipao|2026-09 收錄，不重收；OPC 第 95 篇焦慮管理 App（未具名、英國）與第 94 篇 18 歲腹肌打分 App 維持待核；36氪 12-15 劉小排 Raphael AI（無後台）與 James 每日名畫（累計約 10 萬元、非 AI 付費主體）不入庫；非凡產研 12-17 校園筆記小程序（未具名、月約 1.5 萬元）與球星卡小程序（未具名、非 AI 主體）不入庫；OPC Report 12-17～12-19 已收 DistilBook／Murmur／Orato／VoxNow／FootballGPT／Skillry／Facecam／MailCheap（非 AI）等；Antheia 12-20 三例（Morphy、Productsfarm、TAXX）、MissumAI 13 例、The AI Receipts、Solo100K 皆已收或非亞洲；NeewP RSS 12-20 中國獨立商業 App 新項僅標價（¥9.90–19.90）無付費數，待核。
+- 方法面：蔥花投研證明 To B 的「窄產業數據＋API＋Agent」能靠 40–50 家國企與大行做到年收近 500 萬元，且一人刻意放棄定製與諮詢才守住不鋪人；Ride FX 則是把現成生成模型包成「一鍵換場景」＋TikTok 17 秒示範片，三週起量、兩個月見頂後每日剩約 US$400——AI 降低的是製作門檻，收入壽命由題材新鮮度與平台流量決定。
+- 風險面：蔥花投研為創辦人媒體自述（B），無 MRR、訂閱數、續約率與淨利，AI 佔營收比重未拆；Ride FX 為兩名高中生小團隊，單日數字有 CNBC 查閱文件、累計與 65% 利潤率為自述，成本與熱潮後走勢未經第三方核；兩筆金額皆非淨利；本輪台灣與其他亞洲 0 筆。
