@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-20 10:20（台北；第 127 輪）
+最後更新：2026-12-20 10:59（台北；第 128 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2460,4 +2460,13 @@
 - 去重：guitar-tone-ai-params、daily-masterpiece-james、pradeep-kushwaha-ai-apps、joseon-squad、contextbolt 在 cases.md 均無舊 TSV 列或同鍵；Tide 潮汐、Moniit、館長 Ncurator（V2EX 12-18 仍有用戶私聊充值但無金額）維持待核不重收；VectoSolve（FR；Stripe A：近 30 天 US$2,669、MRR US$1,617、262 訂閱、累計 US$24,020；Stripe 金鑰 2026-11-24 過期後日收顯示 US$0）與 Stacker（US；B；28 天約 US$50K 現金、自報真實 MRR 約 US$23K）本輪查到但未占額度；Raphael AI（Liu Xiaopai，36氪 12-15 仍為媒體口徑年收千萬人民幣、無付款後台）維持待核。
 - 方法面：亞洲 4 筆都不是技術突破而是「格式＋分發」——吉他工具把老師傅音色經驗結構化成查詢；Pradeep 用結果型圖示＋ASO 做一週小 App；Joseon Squad 把「進榜感謝文」丟 Threads 台灣社群，單日 60 份大於先前廣告；每日名畫反證「得獎＋流量 ≠ 剛需付費」，James 改靠 YouTube 導流。
 - 風險面：吉他工具數據 6 月已 3 個月以上過時、產品未具名、營收非淨利；每日名畫非生成式 AI 產品（AI 為開發工具），十年 10 萬元是人民幣且未扣成本；Pradeep ₹1.5 lakh 僅約 US$1,700 且為含廣告毛收、廣告與內購未拆；Joseon Squad 單日 60 份約 ₩66,000（US$45）、上線僅數日排名已回落、整體虧損；ContextBolt MRR 小、創辦人自述月收與驗證月收有口徑差、單一平台口徑。
+```
+
+## 第 128 輪（2026-12-20 10:59 台北）
+
+```tsv
+2026-12-20 10:59	Dial Bridge	代建與維運語音接待	美國	為服務商代建語音接待，回答來電、整理摘要並處理預約或轉人工。	服務業小公司為漏接來電與下班後的預約接待付錢。	Stripe：近 30 天 US$1,160；累計 US$6,226；MRR US$260；2 個有效訂閱。	2026-12-19 22:55 UTC 同步	A｜TrustMRR 串接 Stripe	平台列 2–5 人。日收入顯示 12/18 一日 US$900，付款項目與成本未核，不能歸因單一功能或當 MRR。	用五則合成來電稿分辨詢價、預約、需人工；核對應答與漏判，不接電話服務。	https://trustmrr.com/startup/dialbridgeai.md	dialbridgeai|2026-12
+2026-12-20 10:59	Clipmaster	長片轉短片與字幕訂閱	保加利亞	分析長片畫面及內容，挑可剪片段、加字幕與效果並匯出垂直短片。	創作者為縮短挑片、剪片與上字幕的時間付費。	Stripe：近 30 天 US$76；累計 US$76；MRR US$76；4 個有效訂閱。	2026-12-19 21:51 UTC 同步	A｜TrustMRR 串接 Stripe	平台自填單人；官網明列自動剪輯屬付費功能，未見各功能收入、模型費或利潤。	拿自製 90 秒影片，手標三段值得剪的片段，檢查候選時間碼、字幕及垂直構圖，不發布。	https://trustmrr.com/startup/clipmaster.md ; https://clipmaster.app/	clipmaster|2026-12
+2026-12-20 10:59	Doki	桌面開發代理通知與買斷解鎖	未核	以桌面角色顯示開發代理完成或需人接手；支援裝置可用本機 AI 摘要通知。	使用程式助理的開發者為不必一直盯終端、少漏等待事件付費。	DodoPayment：累計 US$22；近 30 天頁首 US$22；0 個有效訂閱；MRR 未列。	2026-12-19 平台同步日	A｜TrustMRR 串接 DodoPayment	頁面列單人、一次性解鎖；未核付款筆數、不同通路收入或利潤。	先用四種合成狀態測完成、需確認、失敗、重播；檢查通知是否去重，不安裝工具。	https://trustmrr.com/startup/doki	doki|2026-12
+2026-12-20 10:59	AI Media Studio（反例）	AI 影像與影片工具	德國	用提示編修圖片、把靜態素材轉影片，提供可重用的創作流程。	創作者為較少手動編修及一站式輸出付費。	Polar：近 30 天 US$0；近 3 個月 US$90.75；累計 US$3,035；MRR US$87；4 個有效訂閱。	2026-12-18 20:38 UTC 同步	A｜TrustMRR 串接 Polar	零實收指這一個 30 天視窗；不是 MRR 歸零或關閉。實際成本和利潤未核。	用三張自製圖只測一個固定交付，例如一致背景；以人工修圖時間及返工對照，不付費。	https://trustmrr.com/startup/ai-media-studio.md	ai-media-studio|2026-12
 ```
