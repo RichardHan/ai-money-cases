@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-20 06:06（台北；第 125 輪）
+最後更新：2026-12-20 08:08（台北；第 126 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2420,4 +2420,24 @@
 - 去重：ruanke-ai-clothing-store-fde、allen-enterprise-ai-fde、yang-wenxue-ai-courseware-line、shaadimovie、sillyhost 在 cases.md 均無舊 TSV 列或同鍵；前輪已收或排除不重收：Laper／Postiz／Apiframe／Vsub／MagicSlides／SoundBoost／ClaudeKit（AgentKit）／Advanced GSC MCP（12 月同步頁已下線，前輪 MakerGain 已見）等；Rocco Works（同為 Praveen／Veen 作品，Dodo 驗證 US$77.05 但賣家自述「尚無真實營收」、已掛售 US$30,000，列下輪反例候選）；Qoest（同步 2026-03 已過時）、Outclass（前輪金額過小）、Jobhuntify（非 AI）、Mediaboost（PR／外鏈服務非 AI 核心）、hiFlatmate／ReviewLabs（非 AI）。
 - 方法面：阮克與 Allen 示範 FDE 的兩種開單路徑——從實體店老闆的日常動作做小樣收 4,000 元，以及從老客戶先做 MVP 再談多年期整包；楊十八示範「店跑通後先把生產線自動化」而不是急著擴店；Shaadi Movie 把婚禮動畫拆成 ₹1,599 起的一次性數位商品並用 5 種印度語言＋Razorpay 降低付款摩擦；SillyHost 則是「替人托管開源 AI 前端」的微型訂閱，驗證有人付但天花板極低。
 - 風險面：大陸 3 筆皆為付費牆後作者自述經 yilearnai 摘要（C+），無後台截圖、產品未具名，金額為項目款、合約規模或日收入區間而非淨利；Shaadi Movie 上線僅 7 天、US$77 且 0 訂閱為一次性付款設計，不能外推；SillyHost 近 30 天 −93.8%、僅 1 訂閱，且依賴第三方程式；TrustMRR 國別欄為自行填寫，Shaadi Movie 未列國別。
+```
+
+## 第 126 輪（2026-12-20 08:08 台北）
+
+```tsv
+2026-12-20 08:08	運營 Agent 工廠（運營研究社小賢 × 前騰訊產品經理一虎；產品名「運營 Agent 工廠」）	服務＋AI 工具（代運營／人力外包：達人篩選、私信、brief、數據回收與素人內容矩陣）／大陸	中國大陸（上海；運營研究社小賢與一虎 2 人合作；小賢為運營研究社創辦人、一虎為前騰訊產品經理）	替客戶用 AI 替代人工找達人：達人篩選、私信、下 brief、回收數據；跑通後延伸承接素人內容矩陣，以「運營經驗＋AI 交付」接單，不是只賣工具。	品牌／需要小紅書矩陣獲客的企業客戶；買「比自建團隊更快拿到達人合作與素人內容」	創辦人自述（運營研究社 2026-12-18 文章）：這個季度拿到一筆人民幣 14 萬元訂單；未公布實收進度、交付成本與客戶名	2026-Q4（文章 2026-12-18）	C｜媒體引述創辦人自述（推廣文）	文章為年終私享會推廣、無後台或發票截圖；14 萬元是訂單不是淨利；由運營社群創辦人接案，帶既有客戶資源與社群流量，素人難直接複製	挑一個你熟悉的垂直（如餐飲／美業），用 AI 跑 10 個達人篩選與私信樣本，先免費交付一次看轉換，再談長期代運營	https://www.163.com/dy/article/LEEK761F0511DBV1.html	yunying-agent-factory|2026-12
+2026-12-20 08:08	長沙 AI 旗袍店（店名與產品名未公開；2007 年生大二女生；阿里雲 OPC 第 96 篇）	服飾零售＋輕定制（AI 版型／紋樣資料庫輔助設計）／大陸	中國大陸（長沙；小團隊：設計師＋近千平方米門店＋合作工坊；入駐大學生創業孵化基地）	自建 10 萬多條紋樣／版型／面料／盤扣資料庫，顧客三圍與身形數據生成 3D 人體模型，AI 先篩顏色、紋樣與版型建議，設計師定稿後交合作工坊縫製；定制周期由約 40 天縮到 15 天、設計師效率約 +60%	25–46 歲怕顯肚子、怕不合身的女性；買 399–3999 元的新中式旗袍（日常款＋輕定制）	媒體報道（原報道 2026-09，阿里雲 OPC 第 96 篇 2026-12-19 整理）：近一年總營業額超過人民幣 300 萬元；門店月租 2.5 萬元、簽 10 年；直播開業場成交額逾 100 萬元（單場）	2025-09 至 2026-09（近一年營業額；原報道 2026-09）	C｜媒體報道經阿里雲整理（無後台截圖）	不是一人公司；300 萬元是營業額非淨利，淨利與各價位銷量未公開；創辦人本就讀服裝設計科系、有門店與工坊；報道已 3 個月未更新	先找 10 位朋友的量體數據用 AI 出 3 版版型建議、找裁縫打樣，驗證「怕不合身」的人願不願意付定金，再談門店	https://developer.aliyun.com/article/1801779	changsha-ai-qipao|2026-09
+2026-12-20 08:08	ウーハイ AI 副業（note.com/uuhai0625；反例）	AI 數位商品與內容（BOOTH 買斷工具／背景圖、LINE 貼圖、Zedge 壁紙廣告）／其他亞洲（反例）	日本（個人；上班族；2026-08 開始）	用 Claude 做買斷 Web 工具與背景圖上 BOOTH、做 LINE 繪文字與貼圖、上 Zedge 壁紙，並試 14 個販路（含 5 個聯盟行銷、Gumroad、KDP、note、Chrome 擴充、Roblox）	BOOTH 買家 6 件（100 円 4 件、300 円 2 件）、LINE 貼圖分潤；買「小工具與貼圖」	作者自述（note 2026-12-19，統計至 12-17）：4 個半月總營收 1,657 円＝BOOTH 1,000 円＋LINE 652 円（10 月 107、11 月 493、12 月速報 52）＋Zedge US$0.03 未入金；同期工具月費 Runway Max＋Midjourney＋Claude Max 約 US$357.5／月；14 個販路有 11 個 0 收入	2026-08-02 至 2026-12-17	B｜作者自述（無後台截圖）	金額極小、工具費遠高於營收；營收為販售價總額未扣手續費；Zedge 尚未入金；單一作者樣本	先挑一個已有流量的販路（如 BOOTH）上 1 個 100 円小工具，用 1 個月判定日看瀏覽到購買的轉換，不要再廣開 14 個渠道	https://note.com/uuhai0625/n/nbb8c469bd441	uuhai-ai-sidehustle|2026-12
+2026-12-20 08:08	Swoodie（swoodie.app；App Store id6759469278；創辦人 Daniel Gruchociak／@xar1337；1 人）	iOS／Android 訂閱＋買斷（AI 拍照計卡路里與食譜／冰箱規劃）／歐美對照	波蘭（PL；1 人；2026-04-07 上架；24 語言）	拍餐點照片估卡路里與三大營養素、拍冰箱推薦晚餐、共享採買清單與食譜；月訂 US$9.99、年 US$59.99、終身 US$9.99；靠 4 個計算機與 6 個比較頁等站外搜尋頁導流	想記錄飲食與規劃晚餐的個人／情侶；買「拍照就能算＋吃什麼」	TrustMRR 串 RevenueCat API 核驗（同步 2026-12-19 18:39 UTC）：近 7 天 US$41.48、近 30 天 US$434（−17.8%）、累計 US$2,129、MRR US$198（近 30 天 −16.4%）、34 有效訂閱、毛利率 30%、GSC 曝光 219,257／訪客 1,382；12-05 上架掛售，12-19 開價 US$15,000	2026-04 至 2026-12-19（RevenueCat 同步 2026-12-19）	A｜TrustMRR 串接 RevenueCat	12-07 快照近 30 天 US$506、12-19 回落至 US$434；MRR 與 30 天現金差額為終身買斷；掛售尚無出價；App Store 下載與評分數字與 TrustMRR 不一致	找一個「拍一張就出結果」的飲食／生活場景，先做 1 頁免費計算機＋比較頁測搜尋需求，再決定要不要上 App	https://trustmrr.com/startup/swoodie.md	swoodie|2026-12
+2026-12-20 08:08	ByeCut（byecut.com；App Store id6813083215；創辦人 BENGA／@benga_theo；賣方 THINKBYTE SRL；1 人）	iOS／Android 訂閱（AI 影片剪輯：去口頭禪、重拍與停頓）／歐美對照	TrustMRR 未列國別（App Store 賣方 THINKBYTE SRL、歐元定價；1 人；2026-10 上架；31 語言）	剪輯器、字幕與 4K 匯出免費，只對 AI 編輯次數收費（1 次 6 分鐘）：Creator €19.99／30 次、Pro €39.99／90 次、Extreme €99.99／500 次、Ultimate €199.99／1,500 次；AI 自動偵測並移除口頭禪、重拍、停頓與挑最佳 take	拍 talking-head／Reels／Shorts 的創作者與 UGC 廣告製作者；買「不用手動聽整段就能去廢話剪第一版」	TrustMRR 串 RevenueCat API 核驗（同步 2026-12-19 17:58 UTC）：近 7 天 US$530、近 30 天 US$1,346、累計 US$1,975、MRR US$1,363（近 30 天 +123.9%）、50 有效訂閱、毛利率 80%	2026-10 至 2026-12-19（RevenueCat 同步 2026-12-19）	A｜TrustMRR 串接 RevenueCat	TrustMRR 國別欄空白，國別以賣方法人與歐元定價推定；上線僅約 2 個月、X 追蹤 9；App Store 評分僅 3 筆；官網與 App Store 方案數不一致	拿一支自己拍的 3 分鐘講話影片，比較「去口頭禪」前後的手動時間，若每次省 20 分鐘以上，考慮用次數制定價	https://trustmrr.com/startup/byecut.md	byecut|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals 全量）、`/api/ai/discovery`、國別頁（TW 5／CN 18／HK 96／SG 96／JP 26／KR 12／IN 96／TR 96／MY 51／TH 26／VN 59／ID 72／PH 33／AE 96／BD 68／PK 96）、各國新項 `.md` 核對、MakerGain 12-19～12-20、OPC Report 12-19（0005／1000／1205／1600）、CubeLV 12-19、DBD APP 12-17～12-19、yilearnai AI 變現榜（至 12-16）、阿里雲 OPC 第 94–96 篇、36氪 12-19、運營研究社 12-18（網易）、V2EX 12-18、fuyelist、Antheia／MissumAI、日本 note、韓國 tistory、Threads、嘖嘖、中文網路搜尋。
+- 台灣 0 筆：TrustMRR TW 5 家仍為已收或排除；嘖嘖與台灣新聞未見新具名金額；Threads @ella.ai.create.tw 12-19 重貼「每月約 7.3 萬台幣」仍無後台截圖，維持待核。
+- 大陸 2 筆：運營 Agent 工廠（C+；運營研究社 12-18；本季度人民幣 14 萬元訂單，非實收）、長沙 AI 旗袍店（C；阿里雲 OPC 第 96 篇 12-19 整理 2026-09 報道；近一年營業額逾人民幣 300 萬元，非淨利）。
+- 其他亞洲 1 筆（JP 反例）：ウーハイ AI 副業（B；note 12-19；4 個半月總營收 1,657 円、同期工具費約 US$357.5／月、14 個販路 11 個 0 收入）。
+- 歐美對照 2 筆：Swoodie（PL；RevenueCat A；近 30 天 US$434、MRR US$198、34 訂閱、累計 US$2,129、−17.8%、掛售 US$15,000 無出價）、ByeCut（國別未列；RevenueCat A；近 30 天 US$1,346、MRR US$1,363、50 訂閱、累計 US$1,975、+123.9%）。
+- 去重：yunying-agent-factory、changsha-ai-qipao、uuhai-ai-sidehustle、swoodie、byecut 在 cases.md 均無舊 TSV 列或同鍵；前輪已收／排除不重收：阿金（123 已收）、Echoes／Verbi／masatx／Wallop／Stencil AI 等（前輪已收）、館長／Ncurator（121 待核，自述有付費用戶但無金額）、18 歲腹肌打分 App（待核）、JAX 7,500 元報價（待核）、張金慧 AI 漫劇（收入為報導預估，待核）、黃天文／呼波特 AI 電話外包（公司級且收入為「預計超過 6,000 萬」，不列）、TaleTok／Livity／Car Dealer Tracker／ChatGPT Pro Tools／Morphy／Productsfarm／TAXX（已收或排除）。
+- 方法面：Swoodie 與 ByeCut 都是 1 人 App 把「免費功能」與「有 API 成本的功能」分開收費——Swoodie 用終身買斷拉現金，ByeCut 按 6 分鐘為一單位計次；長沙旗袍店示範「AI 先篩 10 萬條、設計師最後拍板」，把 AI 放在懂行的人後面；運營 Agent 工廠把 AI 工具包在代運營服務裡賣結果；ウーハイ 反例則證明廣開 14 個販路不如守住 1 個有流量的渠道。
+- 風險面：大陸 2 筆皆為媒體引述（C／C+），無後台截圖，且長沙旗袍店非單人、300 萬元為營業額非淨利、原報道已 3 個月；運營 Agent 工廠 14 萬元為訂單非實收且文章帶課程推廣；ウーハイ 金額極小且工具費遠高於營收；Swoodie 近 30 天 −17.8% 且掛售無出價；ByeCut 上線僅 2 個月、國別欄空白、樣本小。
 ```
