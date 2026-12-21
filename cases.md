@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-21 12:18（台北；第 143 輪）
+最後更新：2026-12-21 14:30（台北；第 144 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2730,3 +2730,21 @@
 - 去重：xitang-ai-wechat-matrix、jax-ai-wechat-sidehustle、ajie-claude-deploy-service、xhs-birthday-ecard-shop、ai-shortdrama-xiaochuan-negative 在 cases.md 均無舊 TSV 列或同鍵；不重收：小紅書 0.99 虛擬資料店（同「冬青小紅書虛擬資料單店」第 1081 列，52 天 1,712 單為同店早期數據）、Nicole AI 萌寵（nicole-ai-cat 已收）、xhslooks 顏值報告（第 142 輪已收）、許飛／棲渺拾光 AI 短劇（已收）、青雲公仔／劉小排／James 每日名畫（36氪 12-15 已收或無付款）、西堂 11 月舊文（同一作者、12-20 長文有更新數字）。
 - 方法面：兩筆 AI 公眾號都走「真實實測→品牌商單」：西堂靠小號矩陣與固定排期放大，Jax 靠單篇爆文＋出版社大號轉發破局；阿杰證明免費教程會篩出願付費代配的客戶，交付標準化後把單位時間壓到 2 小時；生日賀卡店與小川對照「零邊際成本虛擬模板」與「平台分帳被投流與供給稀釋」，前者靠情緒場景重複賣，後者做量產短片卻淨虧。
 - 風險面：五筆皆非第三方支付 API（最高 B-，皆自述或第三方引平台公開數據）；西堂／Jax 金額含非商單與預計版稅、未扣投流與團隊成本；阿杰涉海外工具代配，有封號、風控與引流限制；生日賀卡為累計已售推算非單月，模板極易複製；小川為匿名媒體個案，分帳單價已下滑，不能外推；所有金額皆非淨利。
+
+## 第 144 輪（2026-12-21 14:30 台北）
+
+```tsv
+2026-12-21 14:28	Rakazo（開源 AI 代理；qibu.org／note 整理；以色列獨立開發者）	開源＋託管訂閱（AI 代理）／其他亞洲	以色列（其他亞洲；1 人獨立開發者；國別經 qibu.org 12-17 報導、note 12-21 整理指認）	免費開源 AI 代理：每個 bot 配獨立瀏覽器、終端與檔案系統，可背景持續執行分揀郵件、跟進客戶、經費對帳等；程式碼公開、自架免費，開發者收 US$15／月起託管費；初版 1 天寫成（其中約 10 小時由 AI 產碼，創業者自述）	想用 AI 代理但不想自己架環境、設定檔與維護的個人與小團隊；買「省掉設定與維運」	創業者 SNS 自述（qibu.org 2026-12-17 整理、note 2026-12-21 轉述）：10 月下旬開始收費、11-25 MRR 超過 US$5,000，12-11 年化約 US$103,000（約月 US$8,600，自 11-25 起 16 天約 1.7 倍）；無第三方支付平台驗證；年化為最近月收入×12，非實際合約；作者多數收入仍來自 3 年前既有產品	2026-10 下旬至 2026-12-11	B：創業者自述（無金流後台／第三方 API）	自述未經支付平台驗證；年化非實際營收；未拆自架免費與付費託管比例、未扣成本；「3 週」與收費起點口徑不一；作者既有產品收入占多數	找一件自己每週重複做的事（郵件分類／報價跟進），用免費 OSS 自架跑 1 週，只把「不想維護」那段做成 US$15 託管包，先在 X 發 1 天建置過程測有沒有人問價	https://qibu.org/en/rakazo-open-source-ai-agent-hosting	rakazo|2026-12
+2026-12-21 14:28	Contextli（語音聽寫＋Operator 語音代理；TrustMRR 新上架）	訂閱制 SaaS（AI 語音聽寫／語音代理）／歐美對照	美國（TrustMRR 登記 US；2026-01-01 成立）	Mac／Windows 語音聽寫，附 iPhone、Android 與 Chrome 擴充；可全離線、可自帶 API key，另有 Operator 語音代理（beta，跨 1,600+ App）；US$9／月起，250 免費點數、7 天試用，曾在兩個 deal 站賣終身版	想用語音輸入取代打字、又在意隱私或想自帶金鑰的 Mac／Windows 使用者	TrustMRR 以 Stripe API 驗證（2026-12-21 05:29 UTC 同步）：近 30 天 US$77；MRR US$305；有效訂閱 22；累計 US$2,764；近 30 天流水遠低於 MRR（終身買斷與訂閱口徑不同）	2026-12-21（UTC 同步日）	A：TrustMRR 串 Stripe API	金額小且 30 天流水與 MRR 背離（曾賣終身版）；未拆訂閱與買斷、未扣 API 成本；Operator 仍 beta；團隊規模與國家為平台自填	裝免費 250 點數版，連續 3 天用語音寫日誌與回信，記錄修改率；若中英混說錯字多，先別做通用聽寫，改做單一職業詞彙包	https://trustmrr.com/startup/startup-00b2ee9ee05e	contextli|2026-12
+2026-12-21 14:28	Carpi: Speak & Learn Spanish（iOS；TrustMRR 新上架）	訂閱制 iOS App（短影片學西班牙語）／歐美對照	德國（TrustMRR 登記 DE；2026-08-20 成立；1 人）	像刷動態一樣用短影音學西班牙語：點字即時翻譯、單字卡與口說練習；iOS 提供英語／德語／巴西葡萄牙語介面；免費 7 天試用後 US$79.99／年或 US$5.99／週	想為旅遊、家人、伴侶或工作學西班牙語的成人；買「真實短片＋可立即查字」	TrustMRR 以 RevenueCat API 驗證（2026-12-21 05:52 UTC 同步）：近 30 天 US$1,461（−27.7%）；MRR US$466；有效訂閱 68；累計 US$3,552	2026-12-21（UTC 同步日）	A：TrustMRR 串 RevenueCat API	近 30 天月減 27.7%；TrustMRR 描述未明示哪一步用生成式 AI（AI 分類為平台歸類，細部模型未核）；未扣商店抽成與內容成本；國家為平台自填	挑一個自己熟的語言情境（例：台語／日文商用會話）做 10 支公開短片＋1 頁 iOS 雛形，先測「點字翻譯＋口說」有沒有人願付 US$5.99／週	https://trustmrr.com/startup/carpi-speak-learn-spanish	carpi-speak-learn-spanish|2026-12
+2026-12-21 14:28	Pharo Studio（法國醫護學生 AI 溫習助手；TrustMRR 新上架）	訂閱制 SaaS（AI 溫習／出題）／歐美對照	法國（TrustMRR 登記 FR；2025-02-20 成立；1 人）	上傳課程 PDF，幾分鐘內產出溫習摘要、單字卡、測驗與模擬考；免費方案，€9／月（Essentiel）或 €16／月（Intensif），另有年繳	法國護理與醫學系學生；買「上傳講義就能刷題與模擬考」	TrustMRR 以 Stripe API 驗證（2026-12-21 05:58 UTC 同步）：近 30 天 US$238（+71.4%）；MRR US$250；有效訂閱 18；累計 US$500	2026-12-21（UTC 同步日）	A：TrustMRR 串 Stripe API	規模仍小（累計 US$500、18 訂閱）；只服務法語醫護學生，市場窄；未扣 API 成本與稅；國家為平台自填	挑一個窄科系（例：護理國考）用 20 份公開講義做 PDF→摘要＋選擇題範例，先賣月費 NT$199 測 10 位學生是否續訂	https://trustmrr.com/startup/pharo-studio	pharo-studio|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals）與國別頁 TW／CN／HK／SG／JP／KR／IN／TR／MY／TH／VN／ID／PH／AE／BD／PK／NP／LK（TW 5、CN 18、JP 26、KR 12、HK 96 等）；36氪 RSS 12-21 全日與 12-15〈第一波赚到钱的 OPC〉、12-20〈一人公司火了〉；V2EX 分享創造 12-17～12-20；note.com 搜尋 12-18～12-21；Baiya Lab／fuyeribao 12-17～12-21；AGI Hunt 12-19～12-21；MakerGain 12-18～12-20；WhyItEarns 12-20／21；OPC Report 12-19；VAQIRA 12-21；小紅書／微信／Threads 繁中搜尋。
+- 台灣 0 筆：TrustMRR TW 仍為 Renmory／Sweetee／Lineart.Ink／BestskyTools／Halal Formosa 五家（已收或排除）；Threads 繁中 12 月貼文多為課程導流（@ella.ai.create.tw 已列排除、@aiworklog 2025 年零收入、2026 年 30 天破 10 萬台幣無具名產品與付款明細）或無金額；嘖嘖 12 月未見新 AI 案後台數字；Sona Orbit 12 月無新收入文。
+- 大陸 0 筆：TrustMRR CN 18 家皆已收或排除（US$0／目錄站／金額過小）；36氪 12-21 鄞州一人公司活動與「一人公司老板每天干啥」皆無新付款明細；V2EX〈馆长 Ncurator 第二月報告〉（doujiangjiyaozha 12-18）只有「暫停官網充值仍有用戶私聊充值」與前文一筆約 ¥1,000 異常付款，無總金額／付費人數，列待核；裴同學 AI 教輔（12-15 ¥1.6 萬 GMV）第 128 輪已收 pei-ai-courseware-store；AGI Hunt 12-21 廣州 sujingshen 自述曾賣掉約 US$100 萬 AI 產品但產品未具名，列待核。
+- 其他亞洲 1 筆：Rakazo（以色列；B；qibu 12-17／note 12-21；自述 11-25 MRR US$5,000、12-11 年化約 US$103,000；前輪以國別未揭露列未收，本輪補齊國別與更新數字）。
+- 歐美對照 3 筆：Contextli（US；A；Stripe；近 30 天 US$77、MRR US$305、22 訂閱、累計 US$2,764）、Carpi（DE；A；RevenueCat；近 30 天 US$1,461、MRR US$466、68 訂閱、累計 US$3,552）、Pharo Studio（FR；A；Stripe；近 30 天 US$238、MRR US$250、18 訂閱、累計 US$500）。
+- 去重：rakazo、contextli、carpi-speak-learn-spanish、pharo-studio 在 cases.md 均無舊 TSV 列或同鍵；不重收：Root News／AskStanley／taletok／Podcasts To Text／Liniqo／Car Dealer Tracker（TrustMRR 12-21 新上架與國別頁皆已收或前輪列排除）、iKnowMyMac（Mac 系統監控，非 AI 產品）、どっちバズ（JP，猜爆紅影片遊戲，非 AI）、SaasUnlock（FR，發想測驗＋Claude 提示詞包，非 AI 產品）、Micks AI（成效行銷服務）、Productsfarm／TAXX／Morphy（OPC Report 12-19 已收或排除）、Skillry／AnyAPI／AbMaxx／ByeCut／Draft AI／AnyPlanner／ことばめくり（前輪已收）、裴同學 AI 教輔（pei-ai-courseware-store 已收）。
+- 方法面：Rakazo 用「程式碼免費、把設定與維運賣成 US$15 託管」把 AI agent 的麻煩包成訂閱，與前輪「開源免費→託管收費」同型；Contextli 把「離線＋自帶金鑰」當差異點，但 30 天流水遠低於 MRR 顯示終身版與訂閱混賣難讀；Carpi 用短影音餵內容＋低週費切入語言學習，月減 27.7% 顯示短片型學習留存要再驗；Pharo Studio 只鎖法國醫護學生卻有 18 個付費訂閱，證明窄科系可收小錢但要規模得擴科系或語言。
+- 風險面：四筆僅 Rakazo 為非支付平台驗證（B，自述＋年化數字）；其餘三筆為 A（TrustMRR 串 Stripe／RevenueCat），但金額皆小、未扣抽成／API／稅、國家與團隊為平台自填；Carpi 的 AI 成分未在描述中明示；Contextli 近 30 天流水與 MRR 背離；本輪無台灣與大陸新付款明細。
