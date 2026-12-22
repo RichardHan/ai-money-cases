@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-22 11:05（台北；第 155 輪）
+最後更新：2026-12-22 12:11（台北；第 156 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -2935,3 +2935,20 @@
 2026-12-22 11:05	PhotoGenius（反例）	AI 照片修復	未核	修復或增強老照片	使用者為省去手動修復而付費	2026年1月實收 US$3,420、11月 US$657；累計 US$21,673；MRR US$561；35 有效訂閱	2026-01～2026-11；2026-12-20 04:41 台灣同步	A｜TrustMRR 串接 RevenueCat	1月歷史超過三月；同頁近30日口徑不一未採，不代表關閉	測試兩張自製低解析圖，逐項核對修復與細節失真	https://trustmrr.com/startup/photogenius.md	photogenius|2026-01~2026-11
 2026-12-22 11:05	Four-Leaf（反例）	AI 面試練習	美國	生成語音模擬題及練習回饋	求職者付費練習與修正答法	10月 US$110、11月 US$50；近30日 US$45（−50%）；累計 US$785；MRR US$40；2 有效訂閱	2026-10～2026-12；2026-12-18 01:00 台灣同步	A｜TrustMRR 串接 Stripe	不等於停業，不將收入歸給特定通行證；團隊及毛利未核	用虛構職缺練三題，比較人工與自動回饋	https://trustmrr.com/startup/four-leaf.md	four-leaf|2026-10~2026-12
 ```
+
+## 第 156 輪｜2026-12-22 12:11（台北）
+
+```tsv
+2026-12-22 12:11	深圳職校生 AI 桌面風洞模型（李占成等 6 名深職大生；南都 2026-04／小丑魚 2026-12-21 拆解）	按台計費硬體預售（1:64 車模桌面風洞：風扇＋水霧＋升降平台，手機 App 調風速看氣流；平均客單價約 ¥400）／大陸	中國大陸（深圳；深圳職業技術大學大二生李占成＋5 名同學，共 6 人；啟動資金 ¥4 萬來自展會認識的投資人）	團隊自述 App 代碼 99% 由 AI 寫、主控芯片與零件搭配也參考 AI 建議→做桌面風洞（水霧代替煙霧液、免耗材）→手機 App 顯示風速、看車模氣流→2026-03-05 線上預售、賣給想讓孩子看懂空氣動力學的家長與科普教具	想給孩子做物理啟蒙的家長、科普教具買家；買「在家就能看見風、幾百元一台」	媒體引述團隊自述：預售 20 天總銷售額突破 ¥22 萬、平均客單價約 ¥400（約 550 單）；南都與深圳新聞網稱淨賺 10 多萬，光明網標題寫 20 多萬（互相矛盾）；未見預售平台後台、支付截圖或尾款	2026-03-05 起預售 20 天；2026-04-07～04-09 報導；2026-12-21 讀取（已過時）	C｜媒體引述團隊自述（主體為硬體，AI 用在開發端；類比第 62 輪 KoKonna 硬體＋AI 收錄）	預售非實收；平台、尾款、退款、良率、成本未公開；淨利兩個版本矛盾；晶片與零件選型自述、未說工具；同類先行者香港 Fun-Tech-Lab 的 Windsible（Kickstarter 2024、約 HK$2.09M／1,315 人）與 Parksible（2026-04、約 HK$3.42M／818 人）顯示品類有群眾付款紀錄，但本筆無 AI 功能付費證據	用 1:64 車模＋家用風扇＋線香煙流做 3 檔風速對照，看升降平台與水霧的煙流差異是否肉眼可辨，再判斷 ¥400 一台對家長客群值不值得	https://www.sohu.com/a/1006463035_161795	shenzhen-student-desktop-wind-tunnel|2026-03~2026-04
+2026-12-22 12:11	lumabar（烏茲別克 1 人開發者 Asadbek Nosirjonov；TrustMRR；反例）	Windows 11 小組件 Dock 工具（100+ widget 含 Claude／ChatGPT 用量、日曆、音樂、Stripe／Polar 收入；US$5.99 買斷）／其他亞洲	其他亞洲（烏茲別克；1 人；TrustMRR 未填國別，國別取自 AlternativeTo 與小丑魚報導）	把 Windows 11 工作列換成 macOS 風格 Dock→100+ widget＋語音控制→Tauri（Rust＋React）開發、Polar 收款、US$5.99 一次買斷（14 天退款）	Windows 11 開發者、設計師與 AI 重度使用者；買「一眼看到 AI 用量與系統狀態」	10 月 US$1,228、11 月 US$21,629（11-15、16 兩天 US$7,146，約佔整月 1/3）、12 月 1–22 日 US$3,934；近 30 日 US$8,768（12-21 快照、−49.8%）；累計 US$26,791；MRR US$0、0 有效訂閱	2026-09～2026-12-22；2026-12-22 12:00 台灣同步	A｜TrustMRR 串 Polar	買斷制無 MRR；11 月高峰對應 11-14 一條 X 影片（82.2 萬瀏覽），兩天後退潮；12-14 掛售、開價 US$70,000→US$25,000；掛售不等於關閉；成本與退款未公開	在 Windows 11 裝 US$5.99 買斷版試 3 天，看 AI 用量 widget 要登入哪幾家、語音控制準不準，再算自己一天看幾次用量	https://trustmrr.com/startup/lumabar.md	lumabar|2026-12
+2026-12-22 12:11	fastwrite.io（德國 2–5 人；TrustMRR；反例）	學術寫作 AI 助手（Microsoft Word 外掛；找文獻、讀 PDF、來源連結式引用建議；Premium €22/月、Ultimate €35/月）／歐美對照	歐美（德國 DE；2–5 人；TrustMRR）	在 Word 裝外掛→搜 20M+ 論文、匯入 PDF、逐段給有來源連結的建議→投稿前檢查弱點；可另接 Claude／ChatGPT；估 30,000 用戶	寫期末論文、學士／碩士與博士論文的學生；買「引用可追溯、不用來回切換工具」	近 30 日 US$10,878；MRR US$10,056（−12.7%）；493 有效訂閱；累計 US$227,351；月度 2026-03 峰 US$24,838→12 月 US$8,063（1–22 日）	2026-01～2026-12-22；2026-12-22 台灣同步	A｜TrustMRR 串 Stripe	自 3 月高峰連 8 個月下滑；學生客單與季節性強；10-12 掛售開價 US$50,000（0.4x），不等於關閉；成本與毛利未公開	裝 Word 外掛，用一篇自寫 3 頁文章測「找 3 篇真實文獻並在 Word 給引用」要幾分鐘，和手動 Google Scholar 對照	https://trustmrr.com/startup/fastwrite-io.md	fastwrite-io|2026-12
+2026-12-22 12:11	Headroom（荷蘭 1 人；TrustMRR）	開發者工具（本機壓縮 Claude Code／Codex 提示詞，自稱省約 50% token；Pro US$3–4/月、Max US$15–40/月）／歐美對照	歐美（荷蘭 NL；1 人；TrustMRR）	裝在 macOS／Windows／Linux 的選單列工具→送 Claude Code／ChatGPT Codex 前本機壓縮提示詞與程式碼→省 token 用量；7,500+ 安裝、2026-09 上 AppSumo 終身方案	用 Claude Code／Codex 的開發者；買「少花 token、減少撞用量上限」	近 30 日 US$2,238（−9.1%）；MRR US$2,722（+12.5%）；296 有效訂閱；累計 US$16,763；月度 2026-04 US$336→10 月 US$3,464→12 月 US$1,513（1–22 日）	2026-03～2026-12-22；2026-12-22 台灣同步	A｜TrustMRR 串 Polar	9 月 AppSumo 終身方案可能灌高當月與近 30 日，非純訂閱；利潤率 84% 自報；7-21 掛售開價 US$99,999（3.7x），不等於關閉	用同一段 500 行專案檔＋同一指令跑 Claude Code，裝前裝後各看一次 token 計數，判斷 US$4 月費划不划算	https://trustmrr.com/startup/headroom.md	headroom|2026-12
+2026-12-22 12:11	VoiceCheap（法國；TrustMRR）	AI 影片翻譯與配音 SaaS（Beginner US$10～Scale US$199/月）／歐美對照	歐美（法國 FR；TrustMRR；團隊人數未揭露）	上傳影片→自動轉錄、翻譯、AI 配音與口型同步→輸出多語版本；主打省 90% 傳統配音預算；估 30,000 用戶	YouTuber、內容創作者與代理商；買「影片一鍵多語、不用找配音員」	近 30 日 US$7,757（+103.2%）；MRR US$4,632（+21.8%）；121 有效訂閱；累計 US$148,886；月度 2026-04 US$17,379、10 月 US$15,999、11 月 US$3,907、12 月 US$7,095（1–22 日；12-14 單日 US$4,280）	2026-01～2026-12-22；2026-12-22 台灣同步	A｜TrustMRR 串 Stripe	月收入波動大（3 月 US$2,830、10 月 US$15,999），單日大單影響大；121 訂閱對 30k 估算用戶偏低；毛利 50% 自報；2025-12-14 起掛售開價 US$200,000（2.1x），不等於關閉	拿一段 60 秒自錄中文影片翻成英日兩語，核對嘴型與專有名詞唸法，再和請人配音報價比	https://trustmrr.com/startup/voicecheap.md	voicecheap|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`（recentlyListedStartups／bestDeals）與國別頁 TW／CN／HK／SG／JP／KR／IN／TH／MY／PH／AE／VN／ID／TR 逐頁比對新 slug `.md`；小丑魚 12-16 lumabar／12-21 桌面風洞拆解；南都 2026-04-07、光明網 2026-04-09 桌面風洞；36氪、少數派、掘金、Threads 繁中、嘖嘖 12 月。
+- 台灣 0 筆：TrustMRR TW 5 家已收或排除；Threads 與嘖嘖 12 月未見新具名付款明細（Ella AI 前輪待核）。
+- 大陸 1 筆：深圳職校生 AI 桌面風洞（預售 20 天 ¥22 萬、平均客單約 ¥400，媒體引述團隊自述 C；硬體類比第 62 輪 KoKonna）。
+- 其他亞洲 1 筆：lumabar（UZ 1 人，Polar A，11 月 US$21,629 兩天爆量後退潮，12-14 掛售開價 US$70,000→US$25,000，反例）。
+- 歐美對照 3 筆：fastwrite.io（DE，Stripe A，MRR US$10,056 連 8 個月下滑＋掛售，反例）、Headroom（NL，Polar A，MRR US$2,722，9 月 AppSumo 終身方案）、VoiceCheap（FR，Stripe A，MRR US$4,632，月收入大幅波動＋掛售）。
+- 去重：lumabar、fastwrite-io、headroom、voicecheap、shenzhen-student-desktop-wind-tunnel 在 cases.md 均無舊列或同鍵；Mediaboost（SG）、Liniqo（BD）、vidgenn、Themz、Ungrind、PhotoGenius、Four-Leaf 已收不重收；Vid.AI（小丑魚：Stripe 累計 US$172.7 萬、下半年掉到月均 4 萬、掛售 US$150 萬）與 Virlo 僅小丑魚／Indie Hackers 轉述、TrustMRR 無頁，列下輪候選。
