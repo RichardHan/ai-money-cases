@@ -1,6 +1,6 @@
 # AI 賺錢實例｜研究檔（#25）
 
-最後更新：2026-12-30 18:10（台北；第 251 輪）
+最後更新：2026-12-30 20:10（台北；第 252 輪）
 用途：Google Sheet 暫時接不上，先把每輪研究結果累積在這裡。之後能寫表時，把 TSV 貼進「案例庫」A:M，M 欄當去重鍵。
 
 ## 欄位（A:M）
@@ -4808,3 +4808,22 @@
 - 待核：猜病（台灣；Threads 12-18 自述窮大學生、token 用完要課金，未見金額／後台）；LoveBank（台灣情侶 App，VIP NT$60／月，非 AI 核心或未見 AI）；日本 iOS 音頻視覺化 App（paidbyprompt 2026-12-28 摘要 note 2026-11-30：11 月 App Store Connect US$364、2,220 下載，未具名、作者自述無截圖）；memecub（魚皮前作，AI 做表情包，自述仍虧損、無金額）。
 - 方法面：① VibeFather 用 1,000+ 整站模板＋免費 AI 工坊導流，月付 US$9＋終身買斷，免登錄直達 Stripe 結帳讓 12-17 單日爆 8 單；② 光迹／有余／考我反例：AI 把寫碼成本打到近零，但 5 款 App 226 次下載、0 付費，卡在商店轉化與冷啟動而非技術；③ SendRoq 用 LinkedIn 購買訊號＋AI 外聯，3 訂閱即 MRR US$969，靠 Dodo 低門檻收款；④ Moss 把 MCP 接進 WordPress，不用自建模型、賣終身 US$49–249；⑤ ReelPigeon 讓用戶自帶 Claude Code／ElevenLabs，桌面 App 賣 US$69 終身，避開影片點數成本。
 - 風險面：TrustMRR 3 筆（IN／BD／MY）為單一平台 API 口徑且金額小／新，無 churn、CAC、退款與成本；Moss／ReelPigeon 為一次性買斷 0 MRR 且上線不足 2 個月；SendRoq 依賴 LinkedIn 自動化 ToS；VibeFather 為單一作者自述＋截圖未經第三方稽核；少數派反例為單一開發者樣本；本輪台灣 0 筆。
+
+## 第 252 輪｜2026-12-30 20:10（台北）
+
+```tsv
+2026-12-30 20:10	VClip（getvclip.com；TrustMRR slug vclip；2026-05 成立；AM；創辦人 Madhu Babu Alegula；TrustMRR 1 則評價）	Web SaaS 訂閱（AI 短影音引擎：把任一影片翻成多語言、加 AI 說話頭像、分割畫面與動態字幕；AI 虛擬人 split-screen reels／faceless 影片；Nuxt＋Laravel；Polar；Claude、OpenAI、ElevenLabs、Fal.ai）／其他亞洲（亞美尼亞）	亞美尼亞（AM；TrustMRR 國別欄；1 人可複刻但需多模型影片管線與翻譯配音成本）	上傳影片→選語言／版式→AI 翻譯、配虛擬人、套動態字幕輸出多語短片；免費方案＋Starter US$15／月、Pro US$39／月、Business US$79／月	創作者與行銷代理商；買「不用剪片與配音團隊也能做多語短影音」	TrustMRR 經 Polar API 核驗（2026-12-30 10:07 同步）：近 30 天 US$99、MRR US$0（無有效訂閱）、累計 US$774（A）	2026-12-30（近 30 天）	A：TrustMRR 串 Polar API 驗證	MRR 0 且無有效訂閱，近 30 天僅 US$99；未列 churn、退款、推論成本；約 100 用戶自述	先做單一語種（如英→印尼語）＋固定字幕樣式的翻譯短片工具，用 X／TikTok 展示前後對比，收 US$15 月費	https://trustmrr.com/startup/vclip ；https://getvclip.com	vclip-ai-video-avatar-translate-0mrr|2026-12
+2026-12-30 20:10	TrendlyAI（trendlyai.com；TrustMRR slug trendly-ai；2025-02 成立；AU；創辦人 Bhuwan Aryal；1 人；bootstrapped）	Web SaaS 訂閱（AI 搜尋能見度監測：看 ChatGPT／Perplexity／Claude／Google AI Overviews 推薦你還是競品，找出輸掉的 prompt，草擬比較頁／FAQ／Reddit 回覆／llms.txt 等修正，代理商白標 PDF；Solo US$19／月、Pro US$49／月、Agency US$149／月，年付 US$16／39／124；7 天試用；Stripe）／其他亞洲（澳洲）	澳洲（AU；TrustMRR 國別欄；1 人；bootstrapped；1 人可複刻但需多引擎查詢與內容修正建議）	輸入品牌與競品→掃多家 AI 引擎回答→列出輸掉的 prompt→產生可發布的修正內容→再掃描驗證是否被提及；免費檢查頁導流	品牌與 SEO／行銷代理商；買「知道 AI 搜尋有沒有提到我、怎麼改」	TrustMRR 經 Stripe API 核驗（2026-12-30 08:22 同步）：近 30 天 US$19、MRR US$26、2 份有效訂閱、累計 US$626（A）	2026-12-30（近 30 天）	A：TrustMRR 串 Stripe API 驗證	金額很小（MRR US$26、2 訂閱）；約 5,500 用戶自述；無 churn、CAC、退款與引擎 API 成本細項；與 Cituna 類似的 AI 搜尋能見度賽道競爭激烈	挑一個垂直（如會計事務所）做 AI 搜尋能見度報告＋修正頁，先免費審計 20 家再收 US$19–49 月費	https://trustmrr.com/startup/trendly-ai ；https://trendlyai.com	trendlyai-ai-search-visibility-26usd|2026-12
+2026-12-30 20:10	Kashf.ai（kashf.ai；TrustMRR slug kashf-ai；2026-01 成立；AE；創辦人 Asma Briki；掛售中 US$5,500）	Web SaaS 訂閱（B2B 採購智慧：AI 分析合約風險、偵測發票差異與帳單錯誤、找隱藏節省；Stripe；掛售 US$5,500／1.3x）／其他亞洲（阿聯酋）	阿聯酋（AE；TrustMRR 國別欄；B2B；掛售中；1 人可複刻但需發票／合約解析與產業規則）	上傳採購發票與合約→AI 找計費錯誤、重複付款與合約風險→列出可節省項目；賣給採購團隊	採購團隊與中小企業；買「不用人工對帳也能抓出多付的錢」	TrustMRR 經 Stripe API 核驗（2026-12-30 09:04 同步）：近 30 天 US$49、MRR US$49、1 份有效訂閱、累計 US$539、毛利率 70%（A）；掛售 US$5,500	2026-12-30（近 30 天）	A：TrustMRR 串 Stripe API 驗證	僅 1 個訂閱、MRR US$49，金額小且掛售中；未列定價、客戶數與 churn；描述只列大類功能與創辦人訊息，無後台截圖	找一個中小企業也會對的痛點（如電商物流帳單／雲端費用）做上傳發票→AI 找多收費用的報告，先免費檢查再收月費	https://trustmrr.com/startup/kashf-ai ；https://kashf.ai	kashf-ai-procurement-49usd|2026-12
+2026-12-30 20:10	Reimagine（re-imagine.app；TrustMRR slug reimagine；US；創辦人 Khush Dhameliya；App Store 5.0／10 評、Google Play 4.6／329 評）	iOS／Android App＋Web（AI 室內／外觀／花園改造照與修圖：上傳照片生成室內設計、物件替換、背景編輯、修復與 10 種 AI 工具、HD 匯出；免費下載＋內購；RevenueCat）／歐美對照（美國）	美國（US；TrustMRR 國別欄；bootstrapped；1 人可複刻但需圖像模型與 App Store／Play 流量）	上傳房間／外觀／花園照片→選改造風格或替換物件→生成前後對照圖；10 種 AI 工具；免費下載後以內購解鎖	想改造居家／修照片的一般消費者與設計相關小商家；買「不用請設計師先看改造效果」	TrustMRR 經 RevenueCat API 核驗（2026-12-30 10:16 同步）：近 30 天 US$1,246、MRR US$1,258、99 份有效訂閱、累計 US$11,005（A）	2026-12-30（近 30 天）	A：TrustMRR 串 RevenueCat API 驗證	未列各方案定價、churn、CAC 與退款；商店評分數顯示有一定下載但未驗證；與 DecorAI（第 251 輪已收）同屬 AI 室內改造賽道；毛利率未列	用公開 AI 圖像 API 做單一改造場景（如車庫／陽台），在 App Store 免費下載＋小額內購，用前後對比短片投放	https://trustmrr.com/startup/reimagine ；https://re-imagine.app	reimagine-ai-room-redesign-1258usd|2026-12
+```
+
+- 本輪掃描：TrustMRR `/api/ai`＋`/api/ai/discovery`（12-30 20:00 快照）；亞洲 43 國國別頁（TW／CN／HK／SG／JP／KR／TH／MY／ID／PH／VN／IN／AU／NZ／AE／TR／PK／BD／LK／NP／SA／QA／KW／IL／EG／MO／AM／GE／KZ／UZ／JO／LB／BH／OM／KH／MM／BN／MV／MN／CY）；`/recent` 最新 50 筆；郭震 AI 12-29～30、少數派 12-29、36氪 12-29～30、阿里雲 12-30、Solo100K／MakerGain／WhyItEarns 12-29～30、web_search 中繁中與日文。
+- 台灣 0 筆：TrustMRR TW 仍 5 家（Renmory／Sweetee／Lineart.Ink／BestskyTools／Halal Formosa）全已收或排除；Threads 搜尋只見已收 OmniRPG（@ecjojo）與 Sun's Blog 通則文，無新具名付款金額。
+- 大陸 0 筆：TrustMRR CN 19 家皆已收、匿名 GeFei 站或金額過小；小紅書／微信／36氪 12-29～30 未見新具名個人產品付款後台；郭震 AI 12-30 袁小智（11 月 ¥5,242.90）與 12-29 闲鱼 LoRA 已收或待核、阿里雲焦慮 App（未具名，前輪待核）不重收。
+- 其他亞洲 3 筆（AM 1、AU 1、AE 1）：VClip（AM；A；Polar 近 30 天 US$99、MRR US$0、0 訂閱、累計 US$774）、TrendlyAI（AU；A；Stripe 近 30 天 US$19、MRR US$26、2 訂閱、累計 US$626）、Kashf.ai（AE；A；Stripe 近 30 天 US$49、MRR US$49、1 訂閱、累計 US$539、毛利率 70%、掛售 US$5,500）。
+- 歐美對照 1 筆：Reimagine（US；A；RevenueCat 近 30 天 US$1,246、MRR US$1,258、99 訂閱、累計 US$11,005）。
+- 去重：vclip-ai-video-avatar-translate-0mrr|2026-12、trendlyai-ai-search-visibility-26usd|2026-12、kashf-ai-procurement-49usd|2026-12、reimagine-ai-room-redesign-1258usd|2026-12 在 cases.md 均無舊 TSV 列或同鍵；不重收：AIFlowMusic／SmartBlur／MagicForm.app／Linkerflow／Cituna／Riftkai／Talkable／SwingLab／Morphy／袁小智／闲鱼 LoRA（前輪已收、已排除或待核）；Stagify.io（GE；Paddle 同步停 2026-06-12 已逾 3 個月）；Unser Alibi（CY；AI 成分未明寫）。
+- 待核：HK private-venture-142（GeFei；近 30 天 US$9,600、MRR US$7,935、241 訂閱、累計 US$341,640，匿名站延續前輪排除）；SG ClaudeUsageBar（Claude 用量選單列工具，非 AI 核心）；AU Noryum（前輪已列）、ID SmartBlur 前輪已列金額小。
+- 方法面：① VClip 用 Claude／OpenAI／ElevenLabs／Fal.ai 拼多模型短影音引擎，免費起收 US$15／月，但 0 有效訂閱顯示一次性／點數模式難留客；② TrendlyAI 一人做 AI 搜尋能見度報告＋修正內容，US$19–149／月三檔，上線超過 1 年仍只 2 訂閱，說明賽道需求有待教育；③ Kashf.ai 用 AI 對發票／合約抓多付費用，客單未公開，1 訂閱即 US$49 MRR 但已掛售，屬小型 B2B 自動化樣本；④ Reimagine 以 10 種室內外改造 AI 工具＋內購攻 App Store／Play，99 訂閱做到 MRR US$1,258，靠商店自然流量與雙平台評分累積信任。
+- 風險面：4 筆皆為 TrustMRR 單一平台 API 口徑（Polar／Stripe／RevenueCat），無 churn、CAC、退款與模型成本細項；VClip 與 TrendlyAI 金額很小且新；Kashf.ai 僅 1 訂閱並在掛售；Reimagine 未列定價與毛利率；本輪台灣與大陸 0 筆。
